@@ -1,7 +1,35 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:03:43.454Z",
+  "generatedAt": "2026-11-29T14:12:20.999Z",
   "updates": [
+    {
+      "id": "2026-11-29-8297cea533b0",
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T14:12:20.999Z",
+      "source": "軽井沢Aの休止中2窓口を補完（配布再開ではありません）",
+      "totalChanges": 1,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "20-321-a-01",
+          "cardName": "軽井沢町",
+          "prefecture": "長野県",
+          "municipality": "軽井沢町",
+          "changeType": "changed",
+          "headline": "配布場所一覧を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "軽井沢町都市施設さわやかハット事務所 2階 / 長野県北佐久郡軽井沢町大字軽井沢1178番地1186 / 通常配布 / 北口西側の階段を利用。エレベーターは停まらない。日本語版・英語版とも在庫なし（町公式、2026-11-29確認） / 平日・土日祝日 10:00～16:00 / 公式案内を確認 / 36.342827, 138.634674 / Plus Code 8Q8W8JVM+4V\n軽井沢町役場 上下水道課（8番窓口） / 長野県北佐久郡軽井沢町大字長倉2381番地1 / 通常配布 / 日本語版・英語版とも在庫なし（町公式、2026-11-29確認）。配布再開を意味しない / 平日 8:30～17:15（開庁日のみ） / 閉庁日 / 36.34853, 138.5971 / Plus Code 8Q8W8HXW+CR"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-29-8dc6f9a477ea",
       "date": "2026-11-29",
@@ -2780,125 +2808,6 @@
               "kind": "stock",
               "before": "在庫切れ。2026年9月15日時点、10月上旬に配布再開予定（浦河町公式、2026年9月16日更新）",
               "after": "2026年10月1日から配布再開（浦河町公式、2026-11-10確認）"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-575bcd04ec96",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T01:04:18.104Z",
-      "source": "壬生町B001配布再開・町役場へ移転（公式案内とSerper施設点確認）",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "09-361-b-01",
-          "cardName": "壬生町 B001",
-          "prefecture": "栃木県",
-          "municipality": "壬生町",
-          "changeType": "changed",
-          "headline": "配布再開",
-          "importance": "critical",
-          "fields": [
-            {
-              "field": "status",
-              "label": "配布状態",
-              "kind": "resumed",
-              "before": "休止中",
-              "after": "配布中"
-            },
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "こちらからご確認ください\n※現在、配布を一時中止しています",
-              "after": "2026年11月10日から配布再開。在庫は公式案内で要確認"
-            },
-            {
-              "field": "place",
-              "label": "配布場所",
-              "kind": "location",
-              "before": "壬生町おもちゃ博物館",
-              "after": "壬生町役場"
-            },
-            {
-              "field": "address",
-              "label": "住所",
-              "kind": "location",
-              "before": "栃木県下都賀郡壬生町国谷2300番地",
-              "after": "栃木県下都賀郡壬生町大字壬生甲3841番地1"
-            },
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": null,
-              "after": "壬生町役場 建設部下水道課 / 栃木県下都賀郡壬生町大字壬生甲3841番地1 / 有効期間 2026-11-10から / 通常配布 / 平日 9:00～17:00 / 36.44229, 139.81471 / Plus Code 8Q8XCRR7+WV\n壬生町役場 日直室 / 栃木県下都賀郡壬生町大字壬生甲3841番地1 / 有効期間 2026-11-10から / 通常配布 / 土日祝日 9:00～17:00 / 36.44229, 139.81471 / Plus Code 8Q8XCRR7+WV"
-            },
-            {
-              "field": "hours",
-              "label": "配布時間",
-              "kind": "hours",
-              "before": "10：45～16：30\nただし、毎週月曜・年末年始はお休みです。\n（月曜日が祝日・振替休日の場合は翌日が休みとなります。）",
-              "after": "9:00～17:00（平日：建設部下水道課、土日祝日：日直室）"
-            },
-            {
-              "field": "condition",
-              "label": "配布条件",
-              "kind": "general",
-              "before": "公式情報を確認",
-              "after": "1人1枚、無料。事前予約・郵送不可。在庫がなくなり次第今年度分終了"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "36.461922",
-              "after": "36.44229"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "139.80838",
-              "after": "139.81471"
-            },
-            {
-              "field": "conditionUrl",
-              "label": "配布条件情報",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=09#mhcard_result",
-              "after": "https://www.town.mibu.tochigi.jp/docs/2023102000042/"
-            },
-            {
-              "field": "distributionStartsOn",
-              "label": "配布開始日",
-              "kind": "general",
-              "before": null,
-              "after": "2026-11-10"
-            },
-            {
-              "field": "facilityUrl",
-              "label": "施設情報",
-              "kind": "link",
-              "before": "https://omohaku.michinoeki-mibu.jp/",
-              "after": "https://www.town.mibu.tochigi.jp/docs/2023102000042/"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8Q8XFR65+Q9",
-              "after": "8Q8XCRR7+WV"
-            },
-            {
-              "field": "sourceUrl",
-              "label": "情報元",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=09#mhcard_result",
-              "after": "https://www.town.mibu.tochigi.jp/docs/2023102000042/"
             }
           ]
         }

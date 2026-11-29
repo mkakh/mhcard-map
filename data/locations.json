@@ -28340,7 +28340,7 @@
     "issuedOn": "2025/07/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-11-29",
     "legacyIds": [
       "20-軽井沢町-036"
     ],
@@ -28353,7 +28353,45 @@
     "geocodeQuery": "長野県北佐久郡軽井沢町大字軽井沢1178番地1186",
     "geocodeTitle": "長野県軽井沢町軽井沢１１７８番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q8W8JVM+4V"
+    "plusCode": "8Q8W8JVM+4V",
+    "distributionPlaces": [
+      {
+        "id": "place-karuizawa-sawayaka-hat",
+        "name": "軽井沢町都市施設さわやかハット事務所 2階",
+        "address": "長野県北佐久郡軽井沢町大字軽井沢1178番地1186",
+        "days": "平日・土日祝日",
+        "hours": "10:00～16:00",
+        "closed": "公式案内を確認",
+        "url": "https://www.town.karuizawa.lg.jp/page/14115.html",
+        "distributionMode": "regular",
+        "availabilityNote": "北口西側の階段を利用。エレベーターは停まらない。日本語版・英語版とも在庫なし（町公式、2026-11-29確認）",
+        "lat": 36.342827,
+        "lng": 138.634674,
+        "plusCode": "8Q8W8JVM+4V",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "長野県北佐久郡軽井沢町大字軽井沢1178番地1186",
+        "geocodeTitle": "長野県軽井沢町軽井沢１１７８番地",
+        "geocodedAt": "2026-07-05"
+      },
+      {
+        "id": "place-karuizawa-townhall-waterworks",
+        "name": "軽井沢町役場 上下水道課（8番窓口）",
+        "address": "長野県北佐久郡軽井沢町大字長倉2381番地1",
+        "days": "平日",
+        "hours": "8:30～17:15（開庁日のみ）",
+        "closed": "閉庁日",
+        "url": "https://www.town.karuizawa.lg.jp/page/14115.html",
+        "distributionMode": "regular",
+        "availabilityNote": "日本語版・英語版とも在庫なし（町公式、2026-11-29確認）。配布再開を意味しない",
+        "lat": 36.34853,
+        "lng": 138.5971,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "長野県北佐久郡軽井沢町大字長倉2381番地1 軽井沢町役場",
+        "geocodeTitle": "軽井沢町役場（カード別公式8番窓口・同名住所公式URL一致Places施設代表点・手動補正）",
+        "geocodedAt": "2026-11-29",
+        "plusCode": "8Q8W8HXW+CR"
+      }
+    ]
   },
   {
     "id": "20-321-b-01",
