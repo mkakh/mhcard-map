@@ -37967,5 +37967,23 @@
         "title": "協同組合土佐刃物流通センター（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
       }
     }
+  },
+  "長野県北佐久郡軽井沢町大字長倉2381番地1 軽井沢町役場": {
+    "reviewedResults": {
+      "distributionPlaces:20-321-a-01:place-karuizawa-townhall-waterworks": {
+        "lng": 138.5971,
+        "lat": 36.34853,
+        "title": "軽井沢町役場（カード別公式8番窓口・同名住所公式URL一致Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "北佐久郡軽井沢町大字長倉2381番地1 軽井沢町役場": {
+    "reviewedResults": {
+      "distributionPlaces:20-321-a-01:place-karuizawa-townhall-waterworks": {
+        "lng": 138.5971,
+        "lat": 36.34853,
+        "title": "軽井沢町役場（カード別公式8番窓口・同名住所公式URL一致Places施設代表点・手動補正）"
+      }
+    }
   }
 }
