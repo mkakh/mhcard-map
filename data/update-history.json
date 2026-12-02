@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:12:20.999Z",
+  "generatedAt": "2026-12-02T14:02:28.724Z",
   "updates": [
+    {
+      "id": "2026-12-02-85629e5bbee1",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:02:28.724Z",
+      "source": "公式案内: 品川12月休館日と山口D/E代替窓口の受付時間",
+      "totalChanges": 3,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "13-100-s-01",
+          "cardName": "東京都 品川区 S001",
+          "prefecture": "東京都",
+          "municipality": "東京都 品川区",
+          "changeType": "changed",
+          "headline": "休配日・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "2026年10～12月は催事のため月曜休館（祝日の場合は翌火曜）。休館日：10/13・10/19・10/26、11/2・11/9・11/16・11/24・11/30、12/7・12/14。年末年始12/29～1/3休館。通常は毎月第3火曜休館（期間中は上記の施設公式案内を優先）",
+              "after": "2026年10～12月は催事のため月曜休館（祝日の場合は翌火曜）。休館日：10/13・10/19・10/26、11/2・11/9・11/16・11/24・11/30、12/7・12/14・12/21・12/28。年末年始12/29～1/3休館。通常は毎月第3火曜休館（期間中は上記の施設公式案内を優先）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=13#mhcard_result",
+              "after": "https://isleshinagawa.com/archives/489"
+            }
+          ]
+        },
+        {
+          "locationId": "35-203-d-01",
+          "cardName": "山口市 D001",
+          "prefecture": "山口県",
+          "municipality": "山口市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "阿知須いぐらの館 / 山口県山口市阿知須3425 / 10：00～16：00 / 水・木曜日（祝日の場合は翌日）、年末年始はお休みです / 34.007854, 131.36177 / Plus Code 8Q6H2956+4P\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休館日 9：00～17：00 （上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC",
+              "after": "阿知須いぐらの館 / 山口県山口市阿知須3425 / 10：00～16：00 / 水・木曜日（祝日の場合は翌日）、年末年始はお休みです / 34.007854, 131.36177 / Plus Code 8Q6H2956+4P\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休館日 9：00～16：30 （上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "10：00～16：00\nただし、水・木曜日（祝日の場合は翌日）、年末年始はお休みです\n【休館日】9：00～17：00\n（上下水道局の開庁日のみ）",
+              "after": "10：00～16：00\nただし、水・木曜日（祝日の場合は翌日）、年末年始はお休みです\n【休館日】9：00～16：30\n（上下水道局の開庁日のみ）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=35#mhcard_result",
+              "after": "https://water-city-yamaguchi.com/for-kids/page_1089/"
+            }
+          ]
+        },
+        {
+          "locationId": "35-203-e-01",
+          "cardName": "山口市 E001",
+          "prefecture": "山口県",
+          "municipality": "山口市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "道の駅あいお / 山口県山口市秋穂東1520番地4 / 9:00～18:00 / 第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです / 34.028835, 131.45729 / Plus Code 8Q6H2FH4+GW\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休業日 9：00～17：00（上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC",
+              "after": "道の駅あいお / 山口県山口市秋穂東1520番地4 / 9:00～18:00 / 第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです / 34.028835, 131.45729 / Plus Code 8Q6H2FH4+GW\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休業日 9：00～16：30（上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9:00～18:00\nただし、第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです\n【休業日】9：00～17：00（上下水道局の開庁日のみ）",
+              "after": "9:00～18:00\nただし、第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです\n【休業日】9：00～16：30（上下水道局の開庁日のみ）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=35#mhcard_result",
+              "after": "https://water-city-yamaguchi.com/for-kids/page_1089/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-29-8297cea533b0",
       "date": "2026-11-29",
@@ -2773,41 +2872,6 @@
               "kind": "coordinates",
               "before": "8Q7XVG4X+MM",
               "after": "8Q7XVG4X+PJ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-d7c88b18f0e7",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T03:35:56.608Z",
-      "source": "浦河町公式の配布再開確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "01-607-a-01",
-          "cardName": "浦河町",
-          "prefecture": "北海道",
-          "municipality": "浦河町",
-          "changeType": "changed",
-          "headline": "配布再開",
-          "importance": "critical",
-          "fields": [
-            {
-              "field": "status",
-              "label": "配布状態",
-              "kind": "resumed",
-              "before": "休止中",
-              "after": "配布中"
-            },
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "在庫切れ。2026年9月15日時点、10月上旬に配布再開予定（浦河町公式、2026年9月16日更新）",
-              "after": "2026年10月1日から配布再開（浦河町公式、2026-11-10確認）"
             }
           ]
         }
