@@ -1,7 +1,35 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:02:28.724Z",
+  "generatedAt": "2026-12-02T14:07:11.268Z",
   "updates": [
+    {
+      "id": "2026-12-02-7216b8bb9854",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:07:11.268Z",
+      "source": "高槻市公式: 第30弾高槻やよいカード12/18配布予定を追加",
+      "totalChanges": 1,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "27-207-d-01",
+          "cardName": "高槻市 D001",
+          "prefecture": "大阪府",
+          "municipality": "高槻市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "高槻市 D001 / 大阪府 / 高槻市 / 安満遺跡公園事務室（ボーネルンドパークセンター内） / 大阪府高槻市八丁畷町12番3号"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-85629e5bbee1",
       "date": "2026-12-02",
@@ -2823,55 +2851,6 @@
               "kind": "coordinates",
               "before": "8Q8X74W6+P3",
               "after": "8Q8X74W6+W4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-23163f05f926",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T04:06:11.580Z",
-      "source": "富士見市A001 市役所同一敷地Serper施設代表点の3キー補正",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "11-235-a-01",
-          "cardName": "富士見市",
-          "prefecture": "埼玉県",
-          "municipality": "富士見市",
-          "changeType": "changed",
-          "headline": "配布場所一覧・緯度・経度などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM",
-              "after": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "35.856644",
-              "after": "35.85677"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "139.549149",
-              "after": "139.54909"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8Q7XVG4X+MM",
-              "after": "8Q7XVG4X+PJ"
             }
           ]
         }
