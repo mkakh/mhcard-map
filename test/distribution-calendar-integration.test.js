@@ -92,7 +92,7 @@ for (const language of ['Japanese', 'English']) {
     test(language + ' actual map respects inclusive bounds on ' + today, () => {
       const context = runtime(today);
       const place = { id: 'bounded', name: 'Fixture', lat: 35, lng: 139,
-        startsOn: '2026-12-18', endsOn: '2027-01-04', distributionCalendar: { days: '毎日' } };
+        startsOn: '2026-12-18', endsOn: '2027-01-04', distributionCalendar: { days: '平日' } };
       const card = { id: 'fixture', place: 'Fixture', distributionPlaces: [], englishVersionDistributionPlaces: [] };
       card[language === 'Japanese' ? 'distributionPlaces' : 'englishVersionDistributionPlaces'] = [place];
       const normalized = context.allDistributionPlaces(card)[0];
