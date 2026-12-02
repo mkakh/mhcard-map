@@ -53853,5 +53853,187 @@
     "geocodeTitle": "協同組合土佐刃物流通センター（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
     "geocodedAt": "2026-11-26",
     "plusCode": "8Q5MJM99+PV"
+  },
+  {
+    "id": "20-485-a-01",
+    "cardName": "白馬村 A001",
+    "prefecture": "長野県",
+    "municipality": "白馬村",
+    "place": "白馬村役場 上下水道課",
+    "address": "長野県北安曇郡白馬村大字北城7025番地",
+    "lat": 36.69814,
+    "lng": 137.86191,
+    "hours": "【平日】8:30～17:15／【土日祝日・年末年始】9:00～17:00",
+    "closed": "平日窓口は土日祝日・年末年始休み、休日窓口で配布",
+    "condition": "1人1枚、無料。郵送・予約不可",
+    "stock": "2026年12月18日から配布開始予定（自治体公式、2026-12-02確認）。開始前であり現在の在庫保証ではありません",
+    "status": "配布開始前",
+    "sourceUrl": "https://www.vill.hakuba.lg.jp/gyosei/kurashi_tetsuzuki/jogesuido/gesuido/15423.html",
+    "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/20-485-A-01.jpg",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18",
+    "sourceType": "official_public_body_page",
+    "coordinateAccuracy": "address",
+    "updatedAt": "2026-12-02",
+    "stockUrl": "https://www.vill.hakuba.lg.jp/gyosei/kurashi_tetsuzuki/jogesuido/gesuido/15423.html",
+    "conditionUrl": "https://www.vill.hakuba.lg.jp/gyosei/kurashi_tetsuzuki/jogesuido/gesuido/15423.html",
+    "distributionStartsOn": "2026-12-18",
+    "distributionPlaces": [
+      {
+        "id": "place-hakuba-weekday",
+        "name": "白馬村役場 上下水道課",
+        "address": "長野県北安曇郡白馬村大字北城7025番地",
+        "days": "平日（年末年始を除く）",
+        "hours": "8:30～17:15",
+        "closed": "土日祝日・年末年始",
+        "url": "https://www.vill.hakuba.lg.jp/gyosei/kurashi_tetsuzuki/jogesuido/gesuido/15423.html",
+        "distributionMode": "regular",
+        "startsOn": "2026-12-18",
+        "lat": 36.69814,
+        "lng": 137.86191,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "長野県北安曇郡白馬村大字北城7025番地 白馬村役場 上下水道課",
+        "geocodeTitle": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正",
+        "geocodedAt": "2026-11-29",
+        "plusCode": "8Q8VMVX6+7Q",
+        "distributionCalendar": {
+          "days": "平日",
+          "holidayMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        }
+      },
+      {
+        "id": "place-hakuba-holiday",
+        "name": "白馬村役場 夜間休日窓口",
+        "address": "長野県北安曇郡白馬村大字北城7025番地",
+        "days": "土日祝日・年末年始",
+        "hours": "9:00～17:00",
+        "closed": "通常の平日",
+        "url": "https://www.vill.hakuba.lg.jp/gyosei/kurashi_tetsuzuki/jogesuido/gesuido/15423.html",
+        "distributionMode": "regular",
+        "startsOn": "2026-12-18",
+        "lat": 36.69814,
+        "lng": 137.86191,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "長野県北安曇郡白馬村大字北城7025番地 白馬村役場 夜間休日窓口",
+        "geocodeTitle": "白馬村役場 夜間休日窓口（カード別公式案内・同名施設Places代表点照合）・手動補正",
+        "geocodedAt": "2026-11-29",
+        "plusCode": "8Q8VMVX6+7Q",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "holidayMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        }
+      }
+    ],
+    "geocodeQuery": "長野県北安曇郡白馬村大字北城7025番地 白馬村役場 上下水道課",
+    "geocodeTitle": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正",
+    "geocodedAt": "2026-11-29",
+    "plusCode": "8Q8VMVX6+7Q"
+  },
+  {
+    "id": "47-350-a-01",
+    "cardName": "南風原町 A001",
+    "prefecture": "沖縄県",
+    "municipality": "南風原町",
+    "place": "南風原町役場 区画下水道課（庁舎4階）",
+    "address": "沖縄県島尻郡南風原町字兼城686番地",
+    "lat": 26.19109,
+    "lng": 127.72843,
+    "hours": "【平日】8:30～17:15／【土日・祝日】10:00～16:00（水曜日・年末年始を除く）",
+    "closed": "観光案内所は水曜日、年末年始。役場は閉庁日",
+    "condition": "1人1枚手渡し。代理受取・事前予約・在庫切れに伴う後日郵送不可。転売目的不可。年末年始の具体日付12/29～1/3は過年度の運営者案内を参考にした暫定設定（2026-12-02確認）。2026年度の施設別休業告知が異なる場合はそちらを優先",
+    "stock": "2026年12月18日から配布開始予定（自治体公式、2026-12-02確認）。開始前であり現在の在庫保証ではありません",
+    "status": "配布開始前",
+    "sourceUrl": "https://www.town.haebaru.lg.jp/soshiki/13/17572.html",
+    "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/47-350-A-01.jpg",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18",
+    "sourceType": "official_public_body_page",
+    "coordinateAccuracy": "address",
+    "updatedAt": "2026-12-02",
+    "stockUrl": "https://www.town.haebaru.lg.jp/soshiki/13/17572.html",
+    "conditionUrl": "https://www.town.haebaru.lg.jp/soshiki/13/17572.html",
+    "distributionStartsOn": "2026-12-18",
+    "distributionPlaces": [
+      {
+        "id": "place-haebaru-weekday",
+        "name": "南風原町役場 区画下水道課（庁舎4階）",
+        "address": "沖縄県島尻郡南風原町字兼城686番地",
+        "days": "平日",
+        "hours": "8:30～17:15",
+        "closed": "土日祝日・年末年始",
+        "url": "https://www.town.haebaru.lg.jp/soshiki/13/17572.html",
+        "distributionMode": "regular",
+        "startsOn": "2026-12-18",
+        "lat": 26.19109,
+        "lng": 127.72843,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "沖縄県島尻郡南風原町字兼城686番地 南風原町役場 区画下水道課（庁舎4階）",
+        "geocodeTitle": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正",
+        "geocodedAt": "2026-11-29",
+        "plusCode": "7QR95PRH+C9",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        }
+      },
+      {
+        "id": "place-haebaru-holiday",
+        "name": "はえばる観光案内所",
+        "address": "沖縄県島尻郡南風原町字喜屋武241番地1",
+        "days": "土日・祝日（水曜日・年末年始を除く）",
+        "hours": "10:00～16:00",
+        "closed": "水曜日、年末年始",
+        "url": "https://www.town.haebaru.lg.jp/soshiki/13/17572.html",
+        "distributionMode": "regular",
+        "startsOn": "2026-12-18",
+        "lat": 26.187304,
+        "lng": 127.73039,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "沖縄県島尻郡南風原町字喜屋武241番地1 はえばる観光案内所",
+        "geocodeTitle": "はえばる観光案内所（カード別公式案内・同名施設Places代表点照合）・手動補正",
+        "geocodedAt": "2026-11-29",
+        "facilityUrl": "https://www.town.haebaru.lg.jp/site/kankou/2326.html",
+        "plusCode": "7QR95PPJ+W5",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ],
+          "excludedWeekdays": [
+            3
+          ]
+        }
+      }
+    ],
+    "geocodeQuery": "沖縄県島尻郡南風原町字兼城686番地 南風原町役場 区画下水道課（庁舎4階）",
+    "geocodeTitle": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正",
+    "geocodedAt": "2026-11-29",
+    "plusCode": "7QR95PRH+C9"
   }
 ]

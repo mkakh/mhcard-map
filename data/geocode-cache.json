@@ -37990,5 +37990,97 @@
         "title": "軽井沢町役場（カード別公式8番窓口・同名住所公式URL一致Places施設代表点・手動補正）"
       }
     }
+  },
+  "長野県北安曇郡白馬村大字北城7025番地 白馬村役場 上下水道課": {
+    "reviewedResults": {
+      "location:20-485-a-01": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      },
+      "distributionPlaces:20-485-a-01:place-hakuba-weekday": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "北安曇郡白馬村大字北城7025番地 白馬村役場 上下水道課": {
+    "reviewedResults": {
+      "location:20-485-a-01": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      },
+      "distributionPlaces:20-485-a-01:place-hakuba-weekday": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 上下水道課（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "長野県北安曇郡白馬村大字北城7025番地 白馬村役場 夜間休日窓口": {
+    "reviewedResults": {
+      "distributionPlaces:20-485-a-01:place-hakuba-holiday": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 夜間休日窓口（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "北安曇郡白馬村大字北城7025番地 白馬村役場 夜間休日窓口": {
+    "reviewedResults": {
+      "distributionPlaces:20-485-a-01:place-hakuba-holiday": {
+        "lng": 137.86191,
+        "lat": 36.69814,
+        "title": "白馬村役場 夜間休日窓口（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "沖縄県島尻郡南風原町字兼城686番地 南風原町役場 区画下水道課（庁舎4階）": {
+    "reviewedResults": {
+      "location:47-350-a-01": {
+        "lng": 127.72843,
+        "lat": 26.19109,
+        "title": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      },
+      "distributionPlaces:47-350-a-01:place-haebaru-weekday": {
+        "lng": 127.72843,
+        "lat": 26.19109,
+        "title": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "島尻郡南風原町字兼城686番地 南風原町役場 区画下水道課（庁舎4階）": {
+    "reviewedResults": {
+      "location:47-350-a-01": {
+        "lng": 127.72843,
+        "lat": 26.19109,
+        "title": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      },
+      "distributionPlaces:47-350-a-01:place-haebaru-weekday": {
+        "lng": 127.72843,
+        "lat": 26.19109,
+        "title": "南風原町役場 区画下水道課（庁舎4階）（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "沖縄県島尻郡南風原町字喜屋武241番地1 はえばる観光案内所": {
+    "reviewedResults": {
+      "distributionPlaces:47-350-a-01:place-haebaru-holiday": {
+        "lng": 127.73039,
+        "lat": 26.187304,
+        "title": "はえばる観光案内所（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "島尻郡南風原町字喜屋武241番地1 はえばる観光案内所": {
+    "reviewedResults": {
+      "distributionPlaces:47-350-a-01:place-haebaru-holiday": {
+        "lng": 127.73039,
+        "lat": 26.187304,
+        "title": "はえばる観光案内所（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
   }
 }

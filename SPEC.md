@@ -344,6 +344,22 @@ If the form config is missing, the app shows a toast instead of opening the form
 
 ### 11.1 Location
 
+Distribution places may opt into `distributionCalendar` (also supported for
+English-version places). It is an object with required `days`, exactly one of
+`平日`, `土日祝日`, or `土日`. This replaces only day matching;
+`startsOn`/`endsOn` still apply inclusively and display `days` remains prose.
+Optional unique arrays: `excludedWeekdays` (integers 0=Sunday through 6=Saturday),
+`closedMonthDays` (real zero-padded `MM-DD` dates), and `holidayMonthDays`
+(annual dates treated as holidays: selected by `土日祝日`, excluded by the other
+modes). Explicit closures win over annual and public holidays. February 29 is
+valid and matches only leap days. Unknown keys/invalid values fail validation
+and fail closed at runtime. Without this opt-in, existing matching is unchanged;
+no natural-language closure parsing is performed. Existing national-holiday
+coverage remains 2026–2027; outside it, ordinary weekdays are not guessed, but
+weekends and explicit annual overrides remain usable. A closed in-range calendar
+returns no primary desk rather than falling back to a closed place.
+
+
 Primary file:
 
 ```text
