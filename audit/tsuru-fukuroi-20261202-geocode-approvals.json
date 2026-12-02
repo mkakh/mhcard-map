@@ -1,6 +1,6 @@
 {
-  "baseCommit": "5dd5ce33a75098d222aefa3ded4842c193965962",
-  "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+  "baseCommit": "c1538e9fb4cba4b4092b1d5bcd965a459b7f3ee5",
+  "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
   "reviewedOn": "2026-12-02",
   "targets": [
     {
@@ -15,7 +15,7 @@
       "evidence": "Exact same city hall address and campus as existing reviewed A001 coordinate. Reuse spatial evidence only: old weekday-only hours/closures in JSON are stale and must not be inherited. Point represents cityhall campus, not individually surveyed guardroom.",
       "places": null,
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=35.551655,138.90549",
       "decision": "adopt"
     },
@@ -41,7 +41,7 @@
         "variantReport": "/tmp/mh-dec2-places-tsuru-museum-variant.txt"
       },
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=35.549744,138.90498",
       "decision": "coordinate approved; runtime pin held"
     },
@@ -57,7 +57,7 @@
       "evidence": "Exact same city hall address and campus as existing reviewed A001 coordinate. Reuse spatial evidence only: old weekday-only hours/closures in JSON are stale and must not be inherited. Point represents cityhall campus, not individually surveyed guardroom.",
       "places": null,
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=35.551655,138.90549",
       "decision": "adopt"
     },
@@ -82,7 +82,7 @@
         "rawReport": "/tmp/mh-dec2-places-cosmos.json"
       },
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=34.75079,137.92572",
       "decision": "adopt"
     },
@@ -107,7 +107,7 @@
         "rawReport": "/tmp/mh-dec2-places-fukuroi-cityhall.json"
       },
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=34.750156,137.92441",
       "decision": "adopt"
     },
@@ -132,7 +132,7 @@
         "rawReport": "/tmp/mh-dec2-places-fukuroi-tourism-variant.txt"
       },
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=34.741598,137.925949",
       "decision": "adopt"
     },
@@ -157,9 +157,13 @@
         "rawReport": "/tmp/mh-dec2-places-cosmos.json"
       },
       "reviewedOn": "2026-12-02",
-      "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
       "mapUrl": "https://www.google.com/maps?q=34.75079,137.92572",
       "decision": "adopt"
     }
-  ]
+  ],
+  "originalApprovalBaseline": {
+    "baseCommit": "5dd5ce33a75098d222aefa3ded4842c193965962",
+    "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e"
+  }
 }

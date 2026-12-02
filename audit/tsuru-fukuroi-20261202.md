@@ -33,3 +33,6 @@
 - No browser/deployment/live-site claim: local data candidate verified through actual production map functions. Parent performs fresh independent review before integration. No push/PR/merge.
 
 - Post-history validate:data: 1339 passed; npm test: 180/180 passed; git diff --check passed. Original cache equality after removing only new target results verified. Existing history policy retains 24 batches: oldest baseline batch pruned automatically; other 23 baseline batches unchanged.
+
+## Latest integration — 2026-12-02
+Merged calendar candidate c1538e9fb4cba4b4092b1d5bcd965a459b7f3ee5, including official follow-up 40 and English temporal-bound fixes. Rebound the unchanged seven approvals to exact snapshot SHA256 4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e; no target coordinates or sources changed. Existing 1337 records remain equal. Original approval baseline retained in JSON. History regenerated from this exact snapshot; newest 23 calendar batches retained and two-card addition only. All 188 tests passed (49 integration), validate1339, geocode0, diff-check clean. Parent still verifies eventual main ancestry and independent final review before publication.
