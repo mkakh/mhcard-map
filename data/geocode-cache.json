@@ -6562,6 +6562,16 @@
         "lng": 138.90549,
         "lat": 35.551655,
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "location:19-204-c-01": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "distributionPlaces:19-204-c-01:place-tsuru-c-cityhall-december": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
       }
     }
   },
@@ -21346,6 +21356,16 @@
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
       },
       "distributionPlaces:19-204-a-01:place-tsuru-a-cityhall-from-20261218": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "location:19-204-c-01": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "distributionPlaces:19-204-c-01:place-tsuru-c-cityhall-december": {
         "lng": 138.90549,
         "lat": 35.551655,
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
@@ -38080,6 +38100,47 @@
         "lng": 127.73039,
         "lat": 26.187304,
         "title": "はえばる観光案内所（カード別公式案内・同名施設Places代表点照合）・手動補正"
+      }
+    }
+  },
+  "ミュージアム都留 山梨県都留市上谷1-5-1": {
+    "reviewedResults": {
+      "distributionPlaces:19-204-c-01:place-tsuru-c-museum-held": {
+        "lng": 138.90498,
+        "lat": 35.549744,
+        "title": "ミュージアム都留（カード別市公式案内・施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "袋井市役所東分庁舎 コスモス館 静岡県袋井市新屋2-4-1": {
+    "reviewedResults": {
+      "location:22-216-a-01": {
+        "lng": 137.92572,
+        "lat": 34.75079,
+        "title": "袋井市役所 東分庁舎 コスモス館（カード別市公式案内・施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:22-216-a-01:place-fukuroi-cosmos-opening-day": {
+        "lng": 137.92572,
+        "lat": 34.75079,
+        "title": "袋井市役所 東分庁舎 コスモス館（カード別市公式案内・施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "袋井市役所 静岡県袋井市新屋1-1-1": {
+    "reviewedResults": {
+      "distributionPlaces:22-216-a-01:place-fukuroi-cityhall-weekday": {
+        "lng": 137.92441,
+        "lat": 34.750156,
+        "title": "袋井市役所（カード別市公式案内・施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "袋井市観光案内所": {
+    "reviewedResults": {
+      "distributionPlaces:22-216-a-01:place-fukuroi-tourism-holiday": {
+        "lng": 137.925949,
+        "lat": 34.741598,
+        "title": "袋井市観光協会（カード別市公式案内・施設代表点照合・手動補正）"
       }
     }
   }

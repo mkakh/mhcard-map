@@ -1,7 +1,53 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:23:38.291Z",
+  "generatedAt": "2026-12-02T14:28:40.775Z",
   "updates": [
+    {
+      "id": "2026-12-02-a5727e222dfd",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:28:40.775Z",
+      "source": "都留市C001・袋井市A001の公式配布開始日別窓口を追加（博物館ピンは休館表現不足で保留）",
+      "totalChanges": 2,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "19-204-c-01",
+          "cardName": "都留市 C001",
+          "prefecture": "山梨県",
+          "municipality": "都留市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "都留市 C001 / 山梨県 / 都留市 / 都留市役所 上下水道課 下水道担当窓口（土日祝日は守衛室） / 山梨県都留市上谷1-1-1"
+            }
+          ]
+        },
+        {
+          "locationId": "22-216-a-01",
+          "cardName": "袋井市 A001",
+          "prefecture": "静岡県",
+          "municipality": "袋井市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "袋井市 A001 / 静岡県 / 袋井市 / 袋井市役所東分庁舎（コスモス館）1階大会議室 / 静岡県袋井市新屋2-4-1"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-9e61e55919c2",
       "date": "2026-12-02",
@@ -3006,55 +3052,6 @@
               "kind": "location",
               "before": "【平日・土日】熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 9:00～21:00 / 毎週火曜日(祝日の場合を除く)はお休みです / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】リブワーク藤崎台球場 / 熊本県熊本市中央区宮内4番1号 / 9:00～17:00 / 年末年始（12/29〜1/3）はお休みです / 32.805843, 130.6987 / Plus Code 8Q4GRM4X+8F",
               "after": "【平日・土日】熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 9:00～21:00 / 毎週火曜日(祝日の場合を除く)はお休みです / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】リブワーク藤崎台球場 / 熊本県熊本市中央区宮内4番1号 / 9:00～17:00 / 年末年始（12/29〜1/3）はお休みです / 32.80675, 130.69807 / Plus Code 8Q4GRM4X+M6"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-dce1fad587d5",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T08:06:14.909Z",
-      "source": "鹿追町A001配布窓口の同名施設代表点を確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "01-634-a-01",
-          "cardName": "鹿追町 A001",
-          "prefecture": "北海道",
-          "municipality": "鹿追町",
-          "changeType": "changed",
-          "headline": "配布場所一覧・緯度・経度などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "観光インフォメーションデスク（道の駅しかおい裏プレハブ） / 北海道河東郡鹿追町東町3丁目2-7 / 有効期間 2026-08-24から / 通常配布 / 月・火・金・土・日 4月～10月 9:00～17:00、11月～3月 10:00～16:00 / 年末年始 / 43.097996, 142.98846 / Plus Code 8RM43XXQ+59\n鹿追町役場商工観光課（2階） / 北海道河東郡鹿追町東町1丁目15番地1 / 有効期間 2026-08-24から / 通常配布 / 水・木 8:30～17:15 / 年末年始 / 43.098904, 142.98895 / Plus Code 8RM43XXQ+HH",
-              "after": "観光インフォメーションデスク（道の駅しかおい裏プレハブ） / 北海道河東郡鹿追町東町3丁目2-7 / 有効期間 2026-08-24から / 通常配布 / 月・火・金・土・日 4月～10月 9:00～17:00、11月～3月 10:00～16:00 / 年末年始 / 43.09814, 142.98836 / Plus Code 8RM43XXQ+78\n鹿追町役場商工観光課（2階） / 北海道河東郡鹿追町東町1丁目15番地1 / 有効期間 2026-08-24から / 通常配布 / 水・木 8:30～17:15 / 年末年始 / 43.098904, 142.98895 / Plus Code 8RM43XXQ+HH"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "43.097996",
-              "after": "43.09814"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "142.98846",
-              "after": "142.98836"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8RM43XXQ+59",
-              "after": "8RM43XXQ+78"
             }
           ]
         }

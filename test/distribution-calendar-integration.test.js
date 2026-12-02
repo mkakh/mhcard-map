@@ -86,3 +86,59 @@ test("normalization preserves opt-in values without inferring rules from prose",
     assert.deepEqual(Array.from(context.toLocationFeatureCollection([card]).features, (feature) => feature.properties.placeId), expected);
   }
 });
+
+const tsuruC = cards.find((card) => card.id === "19-204-c-01");
+const fukuroi = cards.find((card) => card.id === "22-216-a-01");
+const boundaryCases = [
+  ["2026-12-17", null, null],
+  ["2026-12-18", "cityhall-december", "cosmos-opening-day"],
+  ["2026-12-19", "cityhall-december", "tourism-holiday"],
+  ["2026-12-20", "cityhall-december", "tourism-holiday"],
+  ["2026-12-21", "cityhall-december", "cityhall-weekday"],
+  ["2026-12-26", "cityhall-december", "tourism-holiday"],
+  ["2026-12-28", "cityhall-december", "cityhall-weekday"],
+  ...["2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03"].map((date) => [date, null, null]),
+  ["2027-01-04", null, "cityhall-weekday"],
+  ["2027-01-05", null, "cityhall-weekday"], // Museum official start, but runtime pin deliberately held.
+  ["2027-01-11", null, "tourism-holiday"], // Monday public holiday, museum may open: still held.
+  ["2027-01-12", null, "cityhall-weekday"], // Day after holiday, museum closed.
+  ["2027-01-18", null, "cityhall-weekday"], // Ordinary Monday museum closure.
+  ["2027-01-19", null, "cityhall-weekday"], // Third Tuesday museum closure.
+  ["2027-05-05", null, "tourism-holiday"],
+  ["2027-12-29", null, null],
+  ["2028-01-03", null, null],
+  ["2028-01-04", null, null] // Unpublished holiday year: existing conservative policy.
+];
+for (const [today, tsuruSuffix, fukuroiSuffix] of boundaryCases) {
+  test("Tsuru C001 / Fukuroi A001 real map features on " + today, () => {
+    const context = runtime(today);
+    for (const [card, prefix, suffix] of [[tsuruC, "place-tsuru-c-", tsuruSuffix], [fukuroi, "place-fukuroi-", fukuroiSuffix]]) {
+      assert.ok(card);
+      const expected = suffix ? [prefix + suffix] : [];
+      const all = context.allDistributionPlaces(card);
+      assert.equal(all.length, card.distributionPlaces.length);
+      assert.deepEqual(Array.from(context.MhcardAppUtils.activeDistributionPlaces(all), (place) => place.id), expected);
+      const features = context.toLocationFeatureCollection([card]).features;
+      assert.deepEqual(Array.from(features, (feature) => feature.properties.placeId), expected);
+      for (const feature of features) {
+        const place = card.distributionPlaces.find((item) => item.id === feature.properties.placeId);
+        assert.deepEqual(Array.from(feature.geometry.coordinates), [place.lng, place.lat]);
+        assert.equal(feature.properties.hours, place.hours);
+      }
+    }
+  });
+}
+
+test("official identities and museum closure prose survive conservative hold", () => {
+  assert.match(tsuruC.imageUrl, /19-204-C-01\.jpg$/);
+  assert.match(fukuroi.imageUrl, /22-216-A-01\.jpg$/);
+  const museum = tsuruC.distributionPlaces.find((place) => place.id === "place-tsuru-c-museum-held");
+  assert.equal(museum.startsOn, "2027-01-05");
+  assert.equal(museum.hours, "9:00～16:00");
+  for (const term of ["月曜日", "祝日の翌日", "第3火曜日", "特別整理期間"]) assert.ok(museum.closed.includes(term), term);
+  assert.match(museum.availabilityNote, /地図|ピン/);
+  assert.equal(fukuroi.distributionPlaces[1].hours, "9:00～16:00");
+  const cityhall = cards.find((card) => card.id === "19-204-a-01");
+  assert.equal(tsuruC.lat, cityhall.lat);
+  assert.equal(tsuruC.lng, cityhall.lng);
+});
