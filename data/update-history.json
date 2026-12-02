@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:05:10.710Z",
+  "generatedAt": "2026-12-02T14:10:51.279Z",
   "updates": [
     {
       "id": "2026-12-02-9e61e55919c2",
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T14:05:10.710Z",
-      "source": "公式再確認: 白馬村・南風原町12月18日配布開始と日別窓口",
+      "generatedAt": "2026-12-02T14:10:51.279Z",
+      "source": "白馬村・南風原町の12/18配布予定と日別窓口を追加",
       "totalChanges": 2,
       "omittedChanges": 0,
       "changes": [
@@ -43,6 +43,105 @@
               "kind": "added",
               "before": null,
               "after": "南風原町 A001 / 沖縄県 / 南風原町 / 南風原町役場 区画下水道課（庁舎4階） / 沖縄県島尻郡南風原町字兼城686番地"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-85629e5bbee1",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:02:28.724Z",
+      "source": "公式案内: 品川12月休館日と山口D/E代替窓口の受付時間",
+      "totalChanges": 3,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "13-100-s-01",
+          "cardName": "東京都 品川区 S001",
+          "prefecture": "東京都",
+          "municipality": "東京都 品川区",
+          "changeType": "changed",
+          "headline": "休配日・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "2026年10～12月は催事のため月曜休館（祝日の場合は翌火曜）。休館日：10/13・10/19・10/26、11/2・11/9・11/16・11/24・11/30、12/7・12/14。年末年始12/29～1/3休館。通常は毎月第3火曜休館（期間中は上記の施設公式案内を優先）",
+              "after": "2026年10～12月は催事のため月曜休館（祝日の場合は翌火曜）。休館日：10/13・10/19・10/26、11/2・11/9・11/16・11/24・11/30、12/7・12/14・12/21・12/28。年末年始12/29～1/3休館。通常は毎月第3火曜休館（期間中は上記の施設公式案内を優先）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=13#mhcard_result",
+              "after": "https://isleshinagawa.com/archives/489"
+            }
+          ]
+        },
+        {
+          "locationId": "35-203-d-01",
+          "cardName": "山口市 D001",
+          "prefecture": "山口県",
+          "municipality": "山口市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "阿知須いぐらの館 / 山口県山口市阿知須3425 / 10：00～16：00 / 水・木曜日（祝日の場合は翌日）、年末年始はお休みです / 34.007854, 131.36177 / Plus Code 8Q6H2956+4P\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休館日 9：00～17：00 （上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC",
+              "after": "阿知須いぐらの館 / 山口県山口市阿知須3425 / 10：00～16：00 / 水・木曜日（祝日の場合は翌日）、年末年始はお休みです / 34.007854, 131.36177 / Plus Code 8Q6H2956+4P\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休館日 9：00～16：30 （上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "10：00～16：00\nただし、水・木曜日（祝日の場合は翌日）、年末年始はお休みです\n【休館日】9：00～17：00\n（上下水道局の開庁日のみ）",
+              "after": "10：00～16：00\nただし、水・木曜日（祝日の場合は翌日）、年末年始はお休みです\n【休館日】9：00～16：30\n（上下水道局の開庁日のみ）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=35#mhcard_result",
+              "after": "https://water-city-yamaguchi.com/for-kids/page_1089/"
+            }
+          ]
+        },
+        {
+          "locationId": "35-203-e-01",
+          "cardName": "山口市 E001",
+          "prefecture": "山口県",
+          "municipality": "山口市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "道の駅あいお / 山口県山口市秋穂東1520番地4 / 9:00～18:00 / 第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです / 34.028835, 131.45729 / Plus Code 8Q6H2FH4+GW\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休業日 9：00～17：00（上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC",
+              "after": "道の駅あいお / 山口県山口市秋穂東1520番地4 / 9:00～18:00 / 第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです / 34.028835, 131.45729 / Plus Code 8Q6H2FH4+GW\n山口市上下水道局下水道整備課 / 山口県山口市宮島町7番1号 / 休業日 9：00～16：30（上下水道局の開庁日のみ） / 34.164806, 131.48106 / Plus Code 8Q6H5F7J+WC"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9:00～18:00\nただし、第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです\n【休業日】9：00～17：00（上下水道局の開庁日のみ）",
+              "after": "9:00～18:00\nただし、第2・第4水曜日（祝日は除く）、12/31～1/3はお休みです\n【休業日】9：00～16：30（上下水道局の開庁日のみ）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=35#mhcard_result",
+              "after": "https://water-city-yamaguchi.com/for-kids/page_1089/"
             }
           ]
         }
@@ -2770,55 +2869,6 @@
               "kind": "coordinates",
               "before": "8Q8X74W6+P3",
               "after": "8Q8X74W6+W4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-23163f05f926",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T04:06:11.580Z",
-      "source": "富士見市A001 市役所同一敷地Serper施設代表点の3キー補正",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "11-235-a-01",
-          "cardName": "富士見市",
-          "prefecture": "埼玉県",
-          "municipality": "富士見市",
-          "changeType": "changed",
-          "headline": "配布場所一覧・緯度・経度などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM",
-              "after": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "35.856644",
-              "after": "35.85677"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "139.549149",
-              "after": "139.54909"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8Q7XVG4X+MM",
-              "after": "8Q7XVG4X+PJ"
             }
           ]
         }
