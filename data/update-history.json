@@ -1,7 +1,281 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:02:28.724Z",
+  "generatedAt": "2026-12-02T14:11:06.123Z",
   "updates": [
+    {
+      "id": "2026-12-02-0da1e444e65c",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:11:06.123Z",
+      "source": "カード別自治体公式: 配布再開・在庫切れ・残数案内を更新",
+      "totalChanges": 10,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "13-100-q101",
+          "cardName": "東京23区 Q101",
+          "prefecture": "東京都",
+          "municipality": "東京23区",
+          "changeType": "changed",
+          "headline": "配布再開",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "resumed",
+              "before": "休止中",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫終了（公式、2026-08-10確認）",
+              "after": "2026年10月5日から配布再開（区公式、2026-12-02確認。リアルタイム残数保証なし）"
+            }
+          ]
+        },
+        {
+          "locationId": "15-213-b-01",
+          "cardName": "燕市 B001",
+          "prefecture": "新潟県",
+          "municipality": "燕市",
+          "changeType": "changed",
+          "headline": "配布再開",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "resumed",
+              "before": "休止中",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫なし。2026年10月5日から配布休止中（11月上旬再開予定。再開は公式サイトで確認）",
+              "after": "在庫は十分あります（燕市公式、2026-12-02確認。残数保証なし）"
+            }
+          ]
+        },
+        {
+          "locationId": "18-206-a-01",
+          "cardName": "勝山市 A001",
+          "prefecture": "福井県",
+          "municipality": "勝山市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "2026年4月20日から配布を再開しています",
+              "after": "在庫なし（勝山市公式、2026年12月2日現在）"
+            }
+          ]
+        },
+        {
+          "locationId": "19-210-a-01",
+          "cardName": "甲斐市 A001",
+          "prefecture": "山梨県",
+          "municipality": "甲斐市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "在庫なし。2026年12月中旬再開予定、再開時市HP告知（公式2026-11-12更新、12-02確認）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=19#mhcard_result",
+              "after": "https://www.city.kai.yamanashi.jp/page/17190.html"
+            }
+          ]
+        },
+        {
+          "locationId": "20-208-b-01",
+          "cardName": "小諸市 B001",
+          "prefecture": "長野県",
+          "municipality": "小諸市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "在庫なし（配布再開予定未定。小諸市公式、2026-12-02確認）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=20#mhcard_result",
+              "after": "https://www.city.komoro.lg.jp/official/kurashi_tetsuzuki/jogesuido/gesuido/12271.html"
+            }
+          ]
+        },
+        {
+          "locationId": "22-221-b-01",
+          "cardName": "湖西市 B001",
+          "prefecture": "静岡県",
+          "municipality": "湖西市",
+          "changeType": "changed",
+          "headline": "在庫・配布状況を更新",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "公式情報を確認",
+              "after": "在庫残りわずか（2026-11-25時点）。近日中終了見込み、在庫切れ次第停止・来訪時配布不可の場合あり（公式12-02確認）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+              "after": "https://www.city.kosai.shizuoka.jp/soshikiichiran/gesuidoka/12799.html"
+            }
+          ]
+        },
+        {
+          "locationId": "25-206-c-01",
+          "cardName": "草津市 C001",
+          "prefecture": "滋賀県",
+          "municipality": "草津市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "2026年10月6日から配布再開（草津市公式）",
+              "after": "在庫切れにより配布一時休止（再配布時期未定。草津市公式、2026-12-02確認）"
+            }
+          ]
+        },
+        {
+          "locationId": "25-208-b-01",
+          "cardName": "栗東市 B001",
+          "prefecture": "滋賀県",
+          "municipality": "栗東市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "2,000枚発行予定",
+              "after": "在庫なし（栗東市公式、2026-12-02確認）"
+            }
+          ]
+        },
+        {
+          "locationId": "25-213-b-01",
+          "cardName": "東近江市 B001",
+          "prefecture": "滋賀県",
+          "municipality": "東近江市",
+          "changeType": "changed",
+          "headline": "配布再開",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "resumed",
+              "before": "休止中",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫なし（配布休止中）",
+              "after": "在庫あり（東近江市公式、2026-12-02確認。残数保証なし）"
+            }
+          ]
+        },
+        {
+          "locationId": "26-344-b-01",
+          "cardName": "宇治田原町 B001",
+          "prefecture": "京都府",
+          "municipality": "宇治田原町",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり",
+              "after": "在庫なし。配布一時休止、再開時期未定（宇治田原町公式、2026-12-02確認）"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-85629e5bbee1",
       "date": "2026-12-02",
@@ -2823,55 +3097,6 @@
               "kind": "coordinates",
               "before": "8Q8X74W6+P3",
               "after": "8Q8X74W6+W4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-23163f05f926",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T04:06:11.580Z",
-      "source": "富士見市A001 市役所同一敷地Serper施設代表点の3キー補正",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "11-235-a-01",
-          "cardName": "富士見市",
-          "prefecture": "埼玉県",
-          "municipality": "富士見市",
-          "changeType": "changed",
-          "headline": "配布場所一覧・緯度・経度などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.856644, 139.549149 / Plus Code 8Q7XVG4X+MM",
-              "after": "富士見市役所下水道課 / 埼玉県富士見市大字鶴馬1800番地の1（分館3階） / 平日 8：30～17：15 / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ\n富士見市役所警備員室 / 埼玉県富士見市大字鶴馬1800番地の1（本庁舎地下1階） / 土日祝日 9：00～17：00 / 年末年始はお休みです / 35.85677, 139.54909 / Plus Code 8Q7XVG4X+PJ"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "35.856644",
-              "after": "35.85677"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "139.549149",
-              "after": "139.54909"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8Q7XVG4X+MM",
-              "after": "8Q7XVG4X+PJ"
             }
           ]
         }
