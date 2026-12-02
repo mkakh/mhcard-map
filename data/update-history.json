@@ -1,7 +1,53 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:12:20.999Z",
+  "generatedAt": "2026-12-02T14:05:10.710Z",
   "updates": [
+    {
+      "id": "2026-12-02-9e61e55919c2",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:05:10.710Z",
+      "source": "公式再確認: 白馬村・南風原町12月18日配布開始と日別窓口",
+      "totalChanges": 2,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "20-485-a-01",
+          "cardName": "白馬村 A001",
+          "prefecture": "長野県",
+          "municipality": "白馬村",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "白馬村 A001 / 長野県 / 白馬村 / 白馬村役場 上下水道課 / 長野県北安曇郡白馬村大字北城7025番地"
+            }
+          ]
+        },
+        {
+          "locationId": "47-350-a-01",
+          "cardName": "南風原町 A001",
+          "prefecture": "沖縄県",
+          "municipality": "南風原町",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "南風原町 A001 / 沖縄県 / 南風原町 / 南風原町役場 区画下水道課（庁舎4階） / 沖縄県島尻郡南風原町字兼城686番地"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-11-29-8297cea533b0",
       "date": "2026-11-29",
@@ -2773,41 +2819,6 @@
               "kind": "coordinates",
               "before": "8Q7XVG4X+MM",
               "after": "8Q7XVG4X+PJ"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-d7c88b18f0e7",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T03:35:56.608Z",
-      "source": "浦河町公式の配布再開確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "01-607-a-01",
-          "cardName": "浦河町",
-          "prefecture": "北海道",
-          "municipality": "浦河町",
-          "changeType": "changed",
-          "headline": "配布再開",
-          "importance": "critical",
-          "fields": [
-            {
-              "field": "status",
-              "label": "配布状態",
-              "kind": "resumed",
-              "before": "休止中",
-              "after": "配布中"
-            },
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "在庫切れ。2026年9月15日時点、10月上旬に配布再開予定（浦河町公式、2026年9月16日更新）",
-              "after": "2026年10月1日から配布再開（浦河町公式、2026-11-10確認）"
             }
           ]
         }

@@ -1,3 +1,4 @@
+import "../app-utils.js";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import {
@@ -260,6 +261,10 @@ function validateDistributionPlaces(label, distributionPlaces, fieldName = "dist
       fail(`${placeLabel}: unknown coordinateAccuracy ${place.coordinateAccuracy}`);
     }
 
+    if (place.distributionCalendar !== undefined) {
+      globalThis.MhcardAppUtils.distributionCalendarErrors(place.distributionCalendar)
+        .forEach((error) => fail(placeLabel + ": distributionCalendar " + error));
+    }
     validateIsoDate(placeLabel, "startsOn", place.startsOn);
     validateIsoDate(placeLabel, "endsOn", place.endsOn);
     if (place.startsOn && place.endsOn && place.startsOn > place.endsOn) {
