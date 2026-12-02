@@ -86,3 +86,19 @@ test("normalization preserves opt-in values without inferring rules from prose",
     assert.deepEqual(Array.from(context.toLocationFeatureCollection([card]).features, (feature) => feature.properties.placeId), expected);
   }
 });
+
+for (const language of ['Japanese', 'English']) {
+  for (const [today, expected] of [['2026-12-17', []], ['2026-12-18', ['bounded']], ['2027-01-04', ['bounded']], ['2027-01-05', []]]) {
+    test(language + ' actual map respects inclusive bounds on ' + today, () => {
+      const context = runtime(today);
+      const place = { id: 'bounded', name: 'Fixture', lat: 35, lng: 139,
+        startsOn: '2026-12-18', endsOn: '2027-01-04', distributionCalendar: { days: '毎日' } };
+      const card = { id: 'fixture', place: 'Fixture', distributionPlaces: [], englishVersionDistributionPlaces: [] };
+      card[language === 'Japanese' ? 'distributionPlaces' : 'englishVersionDistributionPlaces'] = [place];
+      const normalized = context.allDistributionPlaces(card)[0];
+      assert.equal(normalized.startsOn, place.startsOn);
+      assert.equal(normalized.endsOn, place.endsOn);
+      assert.deepEqual(Array.from(context.toLocationFeatureCollection([card]).features, f => f.properties.placeId), expected);
+    });
+  }
+}
