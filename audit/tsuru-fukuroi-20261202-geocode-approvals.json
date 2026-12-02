@@ -1,0 +1,169 @@
+{
+  "baseCommit": "c1538e9fb4cba4b4092b1d5bcd965a459b7f3ee5",
+  "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+  "reviewedOn": "2026-12-02",
+  "targets": [
+    {
+      "targetId": "distributionPlaces:19-204-c-01:place-tsuru-c-cityhall-december",
+      "approvedCoordinates": {
+        "lat": 35.551655,
+        "lng": 138.90549
+      },
+      "officialUrl": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
+      "facilityUrl": null,
+      "coordinateSource": "reuse existing reviewed record; no Places lookup for Tsuru cityhall",
+      "evidence": "Exact same city hall address and campus as existing reviewed A001 coordinate. Reuse spatial evidence only: old weekday-only hours/closures in JSON are stale and must not be inherited. Point represents cityhall campus, not individually surveyed guardroom.",
+      "places": null,
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=35.551655,138.90549",
+      "decision": "adopt"
+    },
+    {
+      "targetId": "distributionPlaces:19-204-c-01:place-tsuru-c-museum-held",
+      "approvedCoordinates": {
+        "lat": 35.549744,
+        "lng": 138.90498
+      },
+      "officialUrl": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
+      "facilityUrl": "https://www.city.tsuru.yamanashi.jp/shigai/kankojoho/dento_bunka/1/8264.html",
+      "coordinateSource": "Serper Places via /home/openclaw/workspaces/mhcard-map/tools/web-search.sh --type places; provider notices verified",
+      "evidence": "Places full-address and name-only queries return same exact museum name and government museum URL; directly opening returned website verifies exact named museum, full official address, phone, and the same card-specific Jan5 notice. Missing address/phone in Places result are recorded as null, not fabricated. Same facility representative point accepted; not doorway survey.",
+      "places": {
+        "query": "ミュージアム都留 山梨県都留市上谷1-5-1",
+        "title": "ミュージアム都留",
+        "address": null,
+        "phone": null,
+        "website": "https://www.city.tsuru.yamanashi.jp/soshiki/shougaigakushuu/museum_tsuru/1340.html",
+        "lat": 35.549744,
+        "lng": 138.90498,
+        "rawReport": "/tmp/mh-dec2-places-tsuru-museum.json",
+        "variantReport": "/tmp/mh-dec2-places-tsuru-museum-variant.txt"
+      },
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=35.549744,138.90498",
+      "decision": "coordinate approved; runtime pin held"
+    },
+    {
+      "targetId": "location:19-204-c-01",
+      "approvedCoordinates": {
+        "lat": 35.551655,
+        "lng": 138.90549
+      },
+      "officialUrl": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
+      "facilityUrl": null,
+      "coordinateSource": "reuse existing reviewed record; no Places lookup for Tsuru cityhall",
+      "evidence": "Exact same city hall address and campus as existing reviewed A001 coordinate. Reuse spatial evidence only: old weekday-only hours/closures in JSON are stale and must not be inherited. Point represents cityhall campus, not individually surveyed guardroom.",
+      "places": null,
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=35.551655,138.90549",
+      "decision": "adopt"
+    },
+    {
+      "targetId": "distributionPlaces:22-216-a-01:place-fukuroi-cosmos-opening-day",
+      "approvedCoordinates": {
+        "lat": 34.75079,
+        "lng": 137.92572
+      },
+      "officialUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
+      "facilityUrl": "https://www.city.fukuroi.shizuoka.jp/soshiki/4/city_promotion/shisetsu/8488.html",
+      "coordinateSource": "Serper Places via /home/openclaw/workspaces/mhcard-map/tools/web-search.sh --type places; provider notices verified",
+      "evidence": "Exact building name and full street/lot address match official card and facility page. Postal code differs from city official mailing code 437-8666, but street identity matches. Official map ll=34.7509299,137.9256587 is a viewport parameter, not replacement authority. Same identified facility representative point accepted; not doorway survey.",
+      "places": {
+        "query": "袋井市役所東分庁舎 コスモス館 静岡県袋井市新屋2-4-1",
+        "title": "袋井市役所 東分庁舎 コスモス館",
+        "address": "〒437-0013 静岡県袋井市新屋２丁目４−１",
+        "phone": null,
+        "website": null,
+        "lat": 34.75079,
+        "lng": 137.92572,
+        "rawReport": "/tmp/mh-dec2-places-cosmos.json"
+      },
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=34.75079,137.92572",
+      "decision": "adopt"
+    },
+    {
+      "targetId": "distributionPlaces:22-216-a-01:place-fukuroi-cityhall-weekday",
+      "approvedCoordinates": {
+        "lat": 34.750156,
+        "lng": 137.92441
+      },
+      "officialUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
+      "facilityUrl": "https://www.city.fukuroi.shizuoka.jp/shiseijoho/shisetsu/shiyakusho/index.html",
+      "coordinateSource": "Serper Places via /home/openclaw/workspaces/mhcard-map/tools/web-search.sh --type places; provider notices verified",
+      "evidence": "Exact city hall name, full address, official site and phone match. Facility representative point covers the 3F counter; not doorway survey.",
+      "places": {
+        "query": "袋井市役所 静岡県袋井市新屋1-1-1",
+        "title": "袋井市役所",
+        "address": "〒437-8666 静岡県袋井市新屋１丁目１−１",
+        "phone": "0538-43-2111",
+        "website": "http://www.city.fukuroi.shizuoka.jp/",
+        "lat": 34.750156,
+        "lng": 137.92441,
+        "rawReport": "/tmp/mh-dec2-places-fukuroi-cityhall.json"
+      },
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=34.750156,137.92441",
+      "decision": "adopt"
+    },
+    {
+      "targetId": "distributionPlaces:22-216-a-01:place-fukuroi-tourism-holiday",
+      "approvedCoordinates": {
+        "lat": 34.741598,
+        "lng": 137.925949
+      },
+      "officialUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
+      "facilityUrl": "https://www.city.fukuroi.shizuoka.jp/soshiki/syougyou/1/shisetsu/11061.html",
+      "coordinateSource": "Serper Places via /home/openclaw/workspaces/mhcard-map/tools/web-search.sh --type places; provider notices verified",
+      "evidence": "Operator listing title differs from counter title but municipal facility page explicitly links same association/site/phone and exact address. Variant query supplies complete address/phone. Use precise variant result rather than rounded initial result 34.7416,137.92595. City map ll=34.7413607,137.9257748 is viewport, not authoritative doorway. Operator older hours 9:30–18:00 are superseded for card use by explicit municipal current 9–17.",
+      "places": {
+        "query": "袋井市観光案内所",
+        "title": "袋井市観光協会",
+        "address": "〒437-0023 静岡県袋井市高尾１２１１−１ JR袋井駅 北口正面",
+        "phone": "0538-43-1006",
+        "website": "http://www.fukuroi-kankou.jp/",
+        "lat": 34.741598,
+        "lng": 137.925949,
+        "rawReport": "/tmp/mh-dec2-places-fukuroi-tourism-variant.txt"
+      },
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=34.741598,137.925949",
+      "decision": "adopt"
+    },
+    {
+      "targetId": "location:22-216-a-01",
+      "approvedCoordinates": {
+        "lat": 34.75079,
+        "lng": 137.92572
+      },
+      "officialUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
+      "facilityUrl": "https://www.city.fukuroi.shizuoka.jp/soshiki/4/city_promotion/shisetsu/8488.html",
+      "coordinateSource": "Serper Places via /home/openclaw/workspaces/mhcard-map/tools/web-search.sh --type places; provider notices verified",
+      "evidence": "Exact building name and full street/lot address match official card and facility page. Postal code differs from city official mailing code 437-8666, but street identity matches. Official map ll=34.7509299,137.9256587 is a viewport parameter, not replacement authority. Same identified facility representative point accepted; not doorway survey.",
+      "places": {
+        "query": "袋井市役所東分庁舎 コスモス館 静岡県袋井市新屋2-4-1",
+        "title": "袋井市役所 東分庁舎 コスモス館",
+        "address": "〒437-0013 静岡県袋井市新屋２丁目４−１",
+        "phone": null,
+        "website": null,
+        "lat": 34.75079,
+        "lng": 137.92572,
+        "rawReport": "/tmp/mh-dec2-places-cosmos.json"
+      },
+      "reviewedOn": "2026-12-02",
+      "snapshotSha256": "4c2655bae946bb0315e0297963aadbc627ec89dd6ec9c12345dd4ef211fa612e",
+      "mapUrl": "https://www.google.com/maps?q=34.75079,137.92572",
+      "decision": "adopt"
+    }
+  ],
+  "originalApprovalBaseline": {
+    "baseCommit": "5dd5ce33a75098d222aefa3ded4842c193965962",
+    "snapshotSha256": "69151bb2a306061295a36c53eddf978c40ef1e2b942aa696b18d4cf16150d70e"
+  }
+}
