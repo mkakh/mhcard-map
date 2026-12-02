@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:11:06.123Z",
+  "generatedAt": "2026-12-02T14:14:58.172Z",
   "updates": [
     {
-      "id": "2026-12-02-0da1e444e65c",
+      "id": "2026-12-02-8e591d594ea8",
       "date": "2026-12-02",
-      "generatedAt": "2026-12-02T14:11:06.123Z",
+      "generatedAt": "2026-12-02T14:14:58.172Z",
       "source": "カード別自治体公式: 配布再開・在庫切れ・残数案内を更新",
       "totalChanges": 10,
       "omittedChanges": 0,
@@ -32,6 +32,13 @@
               "kind": "stock",
               "before": "在庫終了（公式、2026-08-10確認）",
               "after": "2026年10月5日から配布再開（区公式、2026-12-02確認。リアルタイム残数保証なし）"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "在庫終了のため配布休止。再開時期は未定",
+              "after": "1人1枚、配布窓口で手渡し。取り置き・郵送不可。転売不可。予告なく配布を中止する場合があります"
             }
           ]
         },
@@ -271,6 +278,34 @@
               "kind": "stock",
               "before": "在庫あり",
               "after": "在庫なし。配布一時休止、再開時期未定（宇治田原町公式、2026-12-02確認）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-7216b8bb9854",
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T14:07:11.268Z",
+      "source": "高槻市公式: 第30弾高槻やよいカード12/18配布予定を追加",
+      "totalChanges": 1,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "27-207-d-01",
+          "cardName": "高槻市 D001",
+          "prefecture": "大阪府",
+          "municipality": "高槻市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "高槻市 D001 / 大阪府 / 高槻市 / 安満遺跡公園事務室（ボーネルンドパークセンター内） / 大阪府高槻市八丁畷町12番3号"
             }
           ]
         }
@@ -3048,55 +3083,6 @@
               "kind": "coordinates",
               "before": "8Q8XHP7W+JC",
               "after": "8Q8XHP7W+HH"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-8cea84d48467",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T06:30:16.179Z",
-      "source": "群馬県カード平日配布施設代表点の個別確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "10-000-a-01",
-          "cardName": "群馬県 （流域下水道）",
-          "prefecture": "群馬県",
-          "municipality": "群馬県",
-          "changeType": "changed",
-          "headline": "配布場所一覧・緯度・経度などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "群馬県県土整備部 下水道総合事務所 / 群馬県佐波郡玉村町上之手1846-1 / 平日 9:00～12:00、13:00〜17:00 / 36.296803, 139.110229 / Plus Code 8Q8X74W6+P3\n玉村町総合運動公園 管理棟 / 群馬県佐波郡玉村町宇貫481 / 土日祝日 9:00～16:00 / ※ただし年末年始（12/29～1/3）はお休みです / 36.291649, 139.103012 / Plus Code 8Q8X74R3+M6",
-              "after": "群馬県県土整備部 下水道総合事務所 / 群馬県佐波郡玉村町上之手1846-1 / 平日 9:00～12:00、13:00〜17:00 / 36.29737, 139.11032 / Plus Code 8Q8X74W6+W4\n玉村町総合運動公園 管理棟 / 群馬県佐波郡玉村町宇貫481 / 土日祝日 9:00～16:00 / ※ただし年末年始（12/29～1/3）はお休みです / 36.291649, 139.103012 / Plus Code 8Q8X74R3+M6"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "36.296803",
-              "after": "36.29737"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "139.110229",
-              "after": "139.11032"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8Q8X74W6+P3",
-              "after": "8Q8X74W6+W4"
             }
           ]
         }
