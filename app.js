@@ -1077,6 +1077,8 @@ function normalizeDistributionPlaces(sourcePlaces, location) {
       plusCode: place.plusCode || "",
       days: place.days || "",
       distributionCalendar: place.distributionCalendar,
+      startsOn: place.startsOn || "",
+      endsOn: place.endsOn || "",
       hours: place.hours || "",
       closed: place.closed || "",
       url: place.url || place.facilityUrl || location.facilityUrl || "",
