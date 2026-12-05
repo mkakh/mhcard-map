@@ -5722,6 +5722,11 @@
         "lng": 138.8043398,
         "lat": 37.4557425,
         "title": "手動補正: 長岡花火ミュージアム（喜多町707・施設代表点）"
+      },
+      "distributionPlaces:15-202-b-01:place-nagaoka-b-museum-until-20261218": {
+        "lng": 138.8043398,
+        "lat": 37.4557425,
+        "title": "手動補正: 長岡花火ミュージアム（喜多町707・施設代表点）"
       }
     }
   },
@@ -6586,6 +6591,11 @@
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
       },
       "distributionPlaces:19-204-c-01:place-tsuru-c-cityhall-december": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "distributionPlaces:19-204-a-01:place-tsuru-a-guardroom-from-20261218": {
         "lng": 138.90549,
         "lat": 35.551655,
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
@@ -20516,6 +20526,11 @@
         "lng": 138.8043398,
         "lat": 37.4557425,
         "title": "手動補正: 長岡花火ミュージアム（喜多町707・施設代表点）"
+      },
+      "distributionPlaces:15-202-b-01:place-nagaoka-b-museum-until-20261218": {
+        "lng": 138.8043398,
+        "lat": 37.4557425,
+        "title": "手動補正: 長岡花火ミュージアム（喜多町707・施設代表点）"
       }
     }
   },
@@ -21400,6 +21415,11 @@
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
       },
       "distributionPlaces:19-204-c-01:place-tsuru-c-cityhall-december": {
+        "lng": 138.90549,
+        "lat": 35.551655,
+        "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
+      },
+      "distributionPlaces:19-204-a-01:place-tsuru-a-guardroom-from-20261218": {
         "lng": 138.90549,
         "lat": 35.551655,
         "title": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）"
@@ -33001,7 +33021,19 @@
   "岐阜県中津川市新町2-34": {
     "lng": 137.505371,
     "lat": 35.497948,
-    "title": "岐阜県中津川市新町２番３４号"
+    "title": "岐阜県中津川市新町２番３４号",
+    "reviewedResults": {
+      "location:21-206-b-01": {
+        "lng": 137.5054,
+        "lat": 35.49794,
+        "title": "中津川市ひと・まちテラス（市カード別公式・同名同住所・市公式URL一致のSerper Places施設代表点。入口実測ではない・手動補正）"
+      },
+      "distributionPlaces:21-206-b-01:place-4e93f82792": {
+        "lng": 137.5054,
+        "lat": 35.49794,
+        "title": "中津川市ひと・まちテラス（市カード別公式・同名同住所・市公式URL一致のSerper Places施設代表点。入口実測ではない・手動補正）"
+      }
+    }
   },
   "岐阜県加茂郡八百津町八百津3903番地2": {
     "lng": 137.141068,
@@ -37115,8 +37147,8 @@
   "神奈川県横須賀市汐入町1-1（ヴェルニー公園内） ヴェルニー公園管理事務所": {
     "reviewedResults": {
       "distributionPlaces:14-201-c-01:place-yokosuka-c-temporary-park-office": {
-        "lat": 35.284473,
         "lng": 139.6573,
+        "lat": 35.284473,
         "title": "ヴェルニー公園管理事務所（市公式カード配布先・Serper Places施設代表点・手動補正）"
       },
       "location:14-201-c-01": {
@@ -37129,8 +37161,8 @@
   "横須賀市汐入町1-1（ヴェルニー公園内） ヴェルニー公園管理事務所": {
     "reviewedResults": {
       "distributionPlaces:14-201-c-01:place-yokosuka-c-temporary-park-office": {
-        "lat": 35.284473,
         "lng": 139.6573,
+        "lat": 35.284473,
         "title": "ヴェルニー公園管理事務所（市公式カード配布先・Serper Places施設代表点・手動補正）"
       },
       "location:14-201-c-01": {
@@ -37143,8 +37175,13 @@
   "神奈川県横須賀市汐入町1-1（ヴェルニー公園内） よこすか近代遺産ミュージアム ティボディエ邸": {
     "reviewedResults": {
       "distributionPlaces:14-201-c-01:place-yokosuka-c-museum-after-renewal": {
-        "lat": 35.283054,
         "lng": 139.65967,
+        "lat": 35.283054,
+        "title": "よこすか近代遺産ミュージアム ティボディエ邸（市公式カード配布先・Serper Places施設代表点・手動補正）"
+      },
+      "location:14-201-c-01": {
+        "lng": 139.65967,
+        "lat": 35.283054,
         "title": "よこすか近代遺産ミュージアム ティボディエ邸（市公式カード配布先・Serper Places施設代表点・手動補正）"
       }
     }
@@ -37152,8 +37189,13 @@
   "横須賀市汐入町1-1（ヴェルニー公園内） よこすか近代遺産ミュージアム ティボディエ邸": {
     "reviewedResults": {
       "distributionPlaces:14-201-c-01:place-yokosuka-c-museum-after-renewal": {
-        "lat": 35.283054,
         "lng": 139.65967,
+        "lat": 35.283054,
+        "title": "よこすか近代遺産ミュージアム ティボディエ邸（市公式カード配布先・Serper Places施設代表点・手動補正）"
+      },
+      "location:14-201-c-01": {
+        "lng": 139.65967,
+        "lat": 35.283054,
         "title": "よこすか近代遺産ミュージアム ティボディエ邸（市公式カード配布先・Serper Places施設代表点・手動補正）"
       }
     }
@@ -37842,6 +37884,11 @@
         "lng": 138.8043398,
         "lat": 37.4557425,
         "title": "道の駅ながおか花火館 フードコート内 観光案内所（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
+      },
+      "distributionPlaces:15-202-b-01:place-nagaoka-b-information-from-20261219": {
+        "lng": 138.8043398,
+        "lat": 37.4557425,
+        "title": "道の駅ながおか花火館 フードコート内 観光案内所（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
       }
     }
   },
@@ -37853,6 +37900,11 @@
         "title": "道の駅ながおか花火館 フードコート内 観光案内所（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
       },
       "distributionPlaces:15-202-h-01:place-nagaoka-h-regular": {
+        "lng": 138.8043398,
+        "lat": 37.4557425,
+        "title": "道の駅ながおか花火館 フードコート内 観光案内所（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
+      },
+      "distributionPlaces:15-202-b-01:place-nagaoka-b-information-from-20261219": {
         "lng": 138.8043398,
         "lat": 37.4557425,
         "title": "道の駅ながおか花火館 フードコート内 観光案内所（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
@@ -38251,6 +38303,114 @@
         "lng": 134.46986,
         "lat": 35.61028,
         "title": "道の駅 山陰海岸ジオパーク浜坂の郷 直売所（カード別公式と住所・公式URL一致のSerper Places施設代表点。窓口入口の実測点ではない・手動補正）"
+      }
+    }
+  },
+  "兵庫県加古川市加古川町溝之口503番地の2 加古川観光案内所": {
+    "reviewedResults": {
+      "location:28-210-a-01": {
+        "lng": 134.8398,
+        "lat": 34.76749,
+        "title": "加古川観光案内所（公式配布先・地図検索照合・手動補正）"
+      }
+    }
+  },
+  "加古川市加古川町溝之口503番地の2 加古川観光案内所": {
+    "reviewedResults": {
+      "location:28-210-a-01": {
+        "lng": 134.8398,
+        "lat": 34.76749,
+        "title": "加古川観光案内所（公式配布先・地図検索照合・手動補正）"
+      }
+    }
+  },
+  "栃木県さくら市喜連川4145-10": {
+    "reviewedResults": {
+      "location:09-214-b-01": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:09-214-b-01:kitsuregawa-launch": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:09-214-b-01:kitsuregawa-regular": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "さくら市喜連川4145-10": {
+    "reviewedResults": {
+      "location:09-214-b-01": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:09-214-b-01:kitsuregawa-launch": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:09-214-b-01:kitsuregawa-regular": {
+        "lng": 140.03264,
+        "lat": 36.7155,
+        "title": "道の駅きつれがわ（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "静岡県駿東郡清水町堂庭210番地の1": {
+    "reviewedResults": {
+      "location:22-341-a-01": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:22-341-a-01:shimizu-weekday": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:22-341-a-01:shimizu-holiday": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "駿東郡清水町堂庭210番地の1": {
+    "reviewedResults": {
+      "location:22-341-a-01": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:22-341-a-01:shimizu-weekday": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:22-341-a-01:shimizu-holiday": {
+        "lng": 138.90276,
+        "lat": 35.099037,
+        "title": "清水町役場（カード別自治体公式と同名同住所Serper Places施設代表点照合・手動補正）"
+      }
+    }
+  },
+  "中津川市新町2-34": {
+    "reviewedResults": {
+      "location:21-206-b-01": {
+        "lng": 137.5054,
+        "lat": 35.49794,
+        "title": "中津川市ひと・まちテラス（市カード別公式・同名同住所・市公式URL一致のSerper Places施設代表点。入口実測ではない・手動補正）"
+      },
+      "distributionPlaces:21-206-b-01:place-4e93f82792": {
+        "lng": 137.5054,
+        "lat": 35.49794,
+        "title": "中津川市ひと・まちテラス（市カード別公式・同名同住所・市公式URL一致のSerper Places施設代表点。入口実測ではない・手動補正）"
       }
     }
   }
