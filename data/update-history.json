@@ -1,7 +1,208 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:36:01.714Z",
+  "generatedAt": "2026-12-05T14:04:48.389Z",
   "updates": [
+    {
+      "id": "2026-12-05-a033f1b4da28",
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T14:04:48.389Z",
+      "source": "公式配布休止・窓口・季節時間の確認（2026-12-05）",
+      "totalChanges": 4,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "01-402-a-01",
+          "cardName": "岩内町",
+          "prefecture": "北海道",
+          "municipality": "岩内町",
+          "changeType": "changed",
+          "headline": "配布時間・休配日・配布条件などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【4～10月】9:00～18:00\n【11～3月】9:00～17:30\nただし、以下は休館日のため配布はお休みです\n月曜日（11/1～4/20まで）※月曜日が祝日の場合はその翌日\n年末年始（12/31～1/5）",
+              "after": "【4～10月】9:00～18:00\n【11～3月】9:00～17:00\n冬季は月曜日休館（祝日の場合は翌火曜日、11月～4月20日）。年末年始12/31～1/3休館"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "11月～4月20日の月曜日（祝日の場合は翌火曜日）、12/31～1/3"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "無料で1人1枚手渡し、予約・郵送不可。町のカード案内には旧冬季17:30・年末1/5までの表記が残るが、同じ施設・住所・電話番号の運営者現行案内（冬季17:00・12/31～1/3休館）を採用（2026-12-05確認）。カード固有の配布制限が別途公表された場合は再確認"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=01#mhcard_result",
+              "after": "https://www.town.iwanai.hokkaido.jp/くらし：下水道お知らせ/37636/"
+            },
+            {
+              "field": "facilityUrl",
+              "label": "施設情報",
+              "kind": "link",
+              "before": "http://www.iwanai-kanko.org/",
+              "after": "https://www.iwanai-kanko.org/"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=01#mhcard_result",
+              "after": "https://www.town.iwanai.hokkaido.jp/くらし：下水道お知らせ/37636/"
+            }
+          ]
+        },
+        {
+          "locationId": "08-215-a-01",
+          "cardName": "北茨城市",
+          "prefecture": "茨城県",
+          "municipality": "北茨城市",
+          "changeType": "changed",
+          "headline": "在庫・配布条件・配布条件情報などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "在庫あり（市公式、2026-12-05確認）"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "1人1枚無料・手渡し、郵送不可。平日は庁舎1階総合受付。土日祝・年末年始は庁舎1階守衛室。ただし第2・第4日曜日の開庁日（年末年始を除く）は庁舎1階市民課窓口。いずれも9:00～17:00"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=08#mhcard_result",
+              "after": "https://www.city.kitaibaraki.lg.jp/docs/2019121200037/"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=08#mhcard_result",
+              "after": "https://www.city.kitaibaraki.lg.jp/docs/2019121200037/"
+            }
+          ]
+        },
+        {
+          "locationId": "12-100-c-01",
+          "cardName": "千葉市 C001",
+          "prefecture": "千葉県",
+          "municipality": "千葉市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "BOTANICA MUSEUM横 特設配布会場 / 千葉県千葉市美浜区高浜7-2-4（稲毛海浜公園内） / 有効期間 2026-07-31～2026-08-02 / 初回イベント / 2026年7月31日～8月2日 10:00～17:00、18:00～22:00（8月2日は17:00終了） / 17:00～18:00は配布なし / 35.618214, 140.06479 / Plus Code 8R72J397+7W\nBOTANICA MUSEUM / 千葉県千葉市美浜区高浜7-2-4（稲毛海浜公園内） / 有効期間 2026-08-03から / 通常配布 / 施設営業日 施設の営業時間内 / 施設休館日 / 35.618214, 140.06479 / Plus Code 8R72J397+7W",
+              "after": "BOTANICA MUSEUM横 特設配布会場 / 千葉県千葉市美浜区高浜7-2-4（稲毛海浜公園内） / 有効期間 2026-07-31～2026-08-02 / 初回イベント / 2026年7月31日～8月2日 10:00～17:00、18:00～22:00（8月2日は17:00終了） / 17:00～18:00は配布なし / 35.618214, 140.06479 / Plus Code 8R72J397+7W\nBOTANICA MUSEUM / 千葉県千葉市美浜区高浜7-2-4（稲毛海浜公園内） / 有効期間 2026-08-03から / 通常配布 / 施設営業日 【4～9月】10:00～16:30、18:00～21:30\n【10～3月】10:00～15:30、17:00～21:30\n開館から最終入館まで配布。月曜日（祝日の場合は翌平日）および2026/12/28～2027/1/4は休館 / 月曜日（祝日の場合は翌平日）、2026/12/28～2027/1/4 / 35.618214, 140.06479 / Plus Code 8R72J397+7W"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【4月～9月】\n（昼）10:00～17:00（夜）18:00～22:00\n【10月～3月】\n（昼）10:00～16:00（夜）17:00～22:00\nただし、月曜日（祝日の場合は翌平日）はお休みです",
+              "after": "【4～9月】10:00～16:30、18:00～21:30\n【10～3月】10:00～15:30、17:00～21:30\n開館から最終入館まで配布。月曜日（祝日の場合は翌平日）および2026/12/28～2027/1/4は休館"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "月曜日（祝日の場合は翌平日）、2026/12/28～2027/1/4"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "1人1枚無料、郵送・予約不可。配布はBOTANICA MUSEUMの開館から最終入館まで。閉館時刻までではありません。2026/12/28～2027/1/4は休館（市カード案内・運営者公式、2026-12-05確認）"
+            }
+          ]
+        },
+        {
+          "locationId": "14-218-b-01",
+          "cardName": "綾瀬市 B001",
+          "prefecture": "神奈川県",
+          "municipality": "綾瀬市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "抽選当選者に配布",
+              "after": "在庫なし（市公式、2026-12-05確認）"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "綾瀬市役所 5階 商工振興課／指定土日は1階 市民ホール（抽選当選者のみ）",
+              "after": "配布休止中（旧受取窓口：綾瀬市役所。再配布場所未定）"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "綾瀬市役所 5階 商工振興課／指定土日は1階 市民ホール（抽選当選者のみ） / 神奈川県綾瀬市早川550番地 / 有効期間 2026-09-12～2026-10-30 / 限定配布 / 過去の抽選当選者受取期間（失効） 【平日（祝日除く）】9:00～16:00\n【2026年9月12日・10月17日】9:00～15:00\n【2026年10月3日・4日】13:00～17:00 / 祝日、指定日以外の土日、抽選当選者以外は配布対象外 / 35.437416, 139.42688 / Plus Code 8Q7XCCPG+XQ"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【平日（祝日除く）】9:00～16:00\n【2026年9月12日・10月17日】9:00～15:00\n【2026年10月3日・4日】13:00～17:00",
+              "after": "現在配布していません（2026年11月22日に在庫終了）"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "祝日、指定日以外の土日、抽選当選者以外は配布対象外",
+              "after": "配布休止中。11月24日以降の配布は実施しません"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "事前抽選の当選者本人に1枚のみ。本人確認書類と当選メールが必要。代理受取不可。配布期間は2026年9月12日～10月30日",
+              "after": "ドクターイエローのカードは2026年11月22日に在庫が全数終了。再配布情報は確定次第、市ホームページ・LINEで公表（2026-12-05確認）。過去の抽選・受取日程は失効"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-02-a5727e222dfd",
       "date": "2026-12-02",
@@ -3960,125 +4161,6 @@
               "kind": "link",
               "before": "http://www.town.aizubange.fukushima.jp/soshiki/28/7745.html",
               "after": "https://www.town.aizubange.fukushima.jp/soshiki/28/7745.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-10-d1f6f6bfa227",
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T12:46:48.023Z",
-      "source": "亘理町カード別曜日窓口と施設代表点を確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "04-361-a-01",
-          "cardName": "亘理町",
-          "prefecture": "宮城県",
-          "municipality": "亘理町",
-          "changeType": "changed",
-          "headline": "在庫・配布場所・住所などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "こちらからご確認ください",
-              "after": "配布状況は町公式案内を確認"
-            },
-            {
-              "field": "place",
-              "label": "配布場所",
-              "kind": "location",
-              "before": "亘理町立郷土資料館",
-              "after": "亘理町役場"
-            },
-            {
-              "field": "address",
-              "label": "住所",
-              "kind": "location",
-              "before": "宮城県亘理郡亘理町字西郷140",
-              "after": "宮城県亘理郡亘理町字悠里1"
-            },
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": null,
-              "after": "亘理町役場 2階上下水道課 / 宮城県亘理郡亘理町字悠里1 / 平日（年末年始を除く） 8:30～17:15 / 土日・祝日・年末年始 / 38.044193, 140.86748 / Plus Code 8RC22VV8+MX\n亘理町立郷土資料館 / 宮城県亘理郡亘理町字西郷140 / 土日 9:00～16:30 / 祝日・年末年始・資料館休館日は町公式案内を確認 / 38.040165, 140.86174 / Plus Code 8RC22VR6+3M\n亘理町役場 警備室 / 宮城県亘理郡亘理町字悠里1 / 祝日・年末年始 8:30～17:15 / 平日・土日（祝日を除く） / 38.044193, 140.86748 / Plus Code 8RC22VV8+MX"
-            },
-            {
-              "field": "hours",
-              "label": "配布時間",
-              "kind": "hours",
-              "before": "【平日】8：30～17：15\n【土日】9：00～16：30\n【祝日、年末年始】8：30～17：15",
-              "after": "【平日・祝日・年末年始】8:30～17:15\n【土日】9:00～16:30"
-            },
-            {
-              "field": "closed",
-              "label": "休配日",
-              "kind": "hours",
-              "before": "要確認",
-              "after": "配布場所は曜日により異なる。町公式案内を確認"
-            },
-            {
-              "field": "condition",
-              "label": "配布条件",
-              "kind": "general",
-              "before": "公式情報を確認",
-              "after": "平日は町役場2階上下水道課、土日は郷土資料館、祝日・年末年始は町役場警備室。1人1枚、予約・郵送不可"
-            },
-            {
-              "field": "lat",
-              "label": "緯度",
-              "kind": "coordinates",
-              "before": "38.040375",
-              "after": "38.044193"
-            },
-            {
-              "field": "lng",
-              "label": "経度",
-              "kind": "coordinates",
-              "before": "140.861481",
-              "after": "140.86748"
-            },
-            {
-              "field": "conditionUrl",
-              "label": "配布条件情報",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=04#mhcard_result",
-              "after": "https://www.town.watari.miyagi.jp/life/detail.php?content=782"
-            },
-            {
-              "field": "facilityUrl",
-              "label": "施設情報",
-              "kind": "link",
-              "before": "http://www.town.watari.miyagi.jp/",
-              "after": "https://www.town.watari.miyagi.jp/"
-            },
-            {
-              "field": "plusCode",
-              "label": "Plus Code",
-              "kind": "coordinates",
-              "before": "8RC22VR6+4H",
-              "after": "8RC22VV8+MX"
-            },
-            {
-              "field": "sourceUrl",
-              "label": "情報元",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=04#mhcard_result",
-              "after": "https://www.town.watari.miyagi.jp/life/detail.php?content=782"
-            },
-            {
-              "field": "stockUrl",
-              "label": "在庫情報",
-              "kind": "link",
-              "before": "http://www.town.watari.miyagi.jp/",
-              "after": "https://www.town.watari.miyagi.jp/life/detail.php?content=782"
             }
           ]
         }
