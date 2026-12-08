@@ -1,7 +1,222 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T14:10:12.881Z",
+  "generatedAt": "2026-12-08T14:25:48.667Z",
   "updates": [
+    {
+      "id": "2026-12-08-e77763d16613",
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T14:25:48.667Z",
+      "source": "公式告知9カード追加・音更休館日・佐野在庫日付更新",
+      "totalChanges": 11,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "01-631-a-01",
+          "cardName": "音更町",
+          "prefecture": "北海道",
+          "municipality": "音更町",
+          "changeType": "changed",
+          "headline": "休配日・情報元を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "【5～10月】第2火曜日（8月は第4火曜日）／【11～4月】毎週火曜日（祝日は営業、翌水曜日休館）"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=01#mhcard_result",
+              "after": "https://www.town.otofuke.hokkaido.jp/kurashi/suido/sonota/mannnho-ruka-do.html"
+            }
+          ]
+        },
+        {
+          "locationId": "09-201-e-01",
+          "cardName": "宇都宮市 E001",
+          "prefecture": "栃木県",
+          "municipality": "宇都宮市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "宇都宮市 E001 / 栃木県 / 宇都宮市 / 宇都宮市移住定住相談窓口「miya come（ミヤカム）」 / 栃木県宇都宮市宮みらい1-1 ウツノミヤテラス3階"
+            }
+          ]
+        },
+        {
+          "locationId": "09-204-a-01",
+          "cardName": "佐野市 A001",
+          "prefecture": "栃木県",
+          "municipality": "佐野市",
+          "changeType": "changed",
+          "headline": "在庫を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり（佐野市公式、2026-10-07時点。リアルタイム在庫ではありません）",
+              "after": "在庫あり（佐野市公式、2026-12-07時点。リアルタイム在庫ではありません）"
+            }
+          ]
+        },
+        {
+          "locationId": "13-100-s101",
+          "cardName": "東京都（港区）セーラー10戦士（レインボー）",
+          "prefecture": "東京都",
+          "municipality": "東京23区",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "東京都（港区）セーラー10戦士（レインボー） / 東京都 / 東京23区 / TAKANAWA GATEWAY Travel Service Center / 東京都港区高輪二丁目21番2号 THE LINKPILLAR1 SOUTH1階"
+            }
+          ]
+        },
+        {
+          "locationId": "15-204-b-01",
+          "cardName": "三条市 B001（DIY!! せるふとぷりん）",
+          "prefecture": "新潟県",
+          "municipality": "三条市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "三条市 B001（DIY!! せるふとぷりん） / 新潟県 / 三条市 / 図書館等複合施設「まちやま」 / 新潟県三条市元町11番6号"
+            }
+          ]
+        },
+        {
+          "locationId": "22-220-b-01",
+          "cardName": "裾野市 B001（五竜の滝）",
+          "prefecture": "静岡県",
+          "municipality": "裾野市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "裾野市 B001（五竜の滝） / 静岡県 / 裾野市 / 裾野市観光協会 / 静岡県裾野市千福7-1（裾野市中央公園内）"
+            }
+          ]
+        },
+        {
+          "locationId": "26-213-a-01",
+          "cardName": "南丹市 A001",
+          "prefecture": "京都府",
+          "municipality": "南丹市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "南丹市 A001 / 京都府 / 南丹市 / 南丹市観光協会（JR園部駅西口 観光案内所内） / 京都府南丹市園部町小山東町溝辺6-21"
+            }
+          ]
+        },
+        {
+          "locationId": "27-225-b-01",
+          "cardName": "高石市 B001",
+          "prefecture": "大阪府",
+          "municipality": "高石市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "高石市 B001 / 大阪府 / 高石市 / アプラたかいし3階事務所 / 大阪府高石市綾園1丁目9番1号"
+            }
+          ]
+        },
+        {
+          "locationId": "29-363-b-01",
+          "cardName": "田原本町 B001（タワラモトン）",
+          "prefecture": "奈良県",
+          "municipality": "田原本町",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "田原本町 B001（タワラモトン） / 奈良県 / 田原本町 / ともぱ！たわらもと 休憩所 / 奈良県磯城郡田原本町金剛寺39（住所はGKP、町カード本文には番地なし）"
+            }
+          ]
+        },
+        {
+          "locationId": "40-230-a-01",
+          "cardName": "糸島市 A001（カエデ）",
+          "prefecture": "福岡県",
+          "municipality": "糸島市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "糸島市 A001（カエデ） / 福岡県 / 糸島市 / 一般社団法人 糸島市観光協会 案内所 / 福岡県糸島市前原中央1-1-18"
+            }
+          ]
+        },
+        {
+          "locationId": "43-443-c-01",
+          "cardName": "益城町 C001",
+          "prefecture": "熊本県",
+          "municipality": "益城町",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "益城町 C001 / 熊本県 / 益城町 / 益城町保健福祉センターはぴねす / 熊本県上益城郡益城町惣領1470"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-08-cc40f21e979c",
       "date": "2026-12-08",
@@ -5286,34 +5501,6 @@
               "kind": "link",
               "before": "http://www.city.tomakomai.hokkaido.jp/kurashi/jogesuido/sokatsu/card1.html",
               "after": "https://www.city.tomakomai.hokkaido.jp/kurashi/jogesuido/sokatsu/card1.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-11-7f1c109c7e30",
-      "date": "2026-11-11",
-      "generatedAt": "2026-11-11T07:04:25.964Z",
-      "source": "上三川町観光協会休日窓口の施設代表点再確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "09-000-a-01",
-          "cardName": "栃木県 （流域下水道）",
-          "prefecture": "栃木県",
-          "municipality": "栃木県",
-          "changeType": "changed",
-          "headline": "配布場所一覧を更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 土日祝日 11:00～16:00 / 年末年始はお休みです / 36.439472, 139.907974 / Plus Code 8Q8XCWQ5+Q5",
-              "after": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 土日祝日 11:00～16:00 / 年末年始はお休みです / 36.439167, 139.90823 / Plus Code 8Q8XCWQ5+M7"
             }
           ]
         }
