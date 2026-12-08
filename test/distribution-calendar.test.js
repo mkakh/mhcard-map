@@ -36,7 +36,7 @@ test("Haebaru Wednesday public holiday is closed, not a fallback office pin", ()
 });
 
 test("calendar schema rejects invalid shapes, unknown fields, dates and weekdays", () => {
-  for (const value of [null, [], "平日", {}, { days: "毎日" }, { days: "平日", typo: [] },
+  for (const value of [null, [], "平日", {}, { days: "未定" }, { days: "平日", typo: [] },
     { days: "平日", excludedWeekdays: [7] }, { days: "平日", excludedWeekdays: ["3"] },
     { days: "平日", excludedWeekdays: [3, 3] }, { days: "平日", closedMonthDays: "12-29" },
     { days: "平日", closedMonthDays: ["02-30"] }, { days: "平日", holidayMonthDays: ["1-01"] },
