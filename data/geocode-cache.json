@@ -14496,6 +14496,11 @@
         "lng": 134.6128,
         "lat": 34.127983,
         "title": "【平日】旧吉野川浄化センター（愛称：アクアきらら月見ヶ丘）（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:36-000-a-01:place-tokushima-a-weekday": {
+        "lng": 134.6128,
+        "lat": 34.127983,
+        "title": "【平日】旧吉野川浄化センター（愛称：アクアきらら月見ヶ丘）（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -32687,6 +32692,11 @@
         "lng": 134.6128,
         "lat": 34.127983,
         "title": "【平日】旧吉野川浄化センター（愛称：アクアきらら月見ヶ丘）（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:36-000-a-01:place-tokushima-a-weekday": {
+        "lng": 134.6128,
+        "lat": 34.127983,
+        "title": "【平日】旧吉野川浄化センター（愛称：アクアきらら月見ヶ丘）（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -33344,6 +33354,11 @@
         "lng": 133.78143,
         "lat": 33.650303,
         "title": "かみんか（愛と勇気の物語交流館）（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:39-212-e-01:place-kami-e-kaminka": {
+        "lng": 133.78143,
+        "lat": 33.650303,
+        "title": "かみんか（愛と勇気の物語交流館）（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -33667,6 +33682,11 @@
   "香美市香北町美良布1141-1": {
     "reviewedResults": {
       "location:39-212-e-01": {
+        "lng": 133.78143,
+        "lat": 33.650303,
+        "title": "かみんか（愛と勇気の物語交流館）（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:39-212-e-01:place-kami-e-kaminka": {
         "lng": 133.78143,
         "lat": 33.650303,
         "title": "かみんか（愛と勇気の物語交流館）（公式配布先・地図検索照合・手動補正）"
@@ -38411,6 +38431,108 @@
         "lng": 137.5054,
         "lat": 35.49794,
         "title": "中津川市ひと・まちテラス（市カード別公式・同名同住所・市公式URL一致のSerper Places施設代表点。入口実測ではない・手動補正）"
+      }
+    }
+  },
+  "徳島県板野郡松茂町豊岡字山ノ手42 月見ヶ丘海浜公園ビジターセンター": {
+    "reviewedResults": {
+      "distributionPlaces:36-000-a-01:place-tokushima-a-weekend-park": {
+        "lng": 134.60838,
+        "lat": 34.12589,
+        "title": "月見ヶ丘海浜公園ビジターセンター（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "板野郡松茂町豊岡字山ノ手42 月見ヶ丘海浜公園ビジターセンター": {
+    "reviewedResults": {
+      "distributionPlaces:36-000-a-01:place-tokushima-a-weekend-park": {
+        "lng": 134.60838,
+        "lat": 34.12589,
+        "title": "月見ヶ丘海浜公園ビジターセンター（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "高知県香美市香北町美良布1097 香美市役所 香北支所": {
+    "reviewedResults": {
+      "distributionPlaces:39-212-e-01:place-kami-e-kahoku": {
+        "lng": 133.78033,
+        "lat": 33.65069,
+        "title": "香美市役所 香北支所（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "香美市香北町美良布1097 香美市役所 香北支所": {
+    "reviewedResults": {
+      "distributionPlaces:39-212-e-01:place-kami-e-kahoku": {
+        "lng": 133.78033,
+        "lat": 33.65069,
+        "title": "香美市役所 香北支所（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "沖縄県国頭郡恩納村字仲泊1656番地8 恩納村文化情報センター（2階サービスカウンター）": {
+    "reviewedResults": {
+      "location:47-311-a-01": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-weekday": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-holiday": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-20270105": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "国頭郡恩納村字仲泊1656番地8 恩納村文化情報センター（2階サービスカウンター）": {
+    "reviewedResults": {
+      "location:47-311-a-01": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-weekday": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-holiday": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:47-311-a-01:place-onna-a-center-20270105": {
+        "lng": 127.79298,
+        "lat": 26.436419,
+        "title": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "沖縄県国頭郡恩納村字恩納2451番地 恩納村役場1階 上下水道課": {
+    "reviewedResults": {
+      "distributionPlaces:47-311-a-01:place-onna-a-office": {
+        "lng": 127.853561,
+        "lat": 26.497501,
+        "title": "恩納村役場1階 上下水道課（カード別公式・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "国頭郡恩納村字恩納2451番地 恩納村役場1階 上下水道課": {
+    "reviewedResults": {
+      "distributionPlaces:47-311-a-01:place-onna-a-office": {
+        "lng": 127.853561,
+        "lat": 26.497501,
+        "title": "恩納村役場1階 上下水道課（カード別公式・Serper Places施設代表点・手動補正）"
       }
     }
   }

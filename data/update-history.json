@@ -1,7 +1,194 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:25:41.067Z",
+  "generatedAt": "2026-12-08T14:10:12.881Z",
   "updates": [
+    {
+      "id": "2026-12-08-cc40f21e979c",
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T14:10:12.881Z",
+      "source": "公式配布先監査：新見・徳島・香美・恩納の曜日別窓口",
+      "totalChanges": 4,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "33-210-a-01",
+          "cardName": "新見市",
+          "prefecture": "岡山県",
+          "municipality": "新見市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "一般社団法人 新見市観光協会 / 岡山県新見市西方472-10 / 9：00～17：00 / 定休日（水曜日（祝日の場合には翌平日））及び年末年始はお休みです / 34.987667, 133.45676 / Plus Code 8Q6MXFQ4+3P\nＪＲ新見駅 / 岡山県新見市西方471 / 観光案内所の定休日（水曜日、祝日の場合は翌平日。年末年始も水曜日に配布） 9：00～17：00（年末年始を含む） / 34.98743, 133.45677 / Plus Code 8Q6MXFP4+XP",
+              "after": "一般社団法人 新見市観光協会 / 岡山県新見市西方472-10 / 有効期間 2027-12-31まで / 市カード別案内に基づく水曜祝日の翌平日振替。年末年始の具体休業日は未公表のため来訪前に観光協会へ確認。2028年以降の祝日暦は再確認。 / 水曜日（祝日の場合は翌平日）・年末年始を除く 9：00～17：00 / 定休日（水曜日（祝日の場合には翌平日））及び年末年始はお休みです / 34.987667, 133.45676 / Plus Code 8Q6MXFQ4+3P\nＪＲ新見駅 / 岡山県新見市西方471 / 有効期間 2027-12-31まで / 市公式はJRを水曜日と明記する一方、①定休日の場合とも記載。祝日の水曜日は①営業のため安全側でJRピンを非表示。祝日振替の翌平日や年末年始の非水曜日へJR配布を拡張しません。2028年以降は再確認。 / 水曜日のみ（年末年始を含む）。観光協会の全休業日の代替ではない 9:00～17:00 / 水曜日以外 / 34.98743, 133.45677 / Plus Code 8Q6MXFP4+XP"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【新見市観光案内所】9:00～17:00（水曜・祝日の場合は翌平日、年末年始休）\n【JR新見駅】9:00～17:00（観光案内所の定休日。年末年始の水曜日を含む）",
+              "after": "【新見市観光協会】9:00～17:00（水曜日、祝日の場合は翌平日、年末年始を除く）\n【JR新見駅】水曜日9:00～17:00（年末年始の水曜日を含む）。観光協会の休業日すべてにJRで配布する案内ではありません。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "観光案内所の休業日はJR新見駅で配布（市公式案内参照）",
+              "after": "観光協会は水曜日（祝日の場合は翌平日）・年末年始休。JRは水曜日のみ。祝日の水曜日については市案内の①定休日の場合という条件と曜日指定が重なるため来訪前確認。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
+              "after": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/15587.html"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
+              "after": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/15587.html"
+            }
+          ]
+        },
+        {
+          "locationId": "36-000-a-01",
+          "cardName": "徳島県 （流域下水道）",
+          "prefecture": "徳島県",
+          "municipality": "徳島県",
+          "changeType": "changed",
+          "headline": "配布場所・配布場所一覧・配布時間などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "【平日】旧吉野川浄化センター（愛称：アクアきらら月見ヶ丘）",
+              "after": "旧吉野川浄化センター（アクアきらら月見ヶ丘）管理棟"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "旧吉野川浄化センター（アクアきらら月見ヶ丘）管理棟 / 徳島県板野郡松茂町豊岡字山の手41 / 平日 9:00～16:30 / 土日祝日・年末年始 / 34.127983, 134.6128 / Plus Code 8Q6P4JH7+54\n月見ヶ丘海浜公園ビジターセンター / 徳島県板野郡松茂町豊岡字山ノ手42 / 配布主体の公式案内で休日は月見ヶ丘海浜公園。総合案内所のある同公園ビジターセンターを配布窓口と推定（2026-12-08）。窓口が別棟と判明した場合は改訂。休日時間と年末年始休はGKPの配布案内を補助使用。 / 土日祝日 10:00～16:00（GKP配布時間。施設一般営業時間とは異なる） / 年末年始（具体日未公表）・臨時休館 / 34.12589, 134.60838 / Plus Code 8Q6P4JG5+99"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【平日】9:00～16:00\n【土日・祝日】10:00～16:00\nただし、年末年始はお休みです",
+              "after": "【平日】旧吉野川浄化センター管理棟 9:00～16:30\n【土日祝日】月見ヶ丘海浜公園ビジターセンター 10:00～16:00（時間はGKP案内。配布主体は休日の公園配布を確認）"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "年末年始は配布なし（GKP案内。具体日未公表）。公園は10～3月の月曜休、祝日の場合は翌日。臨時休館は運営先へ確認。"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "管理棟で受付後、1人1枚。郵送不可。土日祝日は南隣の月見ヶ丘海浜公園。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=36#mhcard_result",
+              "after": "https://www.toku-eta.or.jp/sewer/manhole-card/"
+            },
+            {
+              "field": "facilityUrl",
+              "label": "施設情報",
+              "kind": "link",
+              "before": "http://www.toku-eta.or.jp/",
+              "after": "https://www.toku-eta.or.jp/sewer/access/"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=36#mhcard_result",
+              "after": "https://www.toku-eta.or.jp/sewer/manhole-card/"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.pref.tokushima.lg.jp/ippannokata/kurashi/shizen/5023921/",
+              "after": "https://www.toku-eta.or.jp/sewer/manhole-card/"
+            }
+          ]
+        },
+        {
+          "locationId": "39-212-e-01",
+          "cardName": "香美市 E001",
+          "prefecture": "高知県",
+          "municipality": "香美市",
+          "changeType": "changed",
+          "headline": "在庫・配布場所一覧・配布時間などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり（香美市、2026-09-13確認。リアルタイム情報ではなく配布保証なし）",
+              "after": "在庫あり（市公式、2026-12-08確認。リアルタイム情報ではなく配布保証なし）"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "かみんか（愛と勇気の物語交流館） / 高知県香美市香北町美良布1141-1 / 有効期間 2027-12-31まで / 曜日・祝日を2027年まで構造化。2028年の祝日暦は未公表のため再確認。 / 金・土・日・月・祝日 10:00～12:00／13:00～16:00 / 火・水・木（祝日は開館）、12/27～1/5 / 33.650303, 133.78143 / Plus Code 8Q5MMQ2J+4H\n香美市役所 香北支所 / 高知県香美市香北町美良布1097 / 火・水・木（祝日除く） 8:30～12:00／13:00～17:15 / 祝日、12/29～1/3、月・金・土・日 / 33.65069, 133.78033 / Plus Code 8Q5MMQ2J+74"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【月、金、土、日、祝日】10:00～12:00、13:00～16:00\n休館日：火・水・木（祝日の場合は開館）。\n開館日のうち12:00～13:00は閉鎖のため配布不可。\n12月27日～1月5日は休館です。",
+              "after": "【金・土・日・月・祝日】かみんか 10:00～12:00／13:00～16:00\n【火・水・木（祝日除く）】香美市役所香北支所 8:30～12:00／13:00～17:15"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "火・水・木（祝日の場合は開館）、12月27日～1月5日",
+              "after": "かみんか12/27～1/5休館。香北支所は祝日・12/29～1/3休。昼休み配布なし。"
+            }
+          ]
+        },
+        {
+          "locationId": "47-311-a-01",
+          "cardName": "恩納村 A001",
+          "prefecture": "沖縄県",
+          "municipality": "恩納村",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "恩納村 A001 / 沖縄県 / 恩納村 / 恩納村文化情報センター（2階サービスカウンター） / 沖縄県国頭郡恩納村字仲泊1656番地8"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-05-d6457277eb4f",
       "date": "2026-12-05",
@@ -5127,34 +5314,6 @@
               "kind": "location",
               "before": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 土日祝日 11:00～16:00 / 年末年始はお休みです / 36.439472, 139.907974 / Plus Code 8Q8XCWQ5+Q5",
               "after": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 土日祝日 11:00～16:00 / 年末年始はお休みです / 36.439167, 139.90823 / Plus Code 8Q8XCWQ5+M7"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-11-116671c496b3",
-      "date": "2026-11-11",
-      "generatedAt": "2026-11-11T04:09:33.369Z",
-      "source": "桐生市B001休日窓口の施設代表点再確認",
-      "totalChanges": 1,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "10-203-b-01",
-          "cardName": "桐生市 B001",
-          "prefecture": "群馬県",
-          "municipality": "桐生市",
-          "changeType": "changed",
-          "headline": "配布場所一覧を更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "桐生市役所水道局下水道課 / 群馬県桐生市美原町2番5号 / 平日 9：00～17：00 / 36.40733, 139.32927 / Plus Code 8Q8XC84H+WP\n桐生市役所本庁舎1階警備・宿日直室 / 群馬県桐生市織姫町1番1号 / 土日祝 9：00～17：00 / 36.405319, 139.330597 / Plus Code 8Q8XC84J+46",
-              "after": "桐生市役所水道局下水道課 / 群馬県桐生市美原町2番5号 / 平日 9：00～17：00 / 36.40733, 139.32927 / Plus Code 8Q8XC84H+WP\n桐生市役所本庁舎1階警備・宿日直室 / 群馬県桐生市織姫町1番1号 / 土日祝 9：00～17：00 / 36.405804, 139.33083 / Plus Code 8Q8XC84J+88"
             }
           ]
         }

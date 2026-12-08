@@ -37,9 +37,9 @@
   function distributionCalendarErrors(calendar) {
     if (!calendar || typeof calendar !== "object" || Array.isArray(calendar)) return ["must be an object"];
     const errors = [];
-    const fields = ["days", "excludedWeekdays", "closedMonthDays", "holidayMonthDays"];
+    const fields = ["days", "excludedWeekdays", "closedMonthDays", "holidayMonthDays", "closedDates", "additionalDates", "onlyDates"];
     if (Object.keys(calendar).some((key) => !fields.includes(key))) errors.push("unknown field");
-    if (!["平日", "土日祝日", "土日"].includes(calendar.days)) errors.push("days must be 平日, 土日祝日 or 土日");
+    if (!["平日", "土日祝日", "土日", "毎日"].includes(calendar.days)) errors.push("days must be 平日, 土日祝日, 土日 or 毎日");
     for (const field of fields.slice(1)) {
       const values = calendar[field];
       if (values === undefined) continue;
@@ -47,6 +47,7 @@
       if (new Set(values).size !== values.length) errors.push(field + " must not contain duplicates");
       for (const value of values) {
         if (field === "excludedWeekdays" ? !Number.isInteger(value) || value < 0 || value > 6
+          : field.endsWith("Dates") ? !isIsoDate(value)
           : typeof value !== "string" || !/^[0-9]{2}-[0-9]{2}$/.test(value) || !isIsoDate("2000-" + value)) {
           errors.push(field + " contains an invalid value");
         }
@@ -61,8 +62,11 @@
     if (distributionCalendarErrors(calendar).length) return false;
     const monthDay = today.slice(5);
     const weekday = new Date(today + "T00:00:00Z").getUTCDay();
-    // Closures win, even when a Wednesday is also a public holiday.
-    if (calendar.excludedWeekdays?.includes(weekday) || calendar.closedMonthDays?.includes(monthDay)) return false;
+    // Closures win over explicit openings; allowlists do not invent future dates.
+    if (calendar.closedDates?.includes(today) || calendar.closedMonthDays?.includes(monthDay)) return false;
+    if (calendar.onlyDates && !calendar.onlyDates.includes(today)) return false;
+    if (calendar.additionalDates?.includes(today)) return true;
+    if (calendar.excludedWeekdays?.includes(weekday)) return false;
     if (calendar.holidayMonthDays?.includes(monthDay)) return calendar.days === "土日祝日";
     return matchesDistributionDay(calendar.days, today);
   }
