@@ -38535,5 +38535,23 @@
         "title": "恩納村役場1階 上下水道課（カード別公式・Serper Places施設代表点・手動補正）"
       }
     }
+  },
+  "山梨県南アルプス市在家塚595-1 道の駅しらね（情報館）": {
+    "reviewedResults": {
+      "distributionPlaces:19-208-b-01:place-minamialps-b-shirane-temporary": {
+        "lng": 138.47122,
+        "lat": 35.638058,
+        "title": "道の駅しらね（情報館）（市カード別公式・同名同住所公式URL一致・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "南アルプス市在家塚595-1 道の駅しらね（情報館）": {
+    "reviewedResults": {
+      "distributionPlaces:19-208-b-01:place-minamialps-b-shirane-temporary": {
+        "lng": 138.47122,
+        "lat": 35.638058,
+        "title": "道の駅しらね（情報館）（市カード別公式・同名同住所公式URL一致・Serper Places施設代表点・手動補正）"
+      }
+    }
   }
 }
