@@ -2373,7 +2373,7 @@
     },
     "21-219-c-01": {
       "gkpListing": true,
-      "fingerprints": "zN6t202CgisK|SZD1H4r9B4zo|AW7mwEI2eMyO|YYcuFEvooqCN|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|4fNIfsiL_D8u|dmMF_yJo6WIC"
+      "fingerprints": "zN6t202CgisK|SZD1H4r9B4zo|AW7mwEI2eMyO|dOZjhrAjSSds|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|4fNIfsiL_D8u|dmMF_yJo6WIC"
     },
     "21-221-a-01": {
       "gkpListing": true,
@@ -2941,7 +2941,7 @@
     },
     "27-217-a-01": {
       "gkpListing": true,
-      "fingerprints": "FLFW7-KAeB_m|gyGJZmg0brto|JGLjT_g-Ju6n|i1PIIUEIKWXY|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|Zfl3zQDnl3_a|0|0|0|0|0|lOuUY8D4UxUn"
+      "fingerprints": "FLFW7-KAeB_m|gyGJZmg0brto|JGLjT_g-Ju6n|X3XjD0cwYPRq|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|YvRX1lbecY1P|0|0|0|0|0|lOuUY8D4UxUn"
     },
     "27-219-a-01": {
       "gkpListing": true,
@@ -4015,10 +4015,6 @@
       "gkpListing": true,
       "fingerprints": "IAcgp-_Yg-fn|-lkUFNjHLVJT|jfsz63k4aqfK|zAt_hkPSgbhn|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|BMc24vOJjweo|0|0|0|0|wROtogtey8J9|wROtogtey8J9"
     },
-    "45-205-a-01": {
-      "gkpListing": true,
-      "fingerprints": "8MKkNg38xS-1|AObw4iwcNDZm|Z73BjSbc1APQ|ZJhrXLm3DO1e|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|g8YJz-eMhpLo|0|0|0|0|sYpp4LiLx8vw|4bP67DlfklGT"
-    },
     "45-206-a-01": {
       "gkpListing": true,
       "fingerprints": "my8ilys8um_Q|xgzlDeQ7cJVA|PVvyTBK8_QDB|cZ1WLv2lQ7kO|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|vaxwVQSeSo6b|0|0|0|0|VVvHAlp9KCu9|UEjjpRTULzf_"
@@ -4118,10 +4114,6 @@
     "47-326-b-01": {
       "gkpListing": true,
       "fingerprints": "l6WkVixODi5b|cToEWKZVZK5j|QFfR4JtSIdjt|tTT3i4bxhljh|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|Xqfi6yRmx1tN|0|0|0|0|eBRPdHKaB3X2|eBRPdHKaB3X2"
-    },
-    "47-328-a-01": {
-      "gkpListing": true,
-      "fingerprints": "a-Njv6yBV8NP|WuNgCYIh9AO_|ZJN_qRSPXrJY|8yecm6VUJ33p|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|G98wY-QpcvkL|oDcL3vYDeI6n"
     }
   }
 }
