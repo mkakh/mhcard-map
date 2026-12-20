@@ -641,6 +641,16 @@
         "lng": 141.74524,
         "lat": 44.888294,
         "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:01-487-b-01:teshio-b001-1": {
+        "lng": 141.74524,
+        "lat": 44.888294,
+        "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:01-487-b-01:teshio-b001-2": {
+        "lng": 141.74524,
+        "lat": 44.888294,
+        "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -2199,7 +2209,14 @@
   "福島県田村郡三春町字中町4": {
     "lng": 140.488632,
     "lat": 37.441402,
-    "title": "福島県三春町中町４番地"
+    "title": "福島県三春町中町４番地",
+    "reviewedResults": {
+      "distributionPlaces:07-521-a-01:audit-20261220-miharu-hanakago": {
+        "lng": 140.488683,
+        "lat": 37.441557,
+        "title": "三春なかまち蔵一ノ蔵「花かご」（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
   },
   "福島県双葉郡楢葉町大字北田字上ノ原27-29": {
     "lng": 141.012543,
@@ -3263,6 +3280,16 @@
         "lng": 139.40729,
         "lat": 36.249912,
         "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
+      },
+      "distributionPlaces:10-524-a-01:audit-20261220-10-524-a-01-weekday": {
+        "lng": 139.40729,
+        "lat": 36.249912,
+        "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
+      },
+      "distributionPlaces:10-524-a-01:audit-20261220-10-524-a-01-holiday": {
+        "lng": 139.40729,
+        "lat": 36.249912,
+        "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
       }
     }
   },
@@ -3835,6 +3862,16 @@
     "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）",
     "reviewedResults": {
       "location:11-232-a-01": {
+        "lng": 139.66731,
+        "lat": 36.100464,
+        "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:11-232-a-01:audit-20261220-11-232-a-01-weekday": {
+        "lng": 139.66731,
+        "lat": 36.100464,
+        "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:11-232-a-01:audit-20261220-11-232-a-01-holiday": {
         "lng": 139.66731,
         "lat": 36.100464,
         "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
@@ -5108,6 +5145,11 @@
         "lng": 139.54068,
         "lat": 35.6505,
         "title": "市役所本庁舎2階総合案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-208-a-01:audit-20261220-chofu-weekday": {
+        "lng": 139.54068,
+        "lat": 35.6505,
+        "title": "市役所本庁舎2階総合案内所（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -5541,6 +5583,16 @@
     "title": "東京都西多摩郡檜原村",
     "reviewedResults": {
       "location:13-307-a-01": {
+        "lng": 139.130037,
+        "lat": 35.743468,
+        "title": "郷土資料館（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-museum": {
+        "lng": 139.130037,
+        "lat": 35.743468,
+        "title": "郷土資料館（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-museum-summer": {
         "lng": 139.130037,
         "lat": 35.743468,
         "title": "郷土資料館（公式配布先・地図検索照合・手動補正）"
@@ -7547,6 +7599,16 @@
         "lng": 137.8669,
         "lat": 36.129078,
         "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:20-451-a-01:place-asahi-weekday": {
+        "lng": 137.8669,
+        "lat": 36.129078,
+        "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:20-451-a-01:place-asahi-holiday": {
+        "lng": 137.8669,
+        "lat": 36.129078,
+        "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -8678,7 +8740,19 @@
   "愛知県豊明市新田町子持松1-1": {
     "lng": 137.013016,
     "lat": 35.053833,
-    "title": "愛知県豊明市新田町子持松１番地"
+    "title": "愛知県豊明市新田町子持松１番地",
+    "reviewedResults": {
+      "distributionPlaces:23-229-a-01:place-toyoake-weekday": {
+        "lng": 137.01306,
+        "lat": 35.053856,
+        "title": "手動補正: 豊明市役所本館（Serper Places施設代表点）"
+      },
+      "distributionPlaces:23-229-a-01:place-toyoake-holiday": {
+        "lng": 137.01306,
+        "lat": 35.053856,
+        "title": "手動補正: 豊明市役所本館（Serper Places施設代表点）"
+      }
+    }
   },
   "愛知県日進市本郷町前田33番地道の駅マチテラス日進内": {
     "lng": 137.043808,
@@ -10533,6 +10607,11 @@
         "title": "加東市観光協会（市カード別配布先・観光協会地図照合・手動補正）"
       },
       "distributionPlaces:28-228-b-01:place-e5be51a439": {
+        "lng": 134.93549,
+        "lat": 34.924034,
+        "title": "加東市観光協会（市カード別配布先・観光協会地図照合・手動補正）"
+      },
+      "distributionPlaces:28-228-a-01:audit-20261220-kato-tourism": {
         "lng": 134.93549,
         "lat": 34.924034,
         "title": "加東市観光協会（市カード別配布先・観光協会地図照合・手動補正）"
@@ -13711,6 +13790,16 @@
         "lng": 141.4484,
         "lat": 43.177124,
         "title": "北欧の風 道の駅とうべつ（公式カード配布先・同名施設Places照合・手動補正）"
+      },
+      "distributionPlaces:01-303-a-02:audit-20261220-tobetsu-winter": {
+        "lng": 141.4484,
+        "lat": 43.177124,
+        "title": "北欧の風 道の駅とうべつ（公式カード配布先・同名施設Places照合・手動補正）"
+      },
+      "distributionPlaces:01-303-a-02:audit-20261220-tobetsu-summer": {
+        "lng": 141.4484,
+        "lat": 43.177124,
+        "title": "北欧の風 道の駅とうべつ（公式カード配布先・同名施設Places照合・手動補正）"
       }
     }
   },
@@ -13919,6 +14008,11 @@
     "title": "福島県三春町北町１０番地",
     "reviewedResults": {
       "location:07-521-a-01": {
+        "lng": 140.49126,
+        "lat": 37.443214,
+        "title": "三春きたまち蔵（町カード別TENJIN・北町10・運営者URL一致の同一敷地Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:07-521-a-01:audit-20261220-miharu-tenjin": {
         "lng": 140.49126,
         "lat": 37.443214,
         "title": "三春きたまち蔵（町カード別TENJIN・北町10・運営者URL一致の同一敷地Serper Places施設代表点・手動補正）"
@@ -19034,6 +19128,16 @@
         "lng": 139.66731,
         "lat": 36.100464,
         "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:11-232-a-01:audit-20261220-11-232-a-01-weekday": {
+        "lng": 139.66731,
+        "lat": 36.100464,
+        "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:11-232-a-01:audit-20261220-11-232-a-01-holiday": {
+        "lng": 139.66731,
+        "lat": 36.100464,
+        "title": "久喜市鷲宮行政センター下水道施設課（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -20278,6 +20382,11 @@
     "title": "市役所本庁舎2階総合案内所（公式配布先・地図検索照合・手動補正）",
     "reviewedResults": {
       "location:13-208-a-01": {
+        "lng": 139.54068,
+        "lat": 35.6505,
+        "title": "市役所本庁舎2階総合案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-208-a-01:audit-20261220-chofu-weekday": {
         "lng": 139.54068,
         "lat": 35.6505,
         "title": "市役所本庁舎2階総合案内所（公式配布先・地図検索照合・手動補正）"
@@ -24079,7 +24188,19 @@
   "豊明市新田町子持松1-1": {
     "lng": 137.013016,
     "lat": 35.053833,
-    "title": "愛知県豊明市新田町子持松１番地"
+    "title": "愛知県豊明市新田町子持松１番地",
+    "reviewedResults": {
+      "distributionPlaces:23-229-a-01:place-toyoake-weekday": {
+        "lng": 137.01306,
+        "lat": 35.053856,
+        "title": "手動補正: 豊明市役所本館（Serper Places施設代表点）"
+      },
+      "distributionPlaces:23-229-a-01:place-toyoake-holiday": {
+        "lng": 137.01306,
+        "lat": 35.053856,
+        "title": "手動補正: 豊明市役所本館（Serper Places施設代表点）"
+      }
+    }
   },
   "日進市本郷町前田33番地道の駅マチテラス日進内": {
     "lng": 137.043808,
@@ -26159,6 +26280,11 @@
         "lng": 134.93549,
         "lat": 34.924034,
         "title": "加東市観光協会（市カード別配布先・観光協会地図照合・手動補正）"
+      },
+      "distributionPlaces:28-228-a-01:audit-20261220-kato-tourism": {
+        "lng": 134.93549,
+        "lat": 34.924034,
+        "title": "加東市観光協会（市カード別配布先・観光協会地図照合・手動補正）"
       }
     }
   },
@@ -26168,6 +26294,11 @@
     "title": "兵庫県加東市社５０番地",
     "reviewedResults": {
       "distributionPlaces:28-228-b-01:place-604cc72adc": {
+        "lng": 134.97337,
+        "lat": 34.91862,
+        "title": "加東市役所商工観光課（市B001配布先・市庁舎と同名施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:28-228-a-01:audit-20261220-kato-cityhall-wed": {
         "lng": 134.97337,
         "lat": 34.91862,
         "title": "加東市役所商工観光課（市B001配布先・市庁舎と同名施設代表点照合・手動補正）"
@@ -31232,6 +31363,11 @@
         "lng": 134.97337,
         "lat": 34.91862,
         "title": "加東市役所商工観光課（市B001配布先・市庁舎と同名施設代表点照合・手動補正）"
+      },
+      "distributionPlaces:28-228-a-01:audit-20261220-kato-cityhall-wed": {
+        "lng": 134.97337,
+        "lat": 34.91862,
+        "title": "加東市役所商工観光課（市B001配布先・市庁舎と同名施設代表点照合・手動補正）"
       }
     }
   },
@@ -32873,6 +33009,16 @@
         "lng": 137.8669,
         "lat": 36.129078,
         "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:20-451-a-01:place-asahi-weekday": {
+        "lng": 137.8669,
+        "lat": 36.129078,
+        "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:20-451-a-01:place-asahi-holiday": {
+        "lng": 137.8669,
+        "lat": 36.129078,
+        "title": "朝日村役場（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -32906,6 +33052,16 @@
     "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）",
     "reviewedResults": {
       "location:01-487-b-01": {
+        "lng": 141.74524,
+        "lat": 44.888294,
+        "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:01-487-b-01:teshio-b001-1": {
+        "lng": 141.74524,
+        "lat": 44.888294,
+        "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:01-487-b-01:teshio-b001-2": {
         "lng": 141.74524,
         "lat": 44.888294,
         "title": "天塩町役場当直室(１F)（公式配布先・地図検索照合・手動補正）"
@@ -34469,6 +34625,11 @@
     "title": "熊本県益城町木山２３６番地",
     "reviewedResults": {
       "location:43-443-b-01": {
+        "lng": 130.82277,
+        "lat": 32.786335,
+        "title": "ミナテラス 益城町交流情報センター（町公式アクセス・同名Places照合・手動補正）"
+      },
+      "distributionPlaces:43-443-b-01:audit-20261220-43-443-b-01-calendar": {
         "lng": 130.82277,
         "lat": 32.786335,
         "title": "ミナテラス 益城町交流情報センター（町公式アクセス・同名Places照合・手動補正）"
@@ -37053,6 +37214,16 @@
         "lng": 139.40729,
         "lat": 36.249912,
         "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
+      },
+      "distributionPlaces:10-524-a-01:audit-20261220-10-524-a-01-weekday": {
+        "lng": 139.40729,
+        "lat": 36.249912,
+        "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
+      },
+      "distributionPlaces:10-524-a-01:audit-20261220-10-524-a-01-holiday": {
+        "lng": 139.40729,
+        "lat": 36.249912,
+        "title": "大泉町役場 新庁舎（町カード案内・同住所電話公式URLのPlaces施設代表点・手動補正）"
       }
     }
   },
@@ -38566,6 +38737,11 @@
         "lng": 140.49126,
         "lat": 37.443214,
         "title": "三春きたまち蔵（町カード別TENJIN・北町10・運営者URL一致の同一敷地Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:07-521-a-01:audit-20261220-miharu-tenjin": {
+        "lng": 140.49126,
+        "lat": 37.443214,
+        "title": "三春きたまち蔵（町カード別TENJIN・北町10・運営者URL一致の同一敷地Serper Places施設代表点・手動補正）"
       }
     }
   },
@@ -38861,12 +39037,22 @@
         "lng": 139.08377,
         "lat": 35.98927,
         "title": "秩父観光情報館（カード別公式・同名Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:11-207-a-01:audit-20261220-11-207-a-01-calendar": {
+        "lng": 139.08377,
+        "lat": 35.98927,
+        "title": "秩父観光情報館（カード別公式・同名Places施設代表点・手動補正）"
       }
     }
   },
   " 秩父観光情報館 埼玉県秩父市野坂町1-16-15": {
     "reviewedResults": {
       "location:11-207-a-01": {
+        "lng": 139.08377,
+        "lat": 35.98927,
+        "title": "秩父観光情報館（カード別公式・同名Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:11-207-a-01:audit-20261220-11-207-a-01-calendar": {
         "lng": 139.08377,
         "lat": 35.98927,
         "title": "秩父観光情報館（カード別公式・同名Places施設代表点・手動補正）"
@@ -40091,6 +40277,16 @@
         "lng": 131.3221,
         "lat": 34.388847,
         "title": "道の駅 萩・さんさん三見（公式配布施設照合・Serper Places施設代表点、入口実測ではない）・手動補正"
+      },
+      "distributionPlaces:35-204-b-01:place-35-204-b-01-1231": {
+        "lng": 131.3221,
+        "lat": 34.388847,
+        "title": "道の駅 萩・さんさん三見（公式配布施設照合・Serper Places施設代表点、入口実測ではない）・手動補正"
+      },
+      "distributionPlaces:35-204-b-01:place-35-204-b-01-010203": {
+        "lng": 131.3221,
+        "lat": 34.388847,
+        "title": "道の駅 萩・さんさん三見（公式配布施設照合・Serper Places施設代表点、入口実測ではない）・手動補正"
       }
     }
   },
@@ -40463,6 +40659,92 @@
         "lng": 138.44815,
         "lat": 36.959473,
         "title": "道の駅 野沢温泉（配布元公式・同名Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "田村郡三春町字中町4": {
+    "reviewedResults": {
+      "distributionPlaces:07-521-a-01:audit-20261220-miharu-hanakago": {
+        "lng": 140.488683,
+        "lat": 37.441557,
+        "title": "三春なかまち蔵一ノ蔵「花かご」（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "西多摩郡檜原村3221番地": {
+    "reviewedResults": {
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-museum": {
+        "lng": 139.130037,
+        "lat": 35.743468,
+        "title": "郷土資料館（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-museum-summer": {
+        "lng": 139.130037,
+        "lat": 35.743468,
+        "title": "郷土資料館（公式配布先・地図検索照合・手動補正）"
+      }
+    }
+  },
+  "東京都西多摩郡檜原村2430番地": {
+    "reviewedResults": {
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-kazuma": {
+        "lng": 139.05408,
+        "lat": 35.724236,
+        "title": "檜原温泉センター数馬の湯（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "西多摩郡檜原村2430番地": {
+    "reviewedResults": {
+      "distributionPlaces:13-307-a-01:audit-20261220-hinohara-kazuma": {
+        "lng": 139.05408,
+        "lat": 35.724236,
+        "title": "檜原温泉センター数馬の湯（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "岐阜県高山市本町1丁目2番地": {
+    "reviewedResults": {
+      "distributionPlaces:21-203-a-01:audit-20261220-takayama-nakabashi": {
+        "lng": 137.25874,
+        "lat": 36.13999,
+        "title": "中橋観光案内所（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "高山市本町1丁目2番地": {
+    "reviewedResults": {
+      "distributionPlaces:21-203-a-01:audit-20261220-takayama-nakabashi": {
+        "lng": 137.25874,
+        "lat": 36.13999,
+        "title": "中橋観光案内所（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "愛知県碧南市中町2丁目105番地": {
+    "reviewedResults": {
+      "distributionPlaces:23-209-a-01:audit-20261220-hekinan-ohama": {
+        "lng": 136.9817,
+        "lat": 34.873844,
+        "title": "大浜まちかどサロン（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "碧南市中町2丁目105番地": {
+    "reviewedResults": {
+      "distributionPlaces:23-209-a-01:audit-20261220-hekinan-ohama": {
+        "lng": 136.9817,
+        "lat": 34.873844,
+        "title": "大浜まちかどサロン（公式カード別・Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "上益城郡益城町大字木山236": {
+    "reviewedResults": {
+      "distributionPlaces:43-443-b-01:audit-20261220-43-443-b-01-calendar": {
+        "lng": 130.82277,
+        "lat": 32.786335,
+        "title": "ミナテラス 益城町交流情報センター（町公式アクセス・同名Places照合・手動補正）"
       }
     }
   }
