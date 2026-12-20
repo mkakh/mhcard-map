@@ -66,7 +66,7 @@ for (const [id, date, placeId, detailId = placeId, warning] of cases) {
       const active = MhcardAppUtils.activeDistributionPlaces(allDistributionPlaces(card));
       const features = toLocationFeatureCollection([card]).features;
       const selected = selectedDistributionPlace(card);
-      return { active: active.map(p => p.id), features: features.map(f => f.properties.placeId), selected };
+      return { active: active.map(p => p.id), features: features.map(f => f.properties.placeId), selected, startsOn: card.distributionStartsOn };
     }, { id });
     expect(result.features).toEqual(placeId ? [placeId] : []);
     expect(result.active).toEqual(placeId ? [placeId] : []);
@@ -79,7 +79,11 @@ for (const [id, date, placeId, detailId = placeId, warning] of cases) {
       await expect(link).toHaveAttribute('href', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(expectedQuery));
       await expect(page.locator('#detailContent')).toContainText(result.selected.name);
     }
-    if (warning) await expect(page.locator('#detailContent')).toContainText(warning);
+    if (warning === '配布開始前') {
+      // Current stock status can advance; the fixed pre-launch pin assertion above remains.
+      expect(date < result.startsOn).toBe(true);
+      expect(date < result.selected.startsOn).toBe(true);
+    } else if (warning) await expect(page.locator('#detailContent')).toContainText(warning);
     if (!placeId) expect(result.features).toHaveLength(0);
   });
 }
