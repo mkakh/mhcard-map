@@ -134,7 +134,7 @@ const cases = [
     '2026-09-30': [],
     '2026-10-01': ['place-dazaifu-c-temporary-tourist-desk'],
     '2026-12-22': ['place-dazaifu-c-temporary-tourist-desk'],
-    '2026-12-23': [] // No verified successor for this edition.
+    '2026-12-30': [] // Dec 21 official extension ends Dec 29; no verified successor.
   }]
 ];
 

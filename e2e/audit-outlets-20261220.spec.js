@@ -9,7 +9,7 @@ const cases=[
  ['01-303-a-02','2027-01-03',[]],
  ['01-303-a-02','2027-01-04',['audit-20261220-tobetsu-winter']],
  ['40-221-c-01','2026-12-22',['place-dazaifu-c-temporary-tourist-desk']],
- ['40-221-c-01','2026-12-23',[]],
+ ['40-221-c-01','2026-12-30',[]],
  ['13-208-a-01','2026-12-20',[]],
  ['13-208-a-01','2026-12-21',['audit-20261220-chofu-weekday'],'35.6505,139.54068'],
  ['07-521-a-01','2026-12-20',['audit-20261220-miharu-hanakago'],'37.441557,140.488683'],
@@ -30,5 +30,5 @@ for(const[id,date,expected,coords]of cases)test(id+' reviewed outlet boundary '+
  // Inspect actual selected fallback even when zero pins; it is a reference, not distribution proof.
  await expect(page.locator('#detailContent')).toBeVisible();
  if(coords){expect(actual.selected).toBeTruthy();await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveAttribute('href','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(coords));}
- if(id==='40-221-c-01'&&date==='2026-12-23')await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveCount(0);
+ if(id==='40-221-c-01'&&date==='2026-12-30')await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveCount(0);
 });

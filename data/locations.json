@@ -17156,9 +17156,9 @@
     "address": "福島県伊達郡桑折町字陣屋12",
     "lat": 37.843479,
     "lng": 140.518768,
-    "hours": "9:00～17:00（16：30最終入館）\nただし、月曜日（月曜日が祝祭日の場合は火曜日）、祝祭日の翌日、展示替え期間、年末年始はお休みです\n※休館日は桑折町役場で配布しています",
-    "closed": "要確認",
-    "condition": "旧伊達郡役所の休館日は桑折町役場2階建設水道課で配布",
+    "hours": "旧伊達郡役所：9:00～17:00（最終入館16:30）。休館日の役場窓口の受付時間は要確認。",
+    "closed": "旧伊達郡役所：月曜（祝祭日の場合は火曜）、祝祭日の翌日、展示替え期間、年末年始。",
+    "condition": "旧伊達郡役所の休館日は桑折町役場2階 建設水道課。役場閉庁日・年末年始の例外対応と受付時間は来訪前に要確認。",
     "stock": "こちらからご確認ください",
     "status": "配布中",
     "sourceUrl": "https://www.town.koori.fukushima.jp/soshiki/6/1477.html",
@@ -17167,7 +17167,7 @@
     "issuedOn": "2017/08/01",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "07-桑折町-025"
     ],
@@ -17200,8 +17200,8 @@
         "name": "桑折町役場2階 建設水道課",
         "address": "福島県伊達郡桑折町大字谷地字道下22番地7",
         "days": "旧伊達郡役所の休館日",
-        "hours": "9:00～17:00",
-        "closed": "",
+        "hours": "要確認（カード受付時刻は町案内に記載なし）",
+        "closed": "役場閉庁日の対応は要確認",
         "url": "https://www.town.koori.fukushima.jp/soshiki/6/1477.html",
         "lat": 37.854733,
         "lng": 140.52084,
@@ -34089,50 +34089,72 @@
     "address": "千葉県長生郡長生村本郷1番地77",
     "lat": 35.41216,
     "lng": 140.35435,
-    "hours": "9:00～16:30（平日・土日祝日共通）\nただし、年末年始（12/28～1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～16:30（平日・土日祝日共通）",
+    "closed": "2026/12/29～2027/1/3は配布なし",
     "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "stock": "約1,170枚（2026年12月2日現在。2026-12-23閲覧、当日残数の保証なし）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=12#mhcard_result",
+    "sourceUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/12-423-A-01.jpg",
     "series": "第21弾",
     "issuedOn": "2023/12/15",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-10-18",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-b6cf312d01",
         "name": "長生村役場下水環境課",
         "address": "千葉県長生郡長生村本郷1番地77",
         "days": "平日",
-        "hours": "9:00～16:30（平日・土日祝日共通）",
-        "closed": "年末年始（12/28～1/3）はお休みです",
-        "url": "https://www.vill.chosei.chiba.jp/soshiki/6-0-0-0-0_1.html",
+        "hours": "9:00～16:30",
+        "closed": "2026/12/29～2027/1/3は配布なし",
+        "url": "https://www.vill.chosei.chiba.jp/0000002173.html",
         "lat": 35.41216,
         "lng": 140.35435,
         "plusCode": "8R72C963+VP",
         "coordinateAccuracy": "address",
         "geocodeQuery": "千葉県長生郡長生村本郷1番地77",
         "geocodeTitle": "長生村役場下水環境課（公式配布先・同一役場の施設地点照合・手動補正）",
-        "geocodedAt": "2026-10-18"
+        "geocodedAt": "2026-10-18",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       },
       {
         "id": "place-63b1b735cd",
         "name": "長生村文化会館",
         "address": "千葉県長生郡長生村岩沼2119番地",
         "days": "土日祝日",
-        "hours": "9:00～16:30（平日・土日祝日共通）",
-        "closed": "年末年始（12/28～1/3）はお休みです",
-        "url": "http://www.chosei-bunkahall.jp/index.html",
+        "hours": "9:00～16:30",
+        "closed": "2026/12/29～2027/1/3は配布なし",
+        "url": "https://www.vill.chosei.chiba.jp/0000002173.html",
         "lat": 35.40465,
         "lng": 140.34988,
         "plusCode": "8R72C83X+VX",
         "coordinateAccuracy": "address",
         "geocodeQuery": "千葉県長生郡長生村岩沼2119番地",
         "geocodeTitle": "長生村文化会館（自治体カード別案内・施設運営者地図・Google施設マーカー照合・手動補正）",
-        "geocodedAt": "2026-10-25"
+        "geocodedAt": "2026-10-25",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       }
     ],
     "legacyIds": [
@@ -34140,7 +34162,7 @@
     ],
     "facilityUrl": "https://www.vill.chosei.chiba.jp/soshiki/6-0-0-0-0_1.html",
     "stockUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=12#mhcard_result",
+    "conditionUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "geocodeQuery": "千葉県長生郡長生村本郷1番地77",
     "geocodeTitle": "長生村役場下水環境課（公式配布先・同一役場の施設地点照合・手動補正）",
     "geocodedAt": "2026-10-18",
@@ -34155,18 +34177,18 @@
     "address": "千葉県長生郡長生村本郷1番地77",
     "lat": 35.41178,
     "lng": 140.35359,
-    "hours": "9:00～16:30\nただし、年末年始（12/28～1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～16:30（平日・土日祝日共通）",
+    "closed": "2026/12/29～2027/1/3は配布なし",
     "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "stock": "約2,090枚（2026年12月2日現在。2026-12-23閲覧、当日残数の保証なし）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=12#mhcard_result",
+    "sourceUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/12-423-B-01.jpg",
     "series": "第26弾",
     "issuedOn": "2025/07/25",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-10-18",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-b6cf312d01",
@@ -34174,15 +34196,26 @@
         "address": "千葉県長生郡長生村本郷1番地77",
         "days": "平日",
         "hours": "9:00～16:30",
-        "closed": "年末年始（12/28～1/3）はお休みです",
-        "url": "https://www.vill.chosei.chiba.jp/soshiki/16-7-0-0-0_1.html",
+        "closed": "2026/12/29～2027/1/3は配布なし",
+        "url": "https://www.vill.chosei.chiba.jp/0000002173.html",
         "lat": 35.41178,
         "lng": 140.35359,
         "plusCode": "8R72C963+PC",
         "coordinateAccuracy": "address",
         "geocodeQuery": "千葉県長生郡長生村本郷1番地77",
         "geocodeTitle": "長生村保健センター（村平日窓口・住所電話一致施設地点照合・手動補正）",
-        "geocodedAt": "2026-10-18"
+        "geocodedAt": "2026-10-18",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       },
       {
         "id": "place-7bc619c90b",
@@ -34190,15 +34223,26 @@
         "address": "千葉県長生郡長生村岩沼874番地1",
         "days": "土日祝日",
         "hours": "9:00～16:30",
-        "closed": "年末年始（12/28～1/3）はお休みです",
-        "url": "https://chosei-koryu.com/",
+        "closed": "2026/12/29～2027/1/3は配布なし",
+        "url": "https://www.vill.chosei.chiba.jp/0000002173.html",
         "lat": 35.4039,
         "lng": 140.34709,
         "plusCode": "8R72C83W+HR",
         "coordinateAccuracy": "address",
         "geocodeQuery": "千葉県長生郡長生村岩沼874番地1",
         "geocodeTitle": "長生村交流センター（第2弾休日窓口・村公式住所電話と運営施設地点照合・手動補正）",
-        "geocodedAt": "2026-10-25"
+        "geocodedAt": "2026-10-25",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       }
     ],
     "legacyIds": [
@@ -34206,7 +34250,7 @@
     ],
     "facilityUrl": "https://www.vill.chosei.chiba.jp/soshiki/16-7-0-0-0_1.html",
     "stockUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=12#mhcard_result",
+    "conditionUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "geocodeQuery": "千葉県長生郡長生村本郷1番地77",
     "geocodeTitle": "長生村保健センター（村公式配布先・住所電話一致施設地点照合・手動補正）",
     "geocodedAt": "2026-10-18",
@@ -34221,10 +34265,10 @@
     "address": "千葉県長生郡長生村本郷1番地77",
     "lat": 35.41216,
     "lng": 140.35435,
-    "hours": "9:00～16:30",
+    "hours": "9:00～16:30（平日・土日祝日共通）",
     "closed": "2026/12/29～2027/1/3は配布なし",
     "condition": "平日は長生村役場産業課、土日・祝日は長生村交流センターで配布。1人1枚、予約・郵送不可",
-    "stock": "約1,940枚（2026年12月2日現在。リアルタイムの残数保証ではありません）",
+    "stock": "約1,940枚（2026年12月2日現在。2026-12-23閲覧、当日残数の保証なし）",
     "status": "配布中",
     "sourceUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/12-423-C-01.jpg",
@@ -34232,7 +34276,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-b6cf312d01",
@@ -34251,13 +34295,24 @@
         "plusCode": "8R72C963+VP",
         "distributionMode": "regular",
         "startsOn": "2026-07-31",
-        "availabilityNote": "長生村公式カードページ掲載の通常配布先"
+        "availabilityNote": "長生村公式カードページ掲載の通常配布先",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       },
       {
         "id": "place-7bc619c90b",
         "name": "長生村交流センター",
         "address": "千葉県長生郡長生村岩沼874番地1",
-        "days": "土日、祝日",
+        "days": "土日祝日",
         "hours": "9:00～16:30",
         "closed": "2026/12/29～2027/1/3は配布なし",
         "url": "https://www.vill.chosei.chiba.jp/0000002173.html",
@@ -34270,7 +34325,18 @@
         "plusCode": "8R72C83W+HR",
         "distributionMode": "regular",
         "startsOn": "2026-08-01",
-        "availabilityNote": "長生村公式カードページ掲載の通常配布先"
+        "availabilityNote": "長生村公式カードページ掲載の通常配布先",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       }
     ],
     "facilityUrl": "https://www.vill.chosei.chiba.jp/soshiki/16-7-0-0-0_1.html",
@@ -37210,8 +37276,8 @@
     "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
     "lat": 35.713757,
     "lng": 139.36072,
-    "hours": "【平日】\n4月～9月 9:00～18:00\n10月～3月 9:00～17:00\n【土日祝】10:00～15:00\n月曜日・木曜日（祝日の場合は翌日）と年末年始は休みです。\n※2026年11月1日から当面の間",
-    "closed": "月曜日・木曜日（祝日の場合は翌日）、年末年始。2026年12月30日～2027年1月3日および1月4日（定休日）は休業。",
+    "hours": "【2026年12月まで】平日9:00～17:00、土日祝10:00～15:00、月・木休。【2027年1月5日から】平日4～9月9:00～18:00、10～3月9:00～17:00、土日祝9:00～17:00、月休（祝日の場合翌平日）。",
+    "closed": "2026/12/30～2027/1/4休業。通常月曜休（祝日は翌平日）、2026年12月までは木曜も休業。",
     "condition": "公式情報を確認",
     "stock": "在庫あり（昭島市のくじらカード案内。来訪時の在庫を保証するものではありません）",
     "status": "配布中",
@@ -37221,7 +37287,7 @@
     "issuedOn": "2018/04/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "13-昭島市-a001-056"
     ],
@@ -37231,7 +37297,204 @@
     "geocodeQuery": "東京都昭島市代官山2-3-6",
     "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8Q7XP976+G7"
+    "plusCode": "8Q7XP976+G7",
+    "distributionPlaces": [
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-dec-weekday",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "平日",
+        "hours": "9:00～17:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2026-12-23",
+        "endsOn": "2026-12-31",
+        "distributionCalendar": {
+          "days": "平日",
+          "excludedWeekdays": [
+            1,
+            4
+          ],
+          "closedDates": [
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2026-12-24",
+            "2027-01-04"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      },
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-dec-weekend",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "土日祝日",
+        "hours": "10:00～15:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2026-12-23",
+        "endsOn": "2026-12-31",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedDates": [
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2026-12-24",
+            "2027-01-04"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      },
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-jan-mar",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "平日",
+        "hours": "9:00～17:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2027-01-05",
+        "endsOn": "2027-03-31",
+        "distributionCalendar": {
+          "days": "平日",
+          "excludedWeekdays": [
+            1
+          ],
+          "closedDates": [
+            "2027-01-12",
+            "2027-09-21",
+            "2027-07-20",
+            "2027-05-06",
+            "2027-03-23",
+            "2027-10-12"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      },
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-apr-sep",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "平日",
+        "hours": "9:00～18:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2027-04-01",
+        "endsOn": "2027-09-30",
+        "distributionCalendar": {
+          "days": "平日",
+          "excludedWeekdays": [
+            1
+          ],
+          "closedDates": [
+            "2027-01-12",
+            "2027-09-21",
+            "2027-07-20",
+            "2027-05-06",
+            "2027-03-23",
+            "2027-10-12"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      },
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-oct-dec",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "平日",
+        "hours": "9:00～17:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2027-10-01",
+        "endsOn": "2027-12-31",
+        "distributionCalendar": {
+          "days": "平日",
+          "excludedWeekdays": [
+            1
+          ],
+          "closedDates": [
+            "2027-01-12",
+            "2027-09-21",
+            "2027-07-20",
+            "2027-05-06",
+            "2027-03-23",
+            "2027-10-12"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      },
+      {
+        "lat": 35.713757,
+        "lng": 139.36072,
+        "plusCode": "8Q7XP976+G7",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "東京都昭島市代官山2-3-6",
+        "geocodeTitle": "昭島観光案内所（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261223-akishima-regular-weekend",
+        "name": "昭島観光案内所",
+        "address": "東京都昭島市代官山2-3-6（昭島駅北口、西寄りの階段下）",
+        "days": "土日祝日",
+        "hours": "9:00～17:00",
+        "closed": "月曜（祝日の場合は翌平日）、年末年始。2026年12月までは木曜も休業。",
+        "url": "https://www.city.akishima.lg.jp/kurashi/sumai/1001689/1001744/1001746.html",
+        "startsOn": "2027-01-05",
+        "endsOn": "2027-12-31",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "closedDates": [
+            "2027-01-12",
+            "2027-09-21",
+            "2027-07-20",
+            "2027-05-06",
+            "2027-03-23",
+            "2027-10-12"
+          ]
+        },
+        "availabilityNote": "同一施設代表点を維持。市12/22更新と運営者案内の2026年12月までの暫定時間・2027年1月からの復旧を照合。2027年末の個別休業は未公表。"
+      }
+    ]
   },
   {
     "id": "13-207-b-01",
@@ -37275,7 +37538,7 @@
     "lat": 35.6505,
     "lng": 139.54068,
     "hours": "平日：調布市役所本庁舎2階総合案内所 9:00～17:00。土日祝：調布市観光案内所「ぬくもりステーション」（調布駅改札外 地下コンコース）9:00～16:00。年末年始は要事前確認。",
-    "closed": "要確認",
+    "closed": "市役所本庁は2026/12/29～2027/1/3閉庁。土日祝のぬくもりステーションは年末年始の日程を要事前確認。",
     "condition": "現地で1人1枚。予約・郵送なし。 土日祝の地下窓口は位置同定未了のためピン表示保留。中央改札付近の公式案内を確認。",
     "stock": "在庫あり（調布市公式、2026-12-20確認）",
     "status": "配布中",
@@ -37285,7 +37548,7 @@
     "issuedOn": "2019/08/07",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "13-調布市-a001-058"
     ],
@@ -37310,12 +37573,21 @@
         "address": "東京都調布市小島町2-35-1調布市役所本庁舎2階",
         "days": "平日",
         "hours": "9:00～17:00",
-        "closed": "年末年始具体日要確認",
+        "closed": "2026/12/29～2027/1/3は本庁閉庁（12/27は日曜で通常対象外）",
         "url": "https://www.city.chofu.lg.jp/070040/p042056.html",
         "distributionCalendar": {
-          "days": "平日"
+          "days": "平日",
+          "closedDates": [
+            "2026-12-27",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
         },
-        "availabilityNote": "土日祝は地下移転済みぬくもりステーション。移転後座標を特定できないため土日祝のピンは表示保留。市役所へ誘導しない。 年末年始の具体的なカード窓口は要確認。機械カレンダーは通常曜日の案内で配布保証ではない。2027/12/29以降再確認。"
+        "availabilityNote": "2026/12/29～2027/1/3は本庁閉庁。土日祝は調布駅改札外地下のぬくもりステーション（年末年始は事前確認）。地下窓口のピンは表示保留。"
       }
     ]
   },
@@ -49706,10 +49978,10 @@
     "address": "山梨県都留市上谷１丁目1-1",
     "lat": 35.551655,
     "lng": 138.90549,
-    "hours": "9:00～17:00。平日は市役所上下水道課下水道担当、土日祝は同庁舎守衛室。12/29～1/3は配布停止。",
-    "closed": "12月29日～1月3日は配布停止",
+    "hours": "9:00～17:00。平日は市役所上下水道課下水道担当、土日祝は同庁舎守衛室。12/29～1/3および2027/1/23・24は配布停止。",
+    "closed": "12月29日～1月3日、2027/1/23～1/24は配布停止",
     "condition": "アンケート回答完了画面の提示、1人1枚。郵送・取り置き不可。12/29～1/3配布停止。再開後は土日祝も守衛室で配布",
-    "stock": "在庫あり（配布中）。都留市公式の第21弾欄、2026年12月18日更新。",
+    "stock": "市公式の第21弾欄は在庫あり（配布中）（2026-12-23閲覧。当日在庫は要確認）",
     "status": "配布中",
     "sourceUrl": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/19-204-A-01.jpg",
@@ -49717,7 +49989,7 @@
     "issuedOn": "2023/12/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-6e138a1a47",
@@ -49761,7 +50033,7 @@
         "address": "山梨県都留市上谷１丁目1-1",
         "days": "平日",
         "hours": "9:00～17:00",
-        "closed": "土日祝日、12月29日～1月3日",
+        "closed": "土日祝日、12月29日～1月3日、2027/1/23～1/24は選挙に伴い休配",
         "url": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
         "lat": 35.551655,
         "lng": 138.90549,
@@ -49771,16 +50043,18 @@
         "geocodeTitle": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）",
         "geocodedAt": "2026-10-28",
         "startsOn": "2026-12-18",
-        "availabilityNote": "2026年12月18日から再開予定。現在は在庫なし休止中。",
+        "availabilityNote": "市公式の第21弾配布中・曜日別窓口を2026-12-23確認。市役所施設代表点を再利用、入口実測点ではない。",
         "distributionCalendar": {
-          "days": "毎日",
+          "days": "平日",
           "closedDates": [
             "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
             "2027-01-02",
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-23",
+            "2027-01-24"
           ]
         }
       },
@@ -49790,7 +50064,7 @@
         "address": "山梨県都留市上谷１丁目1-1",
         "days": "土日祝日",
         "hours": "9:00～17:00",
-        "closed": "平日、12月29日～1月3日",
+        "closed": "平日、12月29日～1月3日、2027/1/23～1/24は選挙に伴い休配",
         "url": "https://www.city.tsuru.yamanashi.jp/soshiki/jougesuidou/gesuidoukanri_t/13200.html",
         "lat": 35.551655,
         "lng": 138.90549,
@@ -49800,16 +50074,18 @@
         "geocodeTitle": "都留市役所（市カード別平日窓口・市施設案内同名住所電話とPlaces施設代表点一致・手動補正）",
         "geocodedAt": "2026-10-28",
         "startsOn": "2026-12-18",
-        "availabilityNote": "2026年12月18日から再開予定の土日祝窓口。同じ市役所施設代表点を再利用。守衛室入口実測点ではない。",
+        "availabilityNote": "市公式の第21弾配布中・曜日別窓口を2026-12-23確認。市役所施設代表点を再利用、入口実測点ではない。",
         "distributionCalendar": {
-          "days": "毎日",
+          "days": "土日祝日",
           "closedDates": [
             "2026-12-29",
             "2026-12-30",
             "2026-12-31",
             "2027-01-01",
             "2027-01-02",
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-23",
+            "2027-01-24"
           ]
         }
       }
@@ -56789,28 +57065,86 @@
     "address": "岐阜県不破郡垂井町宮代2957-11",
     "lat": 35.367073,
     "lng": 136.537292,
-    "hours": "終日",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "hours": "役場上下水道課：カードの受付時間は要確認。垂井町観光案内所：9:00～14:00。",
+    "closed": "観光案内所：月曜（祝日の場合は翌火曜）、年末年始。役場のカード窓口は要確認。",
+    "condition": "町公式掲載は垂井町役場上下水道課と垂井駅北口の観光案内所。来訪1人1枚、予約・郵送不可。役場の曜日別窓口・時間は0584-22-7518へ要確認。",
+    "stock": "町公式は「在庫あり」と掲載（2019-11-26更新、2026-12-23閲覧。当日在庫は要確認）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=21#mhcard_result",
+    "sourceUrl": "https://www.town.tarui.lg.jp/page/1147.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/21-361-A-01.jpg",
     "series": "第11弾",
     "issuedOn": "2019/12/14",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "21-垂井町-026"
     ],
     "facilityUrl": "http://www.town.tarui.lg.jp/",
     "stockUrl": "https://www.town.tarui.lg.jp/page/1147.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=21#mhcard_result",
+    "conditionUrl": "https://www.town.tarui.lg.jp/page/1147.html",
     "geocodeQuery": "岐阜県不破郡垂井町宮代2957-11",
     "geocodeTitle": "岐阜県垂井町宮代２９５７番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7R9G8P+RW"
+    "plusCode": "8Q7R9G8P+RW",
+    "distributionPlaces": [
+      {
+        "lat": 35.367073,
+        "lng": 136.537292,
+        "plusCode": "8Q7R9G8P+RW",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "岐阜県不破郡垂井町宮代2957-11",
+        "geocodeTitle": "岐阜県垂井町宮代２９５７番地",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261223-tarui-townhall",
+        "name": "垂井町役場 上下水道課（休日は宿日直室・GKP）",
+        "address": "岐阜県不破郡垂井町宮代2957-11",
+        "hours": "カード受付時間は要確認（GKPの終日表記は未確定）",
+        "days": "毎日",
+        "url": "https://www.town.tarui.lg.jp/page/1147.html",
+        "availabilityNote": "町のカード案内に役場も配布先として掲載。曜日別室・時間・年末年始は未確認。観光案内所との排他的な切替は推定しない。"
+      },
+      {
+        "id": "audit-20261223-tarui-tourism",
+        "name": "垂井町観光案内所",
+        "address": "岐阜県不破郡垂井町1812-10（垂井駅北口）",
+        "lat": 35.37033,
+        "lng": 136.53117,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "岐阜県不破郡垂井町1812-10 垂井町観光案内所",
+        "geocodeTitle": "垂井町観光案内所（町カード・岐阜県観光公式地図とSerper Places施設代表点照合）・手動補正",
+        "geocodedAt": "2026-12-23",
+        "days": "開所日",
+        "hours": "9:00～14:00",
+        "closed": "月曜日（祝日の場合は翌火曜日）、年末年始（具体日は要確認）",
+        "url": "https://www.town.tarui.lg.jp/page/1147.html",
+        "distributionCalendar": {
+          "days": "毎日",
+          "excludedWeekdays": [
+            1
+          ],
+          "additionalDates": [
+            "2027-01-11",
+            "2027-03-22",
+            "2027-05-03",
+            "2027-07-19",
+            "2027-09-20",
+            "2027-10-11"
+          ],
+          "closedDates": [
+            "2027-01-12",
+            "2027-03-23",
+            "2027-05-04",
+            "2027-07-20",
+            "2027-09-21",
+            "2027-10-12"
+          ]
+        },
+        "endsOn": "2027-12-31",
+        "availabilityNote": "年末年始の具体日は未確認。町カード別配布施設と県観光公式サイト住所・地図を照合。Serper Placesの施設代表点、入口実測ではない。祝日カレンダーは2027年末まで。",
+        "plusCode": "8Q7R9GCJ+4F"
+      }
+    ]
   },
   {
     "id": "21-404-a-01",
@@ -57317,7 +57651,7 @@
     "lat": 35.2221,
     "lng": 138.62126,
     "hours": "【平日】9:00～17:00\n【土日祝日】9:00～17:00",
-    "closed": "各配布窓口の配布日・休配日を確認",
+    "closed": "年末年始（12/29～1/3）は休配。窓口は平日／土日祝日で異なります。",
     "condition": "公式情報を確認",
     "stock": "こちらからご確認ください",
     "status": "配布中",
@@ -57327,13 +57661,13 @@
     "issuedOn": "2020/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "22-富士宮市-a001-010"
     ],
     "facilityUrl": "http://www.city.fujinomiya.lg.jp/",
-    "stockUrl": "http://www.city.fujinomiya.lg.jp/citizen/copy_of_visuf8000000xs1w.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+    "stockUrl": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
+    "conditionUrl": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
     "geocodeQuery": "静岡県富士宮市弓沢町150",
     "geocodeTitle": "富士宮市役所 水道部下水道課（弓沢町150）",
     "geocodedAt": "2026-07-05",
@@ -57352,20 +57686,17 @@
         "address": "静岡県富士宮市弓沢町150",
         "days": "平日",
         "hours": "9:00～17:00",
-        "closed": "12-27、12-28、12-29、12-30、12-31、01-01、01-02、01-03、01-04",
+        "closed": "年末年始（12/29～1/3）",
         "url": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
         "distributionCalendar": {
           "days": "平日",
           "closedMonthDays": [
-            "12-27",
-            "12-28",
             "12-29",
             "12-30",
             "12-31",
             "01-01",
             "01-02",
-            "01-03",
-            "01-04"
+            "01-03"
           ]
         }
       },
@@ -57382,20 +57713,17 @@
         "address": "静岡県富士宮市弓沢町150",
         "days": "土日祝日",
         "hours": "9:00～17:00",
-        "closed": "12-27、12-28、12-29、12-30、12-31、01-01、01-02、01-03、01-04",
+        "closed": "年末年始（12/29～1/3）",
         "url": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
         "distributionCalendar": {
           "days": "土日祝日",
           "closedMonthDays": [
-            "12-27",
-            "12-28",
             "12-29",
             "12-30",
             "12-31",
             "01-01",
             "01-02",
-            "01-03",
-            "01-04"
+            "01-03"
           ]
         }
       }
@@ -57410,28 +57738,57 @@
     "address": "静岡県富士宮市中央町16番1号",
     "lat": 35.22158,
     "lng": 138.6147,
-    "hours": "【平日】9:00～17:00\n【休日】10:00～16:00\nただし、年末年始（12/27～1/4）はお休みです。",
-    "closed": "要確認",
+    "hours": "【平日】9:00～17:00\n【土日】10:00～16:00（祝日は配布先に要確認）",
+    "closed": "年末年始（12/29～1/3）",
     "condition": "公式情報を確認",
     "stock": "こちらからご確認ください",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+    "sourceUrl": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/22-207-B-01.jpg",
     "series": "第13弾",
     "issuedOn": "2020/12/17",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "22-富士宮市-b001-011"
     ],
-    "facilityUrl": "https://fujinomiya.gr.jp/",
-    "stockUrl": "http://www.city.fujinomiya.lg.jp/citizen/copy_of_visuf8000000xs1w.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+    "facilityUrl": "https://fujinomiya.gr.jp/guide/1241/",
+    "stockUrl": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
+    "conditionUrl": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
     "geocodeQuery": "静岡県富士宮市中央町16番1号",
     "geocodeTitle": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）",
     "geocodedAt": "2026-10-29",
-    "plusCode": "8Q7W6JC7+JV"
+    "plusCode": "8Q7W6JC7+JV",
+    "distributionPlaces": [
+      {
+        "id": "place-22-207-b-01-regular",
+        "name": "富士宮駅前観光案内所",
+        "address": "静岡県富士宮市中央町16番1号",
+        "hours": "【平日】9:00～17:00\n【土日】10:00～16:00（祝日は配布先に要確認）",
+        "closed": "年末年始（12/29～1/3）",
+        "url": "https://www.city.fujinomiya.lg.jp/1045300000/p000487.html",
+        "distributionMode": "regular",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        },
+        "lat": 35.22158,
+        "lng": 138.6147,
+        "geocodeTitle": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）",
+        "geocodeQuery": "静岡県富士宮市中央町16番1号",
+        "geocodedAt": "2026-10-29",
+        "coordinateAccuracy": "address",
+        "plusCode": "8Q7W6JC7+JV"
+      }
+    ]
   },
   {
     "id": "22-207-c-01",
@@ -58155,32 +58512,74 @@
     "cardName": "長泉町 A001",
     "prefecture": "静岡県",
     "municipality": "長泉町",
-    "place": "長泉町日直室",
+    "place": "長泉町役場 上下水道課",
     "address": "静岡県駿東郡長泉町中土狩828",
     "lat": 35.137672,
     "lng": 138.89732,
-    "hours": "9：00～17：00",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "hours": "町公式の配布時間：9:00～16:30。休日の日直室の受付時間は要確認。",
+    "closed": "休日・年末年始の日直室での配布は来訪前に要確認。",
+    "condition": "第8弾（1994年設置柄）。GKPでは休日は同庁舎の日直室。町公式の短縮時刻が日直室にも適用されるかは未確認。",
+    "stock": "町公式は「配布中（在庫有）」（2024-12-20更新、2026-12-23閲覧。当日在庫は要確認）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+    "sourceUrl": "https://www.town.nagaizumi.lg.jp/soshiki/jyougesui/1_2/11067.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/22-342-A-01.jpg",
     "series": "第08弾",
     "issuedOn": "2018/08/11",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "22-長泉町-a001-026"
     ],
     "facilityUrl": "http://www.town.nagaizumi.lg.jp/",
     "stockUrl": "https://www.town.nagaizumi.lg.jp/soshiki/jyougesui/1_2/11067.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=22#mhcard_result",
+    "conditionUrl": "https://www.town.nagaizumi.lg.jp/soshiki/jyougesui/1_2/11067.html",
     "geocodeQuery": "静岡県駿東郡長泉町中土狩828",
     "geocodeTitle": "長泉町役場（町公式A001配布先・住所/電話/公式URL一致の施設代表点）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7W4VQW+3W"
+    "plusCode": "8Q7W4VQW+3W",
+    "distributionPlaces": [
+      {
+        "lat": 35.137672,
+        "lng": 138.89732,
+        "plusCode": "8Q7W4VQW+3W",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "静岡県駿東郡長泉町中土狩828",
+        "geocodeTitle": "長泉町役場（町公式A001配布先・住所/電話/公式URL一致の施設代表点）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261223-nagaizumi-weekday",
+        "name": "長泉町役場 上下水道課",
+        "address": "静岡県駿東郡長泉町中土狩828",
+        "days": "平日",
+        "hours": "9:00～16:30",
+        "closed": "年末年始の日程は要確認",
+        "url": "https://www.town.nagaizumi.lg.jp/soshiki/jyougesui/1_2/11067.html",
+        "distributionCalendar": {
+          "days": "平日"
+        },
+        "availabilityNote": "曜日別窓口はGKPの明記。休日の時間・年末年始の実施は未確認のベストエフォート。町のカード固有案内が更新されたら優先。"
+      },
+      {
+        "lat": 35.137672,
+        "lng": 138.89732,
+        "plusCode": "8Q7W4VQW+3W",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "静岡県駿東郡長泉町中土狩828",
+        "geocodeTitle": "長泉町役場（町公式A001配布先・住所/電話/公式URL一致の施設代表点）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261223-nagaizumi-holiday",
+        "name": "長泉町役場 日直室",
+        "address": "静岡県駿東郡長泉町中土狩828",
+        "days": "土日祝日",
+        "hours": "要確認（GKPは9:00～17:00、町の短縮時間の適用は未確認）",
+        "closed": "年末年始の日程は要確認",
+        "url": "https://www.town.nagaizumi.lg.jp/soshiki/jyougesui/1_2/11067.html",
+        "distributionCalendar": {
+          "days": "土日祝日"
+        },
+        "availabilityNote": "曜日別窓口はGKPの明記。休日の時間・年末年始の実施は未確認のベストエフォート。町のカード固有案内が更新されたら優先。"
+      }
+    ]
   },
   {
     "id": "22-342-b-01",
@@ -61357,8 +61756,8 @@
     "address": "愛知県常滑市栄町3丁目8番地",
     "lat": 34.89059,
     "lng": 136.83947,
-    "hours": "9:00～16:30\nただし、年末年始(12/29～1/2)はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～16:30",
+    "closed": "年末年始（具体的な休業日は配布先に要確認）",
     "condition": "公式情報を確認",
     "stock": "こちらからご確認ください",
     "status": "配布中",
@@ -61368,7 +61767,7 @@
     "issuedOn": "2025/12/19",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "23-常滑市-b001-033"
     ],
@@ -67244,22 +67643,22 @@
     "lng": 135.8088,
     "hours": "9:00～17:00（年末年始は時間変更あり）",
     "closed": "年末年始の配布時間は公式情報を確認",
-    "condition": "公式情報を確認 最新の配布可否は宇治市へ確認。古い配布中の記載を現在庫保証としない。",
-    "stock": "GKPは「配布を一時中止」と掲載。GKPからリンクされた市の案内は閲覧できず、市の一般案内に直近の在庫・再開日なし（2026-12-20確認）。",
-    "status": "要確認",
-    "sourceUrl": "https://www.city.uji.kyoto.jp/soshiki/12/6038.html",
+    "condition": "令和8年度分の配布終了。次回入荷は宇治市営業課（0774-22-3141）へ確認。",
+    "stock": "令和8年度分の配布は終了。次回入荷時期未定（宇治市公式2026-12-23更新）",
+    "status": "休止中",
+    "sourceUrl": "https://www.city.uji.kyoto.jp/soshiki/12/98913.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/26-204-A-01.jpg",
     "series": "第06弾",
     "issuedOn": "2017/12/09",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "26-宇治市-010"
     ],
     "facilityUrl": "https://www.city.uji.kyoto.jp/site/uji-kankou/3259.html",
-    "stockUrl": "https://www.city.uji.kyoto.jp/soshiki/12/6038.html",
-    "conditionUrl": "https://www.city.uji.kyoto.jp/soshiki/12/6038.html",
+    "stockUrl": "https://www.city.uji.kyoto.jp/soshiki/12/98913.html",
+    "conditionUrl": "https://www.city.uji.kyoto.jp/soshiki/12/98913.html",
     "geocodeQuery": "京都府宇治市宇治塔川2",
     "geocodeTitle": "宇治市観光センター（市カード案内・市施設地図と同名施設Places照合・手動補正）",
     "geocodedAt": "2026-10-30",
@@ -73126,26 +73525,50 @@
     "address": "兵庫県神戸市中央区北野町3-10-20",
     "lat": 34.7013963,
     "lng": 135.1898291,
-    "hours": "【3月～10月】9:00～18:00\n【11月～2月】9:00～17:00\nただし、年末年始（12/31～1/1）はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "公式情報を確認",
+    "hours": "3～10月 9:00～18:00、11～2月 9:00～17:00。年末年始の施設の時短詳細は要確認。",
+    "closed": "12月31日・1月1日（カード配布なし）",
+    "condition": "来訪者に無料で1人1枚。代理受取・事前予約・郵送不可。転売不可。",
+    "stock": "神戸市水道局の在庫状況欄は「配布中」（2026-12-23閲覧、当日在庫は要確認）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=28#mhcard_result",
+    "sourceUrl": "https://kobe-wb.jp/pamphlet/card/",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/28-100-D-01.jpg",
     "series": "第29弾",
     "issuedOn": "2026/07/31",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-23",
     "facilityUrl": "https://www.city.kobe.lg.jp/a64051/kenko/handicap/syakaikatdudou/barrierfree/shurui/bunka/03093.html",
-    "stockUrl": "https://kobe-wb.jp/pamphlet/card",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=28#mhcard_result",
+    "stockUrl": "https://kobe-wb.jp/pamphlet/card/",
+    "conditionUrl": "https://kobe-wb.jp/pamphlet/card/",
     "geocodeQuery": "兵庫県神戸市中央区北野町3-10-20",
     "geocodeTitle": "兵庫県神戸市中央区北野町三丁目１０番２０号",
     "geocodedAt": "2026-07-14",
     "plusCode": "8Q6QP52Q+HW",
-    "distributionStartsOn": "2026-07-31"
+    "distributionStartsOn": "2026-07-31",
+    "distributionPlaces": [
+      {
+        "lat": 34.7013963,
+        "lng": 135.1898291,
+        "plusCode": "8Q6QP52Q+HW",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "兵庫県神戸市中央区北野町3-10-20",
+        "geocodeTitle": "兵庫県神戸市中央区北野町三丁目１０番２０号",
+        "geocodedAt": "2026-07-14",
+        "name": "北野観光案内所",
+        "address": "兵庫県神戸市中央区北野町3-10-20",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedMonthDays": [
+            "12-31",
+            "01-01"
+          ]
+        },
+        "hours": "3～10月 9:00～18:00、11～2月 9:00～17:00（年末年始の時短要確認）",
+        "id": "audit-20261223-kobe-kitano",
+        "days": "毎日",
+        "url": "https://kobe-wb.jp/pamphlet/card/"
+      }
+    ]
   },
   {
     "id": "28-201-a-01",
@@ -80625,28 +81048,57 @@
     "address": "広島県東広島市西条本町12-3（JR西日本西条駅2階）",
     "lat": 34.431145,
     "lng": 132.7436,
-    "hours": "9：00～18：00\nただし、年末年始はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "hours": "9:00～18:00",
+    "closed": "年末年始（12/29～1/3）",
+    "condition": "1人1枚、配布場所で手渡し、郵送不可。",
+    "stock": "市公式の酒蔵通りデザイン欄に「在庫あり」（2026-12-23閲覧、受取前に要確認）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=34#mhcard_result",
+    "sourceUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/34-212-A-01.jpg",
     "series": "第03弾",
     "issuedOn": "2016/12/01",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "34-東広島市-a001-017"
     ],
     "facilityUrl": "https://higashihiroshima-kanko.jp/spot/hh-tourist-info/",
     "stockUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=34#mhcard_result",
+    "conditionUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
     "geocodeQuery": "広島県東広島市西条本町12-3",
     "geocodeTitle": "東広島市観光案内所（JR西条駅2階）",
     "geocodedAt": "2026-11-01",
-    "plusCode": "8Q6JCPJV+FC"
+    "plusCode": "8Q6JCPJV+FC",
+    "distributionPlaces": [
+      {
+        "id": "place-34-212-a-01-regular",
+        "name": "東広島市観光案内所",
+        "address": "広島県東広島市西条本町12-3（JR西日本西条駅2階）",
+        "hours": "9:00～18:00",
+        "closed": "年末年始（12/29～1/3）",
+        "url": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
+        "distributionMode": "regular",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        },
+        "lat": 34.431145,
+        "lng": 132.7436,
+        "geocodeTitle": "東広島市観光案内所（JR西条駅2階）",
+        "geocodeQuery": "広島県東広島市西条本町12-3",
+        "geocodedAt": "2026-11-01",
+        "coordinateAccuracy": "address",
+        "plusCode": "8Q6JCPJV+FC"
+      }
+    ]
   },
   {
     "id": "34-212-b-01",
@@ -80718,23 +81170,82 @@
     "cardName": "東広島市 C001",
     "prefecture": "広島県",
     "municipality": "東広島市",
-    "place": "西条酒蔵通り観光案内所",
-    "address": "広島県東広島市西条本町17-1",
-    "lat": 34.429699,
-    "lng": 132.746811,
-    "hours": "配布休止中（再開時期未定）",
-    "closed": "配布休止中（再開時期未定）",
-    "condition": "1人1枚、手渡し、郵送不可。配布休止中。旧配布窓口は2026年9月30日までの履歴であり、現在の受取先ではありません",
-    "stock": "配布休止。再開時期未定（東広島市公式、2026-12-02確認。現在残数の記載なし）",
-    "status": "休止中",
-    "sourceUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/46197.html",
+    "place": "道の駅西条のん太の酒蔵 直売所内の事務室",
+    "address": "広島県東広島市西条町寺家10020-43",
+    "lat": 34.433723,
+    "lng": 132.7024,
+    "hours": "【道の駅】10:00～17:00\n【12/25～12/28の平日・市役所】8:30～17:15",
+    "closed": "道の駅は12/25～1/3休配。12/25～12/28の平日のみ市役所で配布。12/29～1/3は配布なし。",
+    "condition": "1人1枚、配布場所で手渡し、郵送不可。2027-01-12から再開予定（それまでは配布休止）。",
+    "stock": "2027-01-12に配布再開予定。市公式の東広島焼き欄に「在庫あり」（2026-12-23閲覧。再開後の当日在庫・実施は要確認）。",
+    "status": "配布開始前",
+    "sourceUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/34-212-C-01.jpg",
     "series": "第29弾",
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-09-25",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
+      {
+        "id": "place-34-212-c-01-nonta",
+        "name": "道の駅西条のん太の酒蔵 直売所内の事務室",
+        "address": "広島県東広島市西条町寺家10020-43",
+        "url": "https://www.nonta-sakagura.com/news/%E4%BB%AE%E6%9D%B1%E5%BA%83%E5%B3%B6%E7%84%BC%E3%81%8D%E3%83%9E%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+        "days": "1/4～12/24（再開初年は2027-01-12から）",
+        "hours": "10:00～17:00",
+        "closed": "12/25～1/3",
+        "distributionMode": "regular",
+        "startsOn": "2027-01-12",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedMonthDays": [
+            "12-25",
+            "12-26",
+            "12-27",
+            "12-28",
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        },
+        "lat": 34.433723,
+        "lng": 132.7024,
+        "geocodeQuery": "広島県東広島市西条町寺家10020-43 道の駅西条のん太の酒蔵",
+        "geocodeTitle": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正",
+        "coordinateAccuracy": "address",
+        "geocodedAt": "2026-12-23",
+        "plusCode": "8Q6JCPM2+FX"
+      },
+      {
+        "id": "place-34-212-c-01-yearend",
+        "name": "東広島市下水道管理課",
+        "address": "広島県東広島市西条栄町8-29（本館7階）",
+        "url": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
+        "days": "12/25～12/28の平日",
+        "hours": "8:30～17:15",
+        "closed": "12/25～12/28の平日以外",
+        "distributionMode": "fallback",
+        "startsOn": "2027-12-25",
+        "endsOn": "2027-12-28",
+        "distributionCalendar": {
+          "days": "平日",
+          "onlyDates": [
+            "2027-12-27",
+            "2027-12-28"
+          ]
+        },
+        "lat": 34.426651,
+        "lng": 132.743469,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "広島県東広島市西条栄町8-29",
+        "geocodeTitle": "東広島市役所（東広島市公式所在地・施設検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "plusCode": "8Q6JCPGV+M9"
+      },
       {
         "id": "place-d9206fd9ea",
         "name": "西条酒蔵通り観光案内所",
@@ -80773,14 +81284,14 @@
         "endsOn": "2026-09-30"
       }
     ],
-    "facilityUrl": "https://higashihiroshima-kanko.jp/spot/sakaguradori-tourist-info/",
-    "stockUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/46197.html",
-    "conditionUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/46197.html",
-    "geocodeQuery": "広島県東広島市西条本町17-1",
-    "geocodeTitle": "広島県東広島市西条本町１７番１号",
-    "geocodedAt": "2026-07-14",
-    "plusCode": "8Q6JCPHW+VP",
-    "distributionStartsOn": "2026-07-31"
+    "facilityUrl": "https://www.nonta-sakagura.com/news/%E4%BB%AE%E6%9D%B1%E5%BA%83%E5%B3%B6%E7%84%BC%E3%81%8D%E3%83%9E%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AE%E9%85%8D%E5%B8%83%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "stockUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
+    "conditionUrl": "https://www.city.higashihiroshima.lg.jp/soshiki/gesuido/1/2/40232.html",
+    "geocodeQuery": "広島県東広島市西条町寺家10020-43 道の駅西条のん太の酒蔵",
+    "geocodeTitle": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正",
+    "geocodedAt": "2026-12-23",
+    "plusCode": "8Q6JCPM2+FX",
+    "distributionStartsOn": "2027-01-12"
   },
   {
     "id": "34-213-a-01",
@@ -84389,24 +84900,24 @@
     "address": "愛媛県松山市一番町3-20",
     "lat": 33.841534,
     "lng": 132.76897,
-    "hours": "9：00～18：00\nただし、毎週月曜日（祝日の場合は開館）はお休みです",
-    "closed": "要確認",
+    "hours": "開館日 9:00～18:00（配布時間）",
+    "closed": "休館日は坂の上の雲ミュージアム公式カレンダーを確認",
     "condition": "公式情報を確認",
     "stock": "こちらからご確認ください",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=38#mhcard_result",
+    "sourceUrl": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/pr/manho-ru/mhcard.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/38-201-A-01.jpg",
     "series": "第03弾",
     "issuedOn": "2016/12/01",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "38-松山市-a001-001"
     ],
     "facilityUrl": "https://www.sakanouenokumomuseum.jp/",
     "stockUrl": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/pr/manho-ru/mhcard.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=38#mhcard_result",
+    "conditionUrl": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/pr/manho-ru/mhcard.html",
     "geocodeQuery": "愛媛県松山市一番町3-20",
     "geocodeTitle": "坂の上の雲ミュージアム（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
@@ -84453,24 +84964,24 @@
     "address": "今治市吉海町名4520-2",
     "lat": 34.127453,
     "lng": 133.02203,
-    "hours": "9：00～17：00\n※ただし、元日及び3月16日までの毎週水曜日はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
-    "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=38#mhcard_result",
+    "hours": "配布休止中（通常の配布時間 9:00～17:00）",
+    "closed": "現在は配布休止中。再開後の休配日は市・施設公式で要確認。",
+    "condition": "1種類につき1人1枚、無料。事前予約・郵送不可。現在は配布休止中。",
+    "stock": "在庫切れのため配布休止中。再開は2027年度以降を予定、具体日未定（今治市公式、2026-12-23確認）。",
+    "status": "休止中",
+    "sourceUrl": "https://www.city.imabari.ehime.jp/gesuig/mhcard/",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/38-202-A-01.jpg",
     "series": "第10弾",
     "issuedOn": "2019/08/07",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "38-今治市-a001-003"
     ],
     "facilityUrl": "https://imabari-shimanami.jp/ikiiki/",
-    "stockUrl": "https://www.city.imabari.ehime.jp/gesuig/",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=38#mhcard_result",
+    "stockUrl": "https://www.city.imabari.ehime.jp/gesuig/mhcard/",
+    "conditionUrl": "https://www.city.imabari.ehime.jp/gesuig/mhcard/",
     "geocodeQuery": "今治市吉海町名4520-2",
     "geocodeTitle": "道の駅よしうみいきいき館（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
@@ -86483,17 +86994,17 @@
     "lat": 33.744213,
     "lng": 130.72963,
     "hours": "【平日】9:00～16:30\n年末年始はお休みです\n【土日、祝日】10:30～16:30\n水曜日が祝日の場合と年末年始はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "公式情報を確認",
+    "closed": "市役所は年末年始休（具体日要確認）。ここっちゃは水曜祝日および2026/12/29～2027/1/3休。",
+    "condition": "来訪者本人に1人1枚（無料）。代理受取・複数枚・郵送・事前予約・取り置き不可。",
+    "stock": "市公式掲載は在庫あり（2026-09-18更新、2026-12-23閲覧）。実在庫は変動。",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=40#mhcard_result",
+    "sourceUrl": "https://www.city.nogata.fukuoka.jp/kurashi/_1201/_1332/_17114.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/40-204-A-01.jpg",
     "series": "第29弾",
     "issuedOn": "2026/07/31",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-fb55ef534b",
@@ -86519,7 +87030,7 @@
         "address": "福岡県直方市古町5-35",
         "days": "土日、祝日",
         "hours": "10:30～16:30",
-        "closed": "水曜日が祝日の場合と年末年始はお休みです",
+        "closed": "水曜日が祝日の場合と2026/12/29～2027/1/3はお休みです",
         "url": "https://www.city.nogata.fukuoka.jp/kurashi/_1201/_1332/_17114.html",
         "lat": 33.748127,
         "lng": 130.72801,
@@ -86529,12 +87040,26 @@
         "geocodedAt": "2026-11-02",
         "plusCode": "8Q5GPPXH+76",
         "distributionMode": "regular",
-        "startsOn": "2026-08-01"
+        "startsOn": "2026-08-01",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "excludedWeekdays": [
+            3
+          ],
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       }
     ],
     "facilityUrl": "https://www.city.nogata.fukuoka.jp/",
     "stockUrl": "https://www.city.nogata.fukuoka.jp/kurashi/_1201/_1332/_17114.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=40#mhcard_result",
+    "conditionUrl": "https://www.city.nogata.fukuoka.jp/kurashi/_1201/_1332/_17114.html",
     "geocodeQuery": "福岡県直方市殿町7-1",
     "geocodeTitle": "直方市役所（公式配布先・施設マーカー照合・手動補正）",
     "geocodedAt": "2026-07-14",
@@ -87948,10 +88473,10 @@
     "address": "福岡県太宰府市宰府2-5-1（西鉄太宰府駅構内）",
     "lat": 33.51913,
     "lng": 130.53154,
-    "hours": "9:00～17:00（2026/10/1～12/22の臨時配布先）",
+    "hours": "9:00～17:00（2026/10/1～12/29の臨時配布先）",
     "closed": "年中無休（臨時配布期間中）",
-    "condition": "臨時配布は2026年12月22日まで。終了後の配布先は市公式案内で再確認",
-    "stock": "十分な在庫があります（市公式、2026-11-09確認）",
+    "condition": "臨時配布は2026年12月29日まで。通常配布先は太宰府館。12月30日以降の開館・年末年始の配布は市公式案内で要確認。",
+    "stock": "十分な在庫があります（市公式2026-12-21更新、2026-12-23確認）",
     "status": "配布中",
     "sourceUrl": "https://www.city.dazaifu.lg.jp/soshiki/22/22649.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/40-221-C-01.jpg",
@@ -87959,7 +88484,7 @@
     "issuedOn": "2023/04/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-11-09",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "40-太宰府市-c001-020"
     ],
@@ -87975,13 +88500,13 @@
         "id": "place-dazaifu-c-temporary-tourist-desk",
         "name": "太宰府市観光案内所（西鉄太宰府駅構内）",
         "address": "福岡県太宰府市宰府2-5-1（西鉄太宰府駅構内）",
-        "days": "2026年10月1日～12月22日",
+        "days": "2026年10月1日～12月29日",
         "hours": "9:00～17:00",
         "closed": "年中無休（期間中）",
         "startsOn": "2026-10-01",
-        "endsOn": "2026-12-22",
+        "endsOn": "2026-12-29",
         "distributionMode": "limited",
-        "availabilityNote": "12月22日まで。12月23日以降の配布先は市公式の再案内を確認",
+        "availabilityNote": "12月29日まで。12月30日以降の開館・年末年始の配布は市公式で要確認。",
         "url": "https://www.city.dazaifu.lg.jp/soshiki/22/22649.html",
         "lat": 33.51913,
         "lng": 130.53154,
@@ -92373,24 +92898,24 @@
     "lat": 32.736427,
     "lng": 129.86913,
     "hours": "9：00～17:00\nただし、毎月第3月曜日（祝日の場合は翌日）はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "closed": "毎月第3月曜日（祝日の場合は翌日）。2026～27年末年始は施設無休（運営者告知）、臨時休館あり。",
+    "condition": "1人1枚。年末年始も施設は開館（9:00～17:00、最終入館16:40）。カードの当日配布・在庫は記念館（095-827-8746）へ要確認。",
+    "stock": "在庫は要確認（記念館 095-827-8746）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=42#mhcard_result",
+    "sourceUrl": "https://www.city.nagasaki.lg.jp/page/54935.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/42-201-B01.jpg",
     "series": "第16弾",
     "issuedOn": "2022/01/15",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "42-長崎市-b001-003",
       "42-201-b01"
     ],
     "facilityUrl": "https://www.nmhc.jp/museum_hsb/",
     "stockUrl": "https://www.city.nagasaki.lg.jp/page/54935.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=42#mhcard_result",
+    "conditionUrl": "https://www.city.nagasaki.lg.jp/page/54935.html",
     "geocodeQuery": "長崎県長崎市松が枝町4-27",
     "geocodeTitle": "旧香港上海銀行 長崎支店 記念館（手動補正・同名施設Places/公式館URL照合）",
     "geocodedAt": "2026-11-02",
@@ -95740,10 +96265,10 @@
     "address": "鹿児島県奄美市名瀬末広町14-10",
     "lat": 28.37745,
     "lng": 129.49593,
-    "hours": "9:00～20:00\n12/31～1/3は施設へ要確認（カード案内と施設休館日が相違）",
-    "closed": "12/31～1/3要確認（カード別案内は12/31・1/1閉館、施設案内は1/3まで休館）",
+    "hours": "9:00～20:00（2026/12/31～2027/1/3は施設休館のため配布なし）",
+    "closed": "2026/12/31～2027/1/3は施設休館（今季の市公式案内）",
     "condition": "公式情報を確認",
-    "stock": "0997-52-1778までお問い合わせください",
+    "stock": "現在庫は要確認（施設 0997-52-1778、市下水道課 0997-52-1401）",
     "status": "配布中",
     "sourceUrl": "https://www.city.amami.lg.jp/gesui/mhcard/01.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/46-222-A-01.jpg",
@@ -95751,17 +96276,44 @@
     "issuedOn": "2018/04/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-23",
     "legacyIds": [
       "46-奄美市-a001-014"
     ],
     "facilityUrl": "https://www.city.amami.lg.jp/shosui/kanko/aiaihiroba.html",
-    "stockUrl": "https://www.gk-p.jp/mhcard/?pref=46#mhcard_result",
+    "stockUrl": "https://www.city.amami.lg.jp/gesui/mhcard/01.html",
     "conditionUrl": "https://www.city.amami.lg.jp/gesui/mhcard/01.html",
     "geocodeQuery": "鹿児島県奄美市名瀬末広町14-10",
     "geocodeTitle": "奄美市AiAiひろば（市カード別同名施設・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "7QWF9FGW+X9"
+    "plusCode": "7QWF9FGW+X9",
+    "distributionPlaces": [
+      {
+        "lat": 28.37745,
+        "lng": 129.49593,
+        "plusCode": "7QWF9FGW+X9",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "鹿児島県奄美市名瀬末広町14-10",
+        "geocodeTitle": "奄美市AiAiひろば（市カード別同名施設・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261223-amami-regular",
+        "name": "奄美市AiAiひろば 観光交流センター",
+        "address": "鹿児島県奄美市名瀬末広町14-10",
+        "days": "毎日",
+        "hours": "9:00～20:00",
+        "closed": "2026/12/31～2027/1/3は施設休館（今季の市公式案内）",
+        "url": "https://www.city.amami.lg.jp/gesui/mhcard/01.html",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "46-222-b-01",
@@ -96667,22 +97219,22 @@
     "cardName": "栃木県 （流域下水道・B001）",
     "prefecture": "栃木県",
     "municipality": "栃木県",
-    "place": "日光だいや川公園（12/18～20休憩所付近、12/21から緑の相談所）",
-    "address": "栃木県日光市瀬川1021-54（12/18～20）／瀬川844（12/21から）",
+    "place": "日光だいや川公園 緑の相談所（管理事務所内）",
+    "address": "栃木県日光市瀬川844",
     "lat": 36.735355,
     "lng": 139.66301,
     "hours": "9:30～12:00、13:00～17:00",
     "closed": "12/21以降は火曜日（祝日の場合翌日）、12/29～1/1",
     "condition": "来訪者1人1枚。予約・郵送不可。詳細はカード別公式案内を確認",
-    "stock": "栃木県は第30弾を「十分に在庫があります」と掲載（2026年11月20日更新）。2026年12月18日配布開始。現在の残数は未公表。 開始予定日は経過していますが、開始後の実施・現残数は一次資料で未確認。",
-    "status": "要確認",
+    "stock": "県公式B001欄は「十分に在庫があります」と掲載（2026-12-23閲覧。当日残数は未公表）。",
+    "status": "配布中",
     "sourceUrl": "https://www.pref.tochigi.lg.jp/h60/koumu/manhole/card02.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/09-000-B-01.jpg",
     "series": "第30弾",
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://www.pref.tochigi.lg.jp/h60/koumu/manhole/card02.html",
     "conditionUrl": "https://www.pref.tochigi.lg.jp/h60/koumu/manhole/card02.html",
@@ -96724,11 +97276,34 @@
         "geocodeTitle": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
         "geocodedAt": "2026-11-26",
         "availabilityNote": "県公式は同じ日光だいや川公園の2窓口を指定。座標は同公園公式URL一致のPlaces公園代表点であり、各窓口の実測位置ではない",
-        "plusCode": "8Q8XPMP7+46"
+        "plusCode": "8Q8XPMP7+46",
+        "distributionCalendar": {
+          "days": "毎日",
+          "excludedWeekdays": [
+            2
+          ],
+          "additionalDates": [
+            "2027-02-23",
+            "2027-05-04",
+            "2027-11-23"
+          ],
+          "closedDates": [
+            "2027-02-24",
+            "2027-05-05",
+            "2027-11-24"
+          ],
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01"
+          ]
+        },
+        "endsOn": "2027-12-31"
       }
     ],
-    "geocodeQuery": "栃木県 日光だいや川公園 休憩所付近（臨時） 栃木県日光市瀬川1021-54",
-    "geocodeTitle": "日光だいや川公園 休憩所付近（臨時）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
+    "geocodeQuery": "栃木県 日光だいや川公園 緑の相談所（管理事務所内） 栃木県日光市瀬川844",
+    "geocodeTitle": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
     "geocodedAt": "2026-11-26",
     "plusCode": "8Q8XPMP7+46"
   },
@@ -99277,18 +99852,18 @@
     "address": "栃木県さくら市喜連川4145-10",
     "lat": 36.7155,
     "lng": 140.03264,
-    "hours": "2026-12-18～2026-12-20 10:00～14:00、各日1,500枚。2026-12-21以降は営業日9:00～18:00。",
+    "hours": "営業日9:00～18:00。12/18～20の10:00～14:00は終了済みの初日3日間のみ。",
     "closed": "第2・第4月曜日（祝日の場合は翌日）、2027/1/1～1/2（道の駅休業）。12/31は直売所のみ時短、カード受付は要確認。",
     "condition": "来場者先着順、無料、1人1枚手渡し。郵送・予約不可。並び直しによる複数枚取得不可。 施設代表点であり窓口入口の実測点ではありません（2026-12-05確認）",
-    "stock": "初回予定は2026年12月18日～20日。市の残数掲載は12月21日以降予定、配布実績・残数要確認。",
-    "status": "要確認",
+    "stock": "約3,250枚（市公式2026年12月21日現在、12/22更新。2026-12-23閲覧、当日保証なし）",
+    "status": "配布中",
     "sourceUrl": "https://www.city.tochigi-sakura.lg.jp/life/000016/000133/000543/p005490.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/09-214-B-01.jpg",
     "series": "第30弾",
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionStartsOn": "2026-12-18",
     "conditionUrl": "https://www.city.tochigi-sakura.lg.jp/life/000016/000133/000543/p005490.html",
     "stockUrl": "https://www.city.tochigi-sakura.lg.jp/life/000016/000133/000543/p005490.html",
@@ -99336,10 +99911,36 @@
         "distributionCalendar": {
           "days": "毎日",
           "closedDates": [
+            "2026-12-28",
             "2027-01-01",
-            "2027-01-02"
+            "2027-01-02",
+            "2027-01-12",
+            "2027-01-25",
+            "2027-02-08",
+            "2027-02-22",
+            "2027-03-08",
+            "2027-03-23",
+            "2027-04-12",
+            "2027-04-26",
+            "2027-05-10",
+            "2027-05-24",
+            "2027-06-14",
+            "2027-06-28",
+            "2027-07-12",
+            "2027-07-26",
+            "2027-08-09",
+            "2027-08-23",
+            "2027-09-13",
+            "2027-09-27",
+            "2027-10-12",
+            "2027-10-25",
+            "2027-11-08",
+            "2027-11-22",
+            "2027-12-13",
+            "2027-12-27"
           ]
-        }
+        },
+        "endsOn": "2027-12-31"
       }
     ],
     "plusCode": "8R82P28M+53"
@@ -99795,7 +100396,7 @@
     "sourceType": "official_public_body_page",
     "sourceUrl": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
     "imageUrl": "https://www.city.minato.tokyo.jp/images/144847/20261120172928.jpg",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-13-100-s101-1",
@@ -99830,7 +100431,9 @@
     "facilityUrl": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
     "stockUrl": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
     "conditionUrl": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
-    "plusCode": "8Q7XJPPQ+3R"
+    "plusCode": "8Q7XJPPQ+3R",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "15-204-b-01",
@@ -99848,7 +100451,7 @@
     "sourceType": "official_public_body_page",
     "sourceUrl": "https://www.city.sanjo.niigata.jp/soshiki/keizaibu/eigyosenryakushitsu/eisen/13675.html",
     "imageUrl": "https://www.city.sanjo.niigata.jp/material/images/group/18/diymhcard.jpg",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-15-204-b-01-1",
@@ -100303,7 +100906,9 @@
     "plusCode": "8Q9WJXJ3+VM",
     "officialDesignNames": [
       "Do It Yourself!! -どぅー・いっと・ゆあせるふ-"
-    ]
+    ],
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "22-220-b-01",
@@ -100320,8 +100925,8 @@
     "stock": "市カード公式（2026年12月18日更新）：「在庫あり」。",
     "sourceType": "official_public_body_page",
     "sourceUrl": "https://www.city.susono.shizuoka.jp/soshiki/11/3/1/21155.html",
-    "imageUrl": "https://www.city.susono.shizuoka.jp/material/images/group/36/goryunotakimanho-ruka-do.jpg",
-    "updatedAt": "2026-12-20",
+    "imageUrl": "https://www.city.susono.shizuoka.jp/material/images/group/36/goryunotakimanho-ruka-do2.jpg",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-22-220-b-01-1",
@@ -100361,7 +100966,9 @@
     "facilityUrl": "https://www.city.susono.shizuoka.jp/soshiki/11/3/1/22688.html",
     "stockUrl": "https://www.city.susono.shizuoka.jp/soshiki/11/3/1/21155.html",
     "conditionUrl": "https://www.city.susono.shizuoka.jp/soshiki/11/3/1/21155.html",
-    "plusCode": "8Q7W5WM3+XQ"
+    "plusCode": "8Q7W5WM3+XQ",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "26-213-a-01",
@@ -100379,7 +100986,7 @@
     "distributionStartsOn": "2026-12-18",
     "status": "要確認",
     "stock": "市の告知開始日2026年12月18日は経過。現時点の配布状況・残数は観光協会に要確認。",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-26-213-a-01-1",
@@ -100423,7 +101030,9 @@
     "facilityUrl": "https://www.city.nantan.kyoto.jp/www/life/115/005/000/index_1021916.html",
     "stockUrl": "https://www.city.nantan.kyoto.jp/www/life/115/005/000/index_1021916.html",
     "conditionUrl": "https://www.city.nantan.kyoto.jp/www/life/115/005/000/index_1021916.html",
-    "plusCode": "8Q7Q4F2J+XW"
+    "plusCode": "8Q7Q4F2J+XW",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "27-225-b-01",
@@ -100441,7 +101050,7 @@
     "distributionStartsOn": "2026-12-18",
     "status": "要確認",
     "stock": "2026-12-18が公式案内上の配布開始日。開始実績・来訪時在庫は配布先へ確認（072-267-0018）。",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-27-225-b-01-1",
@@ -100470,7 +101079,9 @@
     "facilityUrl": "https://www.city.takaishi.lg.jp/kakuka/sougouseisaku/tiikisosei_ka/pr/5613.html",
     "stockUrl": "https://www.city.takaishi.lg.jp/kakuka/sougouseisaku/tiikisosei_ka/pr/5613.html",
     "conditionUrl": "https://www.city.takaishi.lg.jp/kakuka/sougouseisaku/tiikisosei_ka/pr/5613.html",
-    "plusCode": "8Q6QGCCM+FJ"
+    "plusCode": "8Q6QGCCM+FJ",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "29-363-b-01",
@@ -100480,22 +101091,22 @@
     "place": "ともぱ！たわらもと 休憩所",
     "address": "奈良県磯城郡田原本町金剛寺39（住所はGKP、町カード本文には番地なし）",
     "hours": "9:00～17:00",
-    "closed": "水曜日・木曜日",
+    "closed": "水曜日・木曜日・年末年始",
     "condition": "1人1枚無料、窓口手渡し、事前予約・郵送不可。",
     "distributionStartsOn": "2026-12-18",
     "status": "要確認",
-    "stock": "公式案内上の開始日は2026-12-18。町ページの共通在庫欄に「在庫あり」掲載（2026-12-20閲覧、柄別・リアルタイムではない）。受取前に確認。",
+    "stock": "公式案内上の開始日は2026-12-18。町ページの共通在庫欄に「在庫あり」掲載（2026-12-23閲覧、柄別・リアルタイムではない）。受取前に確認。",
     "sourceType": "official_public_body_page",
     "sourceUrl": "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/seikatsu/gesui/7101.html",
     "imageUrl": "https://www.town.tawaramoto.nara.jp/material/images/group/40/tawaramoton.jpg",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-29-363-b-01-1",
         "name": "ともぱ！たわらもと 休憩所",
         "address": "奈良県磯城郡田原本町金剛寺39（住所はGKP、町カード本文には番地なし）",
         "hours": "9:00～17:00",
-        "closed": "水曜日・木曜日",
+        "closed": "水曜日・木曜日・年末年始",
         "url": "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/seikatsu/gesui/7101.html",
         "startsOn": "2026-12-18",
         "coordinateAccuracy": "address",
@@ -100524,7 +101135,9 @@
     "facilityUrl": "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/seikatsu/gesui/7101.html",
     "stockUrl": "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/seikatsu/gesui/7101.html",
     "conditionUrl": "https://www.town.tawaramoto.nara.jp/soshki/sangyo/kanko/kurashi/seikatsu/gesui/7101.html",
-    "plusCode": "8Q6QHQ39+9M"
+    "plusCode": "8Q6QHQ39+9M",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "40-230-a-01",
@@ -100604,7 +101217,7 @@
         "plusCode": "8Q5GH55P+32"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "lat": 33.55752,
     "lng": 130.19948,
     "coordinateAccuracy": "address",
@@ -100617,7 +101230,9 @@
     "plusCode": "8Q5GH55X+2Q",
     "officialDesignNames": [
       "カエデ"
-    ]
+    ],
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "43-443-c-01",
@@ -100635,7 +101250,7 @@
     "distributionStartsOn": "2026-12-18",
     "status": "配布中",
     "stock": "益城町のカード公式は咲翔ましきを含む「３種類ともに在庫あり」（2026年12月20日閲覧）。来訪時要確認。",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "distributionPlaces": [
       {
         "id": "place-43-443-c-01-1",
@@ -100664,7 +101279,9 @@
     "facilityUrl": "https://www.town.mashiki.lg.jp/kiji0037336/index.html",
     "stockUrl": "https://www.town.mashiki.lg.jp/kiji0037336/index.html",
     "conditionUrl": "https://www.town.mashiki.lg.jp/kiji0037336/index.html",
-    "plusCode": "8Q4GQRP2+7G"
+    "plusCode": "8Q4GQRP2+7G",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18"
   },
   {
     "id": "24-205-c-01",
@@ -101329,14 +101946,14 @@
     "hours": "9:00～17:00。12月18日～20日は敷地内の屋内特設会場、12月21日以降はショップレジカウンター。",
     "closed": "毎月第3水曜日、2026/12/30～2027/1/1。施設は1/2営業再開予定（当日在庫は要確認）",
     "condition": "入口でアンケート、来訪者1人1枚、郵送・取り置き不可。12/18～20は屋内特設会場、12/21以降はショップレジ。",
-    "stock": "公式案内の配布開始日：2026年12月18日。残数は月末を目途に公式ページ更新予定。当日在庫は要確認。",
-    "status": "配布開始前",
+    "stock": "配布元の現行案内（12月18日開始）に基づくベストエフォートの配布中表示。実施後の公式報告・当日在庫は未確認（2026-12-23確認）。残数は月末を目途に公式ページ更新予定。",
+    "status": "配布中",
     "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=20#mhcard_result",
     "sourceType": "gkp_prefecture_page",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/20-563-A-01.jpg",
     "series": "第30弾",
     "issuedOn": "2026/12/18",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-23",
     "facilityUrl": "https://nozawa-onsen.jp/access/",
     "stockUrl": "https://nozawa-onsen.jp/2026/11/28/manhole_01/",
     "conditionUrl": "https://nozawa-onsen.jp/2026/11/28/manhole_01/",
@@ -101754,5 +102371,130 @@
         "availabilityNote": "配布元の開始予定・会場告知と公式営業案内を照合。施設代表点維持、入口実測ではない。12/18実施後の公式報告・当日在庫は未確認。カレンダーは2027/12/28まで。"
       }
     ]
+  },
+  {
+    "id": "40-381-b-01",
+    "cardName": "芦屋町 B001",
+    "prefecture": "福岡県",
+    "municipality": "芦屋町",
+    "sourceType": "official_public_body_page",
+    "sourceUrl": "https://www.town.ashiya.lg.jp/soshiki/6/42130.html",
+    "stockUrl": "https://www.town.ashiya.lg.jp/soshiki/6/42130.html",
+    "conditionUrl": "https://www.town.ashiya.lg.jp/soshiki/6/42130.html",
+    "imageUrl": "https://www.town.ashiya.lg.jp/uploaded/life/42130_77244_img.jpg",
+    "series": "第30弾",
+    "issuedOn": "2026/12/18",
+    "distributionStartsOn": "2026-12-18",
+    "status": "配布中",
+    "place": "芦屋町海浜公園内 アクアシアン",
+    "address": "福岡県遠賀郡芦屋町大字芦屋1455-284",
+    "facilityUrl": "https://ashikan.jp/aquasian/",
+    "hours": "アクアシアン 9:00～17:00。休館日のうち平日は芦屋町役場 都市整備課（GKP掲載8:30～17:00）。",
+    "closed": "アクアシアン：月曜（祝日の場合、翌平日）・12/29～1/3。役場の代替配布は平日のみで12/29～1/3は閉庁。",
+    "condition": "アクアシアン定休日のうち平日のみ芦屋町役場 都市整備課。夏季駐車場有料。",
+    "stock": "町公式は配布開始を案内（2026-12-22更新）。当日在庫は都市整備課（093-223-3549）へ要確認。",
+    "lat": 33.89356,
+    "lng": 130.6564,
+    "coordinateAccuracy": "address",
+    "geocodeQuery": "福岡県遠賀郡芦屋町大字芦屋1455-284 芦屋町海浜公園内 アクアシアン",
+    "geocodeTitle": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正",
+    "geocodedAt": "2026-12-23",
+    "distributionPlaces": [
+      {
+        "name": "芦屋町海浜公園内 アクアシアン",
+        "hours": "9:00～17:00",
+        "distributionCalendar": {
+          "days": "毎日",
+          "excludedWeekdays": [
+            1
+          ],
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ],
+          "additionalDates": [
+            "2027-01-11",
+            "2027-03-22",
+            "2027-05-03",
+            "2027-07-19",
+            "2027-09-20",
+            "2027-10-11"
+          ],
+          "closedDates": [
+            "2027-01-12",
+            "2027-03-23",
+            "2027-05-06",
+            "2027-07-20",
+            "2027-09-21",
+            "2027-10-12"
+          ]
+        },
+        "startsOn": "2026-12-18",
+        "endsOn": "2027-12-31",
+        "id": "audit-20261223-ashiya-aqua",
+        "address": "福岡県遠賀郡芦屋町大字芦屋1455-284",
+        "lat": 33.89356,
+        "lng": 130.6564,
+        "days": "通常窓口",
+        "closed": "アクアシアン：月曜（祝日の場合、翌平日）・12/29～1/3。役場の代替配布は平日のみで12/29～1/3は閉庁。",
+        "url": "https://www.town.ashiya.lg.jp/soshiki/6/42130.html",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "福岡県遠賀郡芦屋町大字芦屋1455-284 芦屋町海浜公園内 アクアシアン",
+        "geocodeTitle": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正",
+        "geocodedAt": "2026-12-23",
+        "availabilityNote": "町のカード別の祝日月曜は翌平日休みを2027年末まで機械化。役場時刻8:30～17:00はGKP根拠、町一般の17:15を転用しない。施設代表点で入口実測ではない。当日在庫は未確認。",
+        "plusCode": "8Q5GVMV4+CH"
+      },
+      {
+        "name": "芦屋町役場 都市整備課",
+        "address": "福岡県遠賀郡芦屋町幸町2番20号",
+        "hours": "8:30～17:00（GKP）",
+        "distributionCalendar": {
+          "days": "平日",
+          "excludedWeekdays": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ],
+          "additionalDates": [
+            "2027-01-12",
+            "2027-03-23",
+            "2027-05-06",
+            "2027-07-20",
+            "2027-09-21",
+            "2027-10-12"
+          ]
+        },
+        "startsOn": "2026-12-18",
+        "endsOn": "2027-12-31",
+        "id": "audit-20261223-ashiya-townhall",
+        "lat": 33.893864,
+        "lng": 130.66388,
+        "days": "通常窓口定休日の平日",
+        "closed": "アクアシアン：月曜（祝日の場合、翌平日）・12/29～1/3。役場の代替配布は平日のみで12/29～1/3は閉庁。",
+        "url": "https://www.town.ashiya.lg.jp/soshiki/6/42130.html",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "福岡県遠賀郡芦屋町幸町2番20号 芦屋町役場 都市整備課",
+        "geocodeTitle": "芦屋町役場 都市整備課（町カード・同施設公式URL一致Serper Places代表点）・手動補正",
+        "geocodedAt": "2026-12-23",
+        "availabilityNote": "町のカード別の祝日月曜は翌平日休みを2027年末まで機械化。役場時刻8:30～17:00はGKP根拠、町一般の17:15を転用しない。施設代表点で入口実測ではない。当日在庫は未確認。",
+        "plusCode": "8Q5GVMV7+GH"
+      }
+    ],
+    "updatedAt": "2026-12-23",
+    "plusCode": "8Q5GVMV4+CH"
   }
 ]

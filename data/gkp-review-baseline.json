@@ -1155,14 +1155,6 @@
       "gkpListing": true,
       "fingerprints": "DRKbQIYO8JkN|Fo4QGf4qvz-L|DivANHKyhfQs|vOkXYd-pWPEg|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|JHXOVZTyXj6r|nNiiykDvRa9O"
     },
-    "12-423-a-01": {
-      "gkpListing": true,
-      "fingerprints": "t7WQ7Ll4bfGq|fvq4bKJh2EFu|zyCSlVIOKfXe|f6U-zpGKGhln|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|VeVvIKPhyiEB|0|0|0|0|hp0PTNdHB6vc|8XMSNjHJelwC"
-    },
-    "12-423-b-01": {
-      "gkpListing": true,
-      "fingerprints": "WaYD041_oRTv|Yfo-KQglQ5eO|zyCSlVIOKfXe|9FIjKQ0MbdC1|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|9dbKQdP_v7bq|0|0|0|0|hXTcII_C28lB|8XMSNjHJelwC"
-    },
     "13-000-a-01": {
       "gkpListing": true,
       "fingerprints": "qCj2dpNSdPuV|F3ZPWBbw7f7S|v9v60qTH_9yf|wRjxehA1Lb5T|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|RNw1qh_ZODCO|R19NplZ-ygjc"
@@ -2075,10 +2067,6 @@
       "gkpListing": true,
       "fingerprints": "pshtYAvYyRsV|gSDAP7RdJUOe|GLwNtXIsIfrw|tEK6QAueCBzT|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|ygmd17xFe3g8|TASmMIFM8i0w"
     },
-    "21-361-a-01": {
-      "gkpListing": true,
-      "fingerprints": "iW83pNfsA_Ba|LA2V5wX_12Qv|cd9HvUKeX-P5|sNv7z0repAJw|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|o-ICJaIcAz8C|Q0xEpekP50LR"
-    },
     "22-100-a-01": {
       "gkpListing": true,
       "fingerprints": "j8xx5iSXD82l|i9AHY-HLToKJ|37N4-gKtt-WS|envwtJRBBPfT|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|KcU-H-7-1stw|mvzlHavK01mD"
@@ -2098,10 +2086,6 @@
     "22-205-b-01": {
       "gkpListing": true,
       "fingerprints": "T67yT-vqsqkT|VOR_iTwCELWO|jGZRU40Rbn9s|wmpAGW4uE7MO|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|0ZoMxqaAos5-|KD_gWvEHZ-AP"
-    },
-    "22-207-b-01": {
-      "gkpListing": true,
-      "fingerprints": "36eOwOwG3mN3|6CvP7fW6NqVt|xfJ3R2qCeKZH|6MSIfg4Amlsy|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|E3JjPISSHm3D|F_rBL6vPa-lW"
     },
     "22-208-a-01": {
       "gkpListing": true,
@@ -2130,10 +2114,6 @@
     "22-225-a-01": {
       "gkpListing": true,
       "fingerprints": "Rq1CBVuFuwGd|NG3ua2FyC4xK|-Yjc3AoMTqPY|ZFv3QzxXCzsk|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|czGIIFmbOdAg|sM7AO_oMovyr"
-    },
-    "22-342-a-01": {
-      "gkpListing": true,
-      "fingerprints": "OSwn-FbuAjRT|7-OascWPYf_H|Lz7LKh_w-zs8|ljihuCSJQ_Cf|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|IFn5wwYPuIpC|W__bLJLY5Yv_"
     },
     "22-344-a-01": {
       "gkpListing": true,
@@ -2639,10 +2619,6 @@
       "gkpListing": true,
       "fingerprints": "-aV0XRT6RP5i|1ntB_84Cw92w|Ss17_wmOk5M7|JVV_rcnC09Ms|kpna2_-yADzF|6sn16-POvsOa|OKk_1D0_xcxW|JQbehiuNpQip|0|0|0|0|0|0|188HUpIqld1n|bYc2D9gTrsbs"
     },
-    "28-100-d-01": {
-      "gkpListing": true,
-      "fingerprints": "3ulR9SaK6xnd|cA5SWK41O0Zb|-RZ6QA3xHeOW|1fYET66qb8YT|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|wLr8Jbo0eCo1|Ev8M4hIvZ5AP|0|0|0|0|0|9apv8DjtINYK|GkVdUtwnVNb-"
-    },
     "28-202-b-01": {
       "gkpListing": true,
       "fingerprints": "-KSxovHDDumL|-AMJvN0h4GTZ|VL3tfBrphpxe|TjnRljMIArM2|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|6UtMORNqYc5Q|x1gGv0THzu6m"
@@ -3031,10 +3007,6 @@
       "gkpListing": true,
       "fingerprints": "h2-5IXNiEIK9|UnVHTnBBvAFp|C9FGRJz-uqpm|S-bzDvG13TnK|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|bbyLD1JdJXHX|bbyLD1JdJXHX"
     },
-    "34-212-a-01": {
-      "gkpListing": true,
-      "fingerprints": "riiAvL952u2C|z2Z578w5AvDp|R3HTu6geYtKm|SmVfZOVG3X0w|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|VR4P00W-3Qsw|-taw8rSw_sFW"
-    },
     "34-212-b-01": {
       "gkpListing": true,
       "fingerprints": "5LdvrjK83ZPN|IB4_Ox69ZEmP|OVFnappLmMFw|4iESrPRJiDFv|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|50ULPryXvipO|0|0|0|0|0|-taw8rSw_sFW"
@@ -3207,17 +3179,9 @@
       "gkpListing": true,
       "fingerprints": "lbErmt3dYx1n|Vo65VuYlAcMR|0YQAcnWEeFni|o23iGAilPj-i|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|0|eyFsPaUt4HIZ"
     },
-    "38-201-a-01": {
-      "gkpListing": true,
-      "fingerprints": "FIryCGd9SLuu|aHZYtkMMZnot|LbKeXaWBOmrS|9vwSHoTDCDTx|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|MPuTpqC__0Vo|rdUB8C4meKcl"
-    },
     "38-201-b-01": {
       "gkpListing": true,
       "fingerprints": "Hb-p3d81yDuv|A7UbwADYcheU|nL_vohTLt63K|m6dP_TXseYmE|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|LcXnfWO7iYRM|rdUB8C4meKcl"
-    },
-    "38-202-a-01": {
-      "gkpListing": true,
-      "fingerprints": "Gz9cm-xhwQj7|ujBY2C8euctH|LicvtkHEedTB|fIfRoy47XFHk|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|903bE48gNXhv|kxC2b1WpK-y8"
     },
     "38-202-c-01": {
       "gkpListing": true,
@@ -3355,10 +3319,6 @@
       "gkpListing": true,
       "fingerprints": "-5ShMNUKOwEb|Ld0Kd0sqRHXw|X0ENaVJ9Bwii|QshS8PuO9Xcg|kpna2_-yADzF|6sn16-POvsOa|2jZ-v1yzUmvt|JQbehiuNpQip|0|0|0|0|0|0|KvINFDpqsN7x|pouwH1yGWcqr"
     },
-    "40-204-a-01": {
-      "gkpListing": true,
-      "fingerprints": "F3Udb0BSQBxz|MJ2eVQPrHFyr|KeOUmvn_U8MJ|-rMtL5mtC887|kpna2_-yADzF|6sn16-POvsOa|H6yx-LJ-G52F|wLr8Jbo0eCo1|Ev8M4hIvZ5AP|yTEEtFhzrLf2|0|0|0|0|vT1ffuyUNmhA|2lGGkBRdk-gi"
-    },
     "40-207-a-01": {
       "gkpListing": true,
       "fingerprints": "uj5J14a3wXl0|RQpheMXhEPRc|ZKu8BKHWKOJ5|1IJOe_SWwqJO|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|2qOzwMo4Yuzg|0|0|0|0|-Q4FEiqEdslK|-Q4FEiqEdslK"
@@ -3410,10 +3370,6 @@
     "42-201-a-01": {
       "gkpListing": true,
       "fingerprints": "w9jSyHkksq2V|rsdiiTvgcABE|epizbmvYNrYy|fCruqEgc-Y6M|kpna2_-yADzF|6sn16-POvsOa|TkJQlFD3j2_n|JQbehiuNpQip|0|0|0|0|0|0|R7VJ3wdpaF-5|AquOdGepb-I1"
-    },
-    "42-201-b-01": {
-      "gkpListing": true,
-      "fingerprints": "G5bkuqSnZP_S|OpqREivi2bS6|8czlUZWQ7_o3|pQmvz5kJocLs|kpna2_-yADzF|6sn16-POvsOa|GURF3KvDQRKP|JQbehiuNpQip|0|0|0|0|0|0|a1yvjnlaakwy|ICJx3qtE2NIm"
     },
     "42-202-a-01": {
       "gkpListing": true,

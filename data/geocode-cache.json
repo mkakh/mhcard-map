@@ -5121,6 +5121,36 @@
         "lng": 139.36072,
         "lat": 35.713757,
         "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-dec-weekday": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-dec-weekend": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-jan-mar": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-apr-sep": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-oct-dec": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-regular-weekend": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -8091,6 +8121,11 @@
     "title": "静岡県富士宮市中央町１６番１号",
     "reviewedResults": {
       "location:22-207-b-01": {
+        "lng": 138.6147,
+        "lat": 35.22158,
+        "title": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）"
+      },
+      "distributionPlaces:22-207-b-01:place-22-207-b-01-regular": {
         "lng": 138.6147,
         "lat": 35.22158,
         "title": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）"
@@ -13557,6 +13592,11 @@
     "title": "鹿児島県奄美市名瀬末広町１４番",
     "reviewedResults": {
       "location:46-222-a-01": {
+        "lng": 129.49593,
+        "lat": 28.37745,
+        "title": "奄美市AiAiひろば（市カード別同名施設・手動補正）"
+      },
+      "distributionPlaces:46-222-a-01:audit-20261223-amami-regular": {
         "lng": 129.49593,
         "lat": 28.37745,
         "title": "奄美市AiAiひろば（市カード別同名施設・手動補正）"
@@ -20361,6 +20401,36 @@
         "lng": 139.36072,
         "lat": 35.713757,
         "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-dec-weekday": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-dec-weekend": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-jan-mar": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-apr-sep": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-oct-dec": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
+      },
+      "distributionPlaces:13-207-a-01:audit-20261223-akishima-regular-weekend": {
+        "lng": 139.36072,
+        "lat": 35.713757,
+        "title": "昭島観光案内所（公式配布先・地図検索照合・手動補正）"
       }
     }
   },
@@ -23497,6 +23567,11 @@
     "title": "静岡県富士宮市中央町１６番１号",
     "reviewedResults": {
       "location:22-207-b-01": {
+        "lng": 138.6147,
+        "lat": 35.22158,
+        "title": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）"
+      },
+      "distributionPlaces:22-207-b-01:place-22-207-b-01-regular": {
         "lng": 138.6147,
         "lat": 35.22158,
         "title": "富士宮駅前観光案内所（JR富士宮駅1階・手動補正）"
@@ -29480,6 +29555,11 @@
         "lng": 129.49593,
         "lat": 28.37745,
         "title": "奄美市AiAiひろば（市カード別同名施設・手動補正）"
+      },
+      "distributionPlaces:46-222-a-01:audit-20261223-amami-regular": {
+        "lng": 129.49593,
+        "lat": 28.37745,
+        "title": "奄美市AiAiひろば（市カード別同名施設・手動補正）"
       }
     }
   },
@@ -33999,6 +34079,11 @@
         "lng": 132.743469,
         "lat": 34.426651,
         "title": "東広島市役所（東広島市公式所在地・施設検索照合・手動補正）"
+      },
+      "distributionPlaces:34-212-c-01:place-34-212-c-01-yearend": {
+        "lng": 132.743469,
+        "lat": 34.426651,
+        "title": "東広島市役所（東広島市公式所在地・施設検索照合・手動補正）"
       }
     }
   },
@@ -34792,6 +34877,11 @@
   "東広島市西条栄町8-29": {
     "reviewedResults": {
       "distributionPlaces:34-212-c-01:place-fd93129de5": {
+        "lng": 132.743469,
+        "lat": 34.426651,
+        "title": "東広島市役所（東広島市公式所在地・施設検索照合・手動補正）"
+      },
+      "distributionPlaces:34-212-c-01:place-34-212-c-01-yearend": {
         "lng": 132.743469,
         "lat": 34.426651,
         "title": "東広島市役所（東広島市公式所在地・施設検索照合・手動補正）"
@@ -39295,12 +39385,22 @@
         "lng": 139.66301,
         "lat": 36.735355,
         "title": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
+      },
+      "location:09-000-b-01": {
+        "lng": 139.66301,
+        "lat": 36.735355,
+        "title": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
       }
     }
   },
   " 日光だいや川公園 緑の相談所（管理事務所内） 栃木県日光市瀬川844": {
     "reviewedResults": {
       "distributionPlaces:09-000-b-01:place-tochigi-b-1": {
+        "lng": 139.66301,
+        "lat": 36.735355,
+        "title": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
+      },
+      "location:09-000-b-01": {
         "lng": 139.66301,
         "lat": 36.735355,
         "title": "日光だいや川公園 緑の相談所（管理事務所内）（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）"
@@ -40745,6 +40845,98 @@
         "lng": 130.82277,
         "lat": 32.786335,
         "title": "ミナテラス 益城町交流情報センター（町公式アクセス・同名Places照合・手動補正）"
+      }
+    }
+  },
+  "岐阜県不破郡垂井町1812-10 垂井町観光案内所": {
+    "reviewedResults": {
+      "distributionPlaces:21-361-a-01:audit-20261223-tarui-tourism": {
+        "lng": 136.53117,
+        "lat": 35.37033,
+        "title": "垂井町観光案内所（町カード・岐阜県観光公式地図とSerper Places施設代表点照合）・手動補正"
+      }
+    }
+  },
+  "不破郡垂井町1812-10 垂井町観光案内所": {
+    "reviewedResults": {
+      "distributionPlaces:21-361-a-01:audit-20261223-tarui-tourism": {
+        "lng": 136.53117,
+        "lat": 35.37033,
+        "title": "垂井町観光案内所（町カード・岐阜県観光公式地図とSerper Places施設代表点照合）・手動補正"
+      }
+    }
+  },
+  "広島県東広島市西条町寺家10020-43 道の駅西条のん太の酒蔵": {
+    "reviewedResults": {
+      "location:34-212-c-01": {
+        "lng": 132.7024,
+        "lat": 34.433723,
+        "title": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正"
+      },
+      "distributionPlaces:34-212-c-01:place-34-212-c-01-nonta": {
+        "lng": 132.7024,
+        "lat": 34.433723,
+        "title": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正"
+      }
+    }
+  },
+  "東広島市西条町寺家10020-43 道の駅西条のん太の酒蔵": {
+    "reviewedResults": {
+      "location:34-212-c-01": {
+        "lng": 132.7024,
+        "lat": 34.433723,
+        "title": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正"
+      },
+      "distributionPlaces:34-212-c-01:place-34-212-c-01-nonta": {
+        "lng": 132.7024,
+        "lat": 34.433723,
+        "title": "道の駅 西条のん太の酒蔵（カード別市・運営者照合、Serper Places施設代表点）・手動補正"
+      }
+    }
+  },
+  "福岡県遠賀郡芦屋町大字芦屋1455-284 芦屋町海浜公園内 アクアシアン": {
+    "reviewedResults": {
+      "location:40-381-b-01": {
+        "lng": 130.6564,
+        "lat": 33.89356,
+        "title": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      },
+      "distributionPlaces:40-381-b-01:audit-20261223-ashiya-aqua": {
+        "lng": 130.6564,
+        "lat": 33.89356,
+        "title": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      }
+    }
+  },
+  "遠賀郡芦屋町大字芦屋1455-284 芦屋町海浜公園内 アクアシアン": {
+    "reviewedResults": {
+      "location:40-381-b-01": {
+        "lng": 130.6564,
+        "lat": 33.89356,
+        "title": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      },
+      "distributionPlaces:40-381-b-01:audit-20261223-ashiya-aqua": {
+        "lng": 130.6564,
+        "lat": 33.89356,
+        "title": "芦屋町海浜公園内 アクアシアン（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      }
+    }
+  },
+  "福岡県遠賀郡芦屋町幸町2番20号 芦屋町役場 都市整備課": {
+    "reviewedResults": {
+      "distributionPlaces:40-381-b-01:audit-20261223-ashiya-townhall": {
+        "lng": 130.66388,
+        "lat": 33.893864,
+        "title": "芦屋町役場 都市整備課（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      }
+    }
+  },
+  "遠賀郡芦屋町幸町2番20号 芦屋町役場 都市整備課": {
+    "reviewedResults": {
+      "distributionPlaces:40-381-b-01:audit-20261223-ashiya-townhall": {
+        "lng": 130.66388,
+        "lat": 33.893864,
+        "title": "芦屋町役場 都市整備課（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
       }
     }
   }
