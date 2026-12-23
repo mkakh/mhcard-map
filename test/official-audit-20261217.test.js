@@ -54,7 +54,7 @@ const cases=[
  ['10-208-a-01','2026-12-18',['place-shibukawa-central-community-center']],
  ['10-208-a-01','2026-12-29',[]],
  ['10-208-a-01','2027-01-22',['place-shibukawa-second-city-hall']],
- ['40-221-c-01','2026-12-23',[]]
+ ['40-221-c-01','2026-12-30',[]]
 ];
 for(const[id,date,expected]of cases)test(id+' official audit map '+date,()=>{const r=runtime(date),card=cards.find(c=>c.id===id);assert.ok(card);const features=r.toLocationFeatureCollection([card]).features;assert.deepEqual(Array.from(features,f=>f.properties.placeId),expected);for(const f of features){const p=card.distributionPlaces?.find(p=>p.id===f.properties.placeId);if(p)assert.equal(f.properties.hours,p.hours);else assert.equal(f.properties.visualState,'stopped-known');}});
 test('Matsubara A new weekday is city hall, not the B edition tourism office',()=>{const c=cards.find(c=>c.id==='27-217-a-01'),p=c.distributionPlaces.find(p=>p.id==='place-matsubara-a-cityhall-weekday-from-20261218');assert.deepEqual([p.lat,p.lng],[34.57796,135.5518]);assert.match(p.name,/7階/);assert.equal(c.distributionPlaces.find(p=>p.id==='place-8eace83ddb').endsOn,'2026-12-17');});

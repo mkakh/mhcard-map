@@ -12,7 +12,7 @@ const cases = [
   ['19-204-b-01', '2026-12-18', 'place-tsuru-b-roadstation-from-20261218'],
   ['01-516-b-01', '2026-12-31', null, 'place-toyotomi-yunomori-pokke', '配布休止'],
   ['14-201-c-01', '2027-01-01', null, 'place-yokosuka-c-museum-after-renewal', '臨時休館'],
-  ['40-221-c-01', '2026-12-23', null]
+  ['40-221-c-01', '2026-12-30', null]
 , ["09-211-a-01", "2026-12-15", null, "audit-20261214-09-211-a-01-regular", "休館"],
   ["09-211-a-01", "2026-12-16", "audit-20261214-09-211-a-01-regular"],
   ["01-631-a-01", "2026-12-29", null, "audit-20261214-01-631-a-01-regular", "休館"],

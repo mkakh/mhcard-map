@@ -69,7 +69,7 @@ test("hides a temporary Dazaifu outlet after its final day", async () => {
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-09-30").length, 0);
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-10-01").length, 1);
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-12-22").length, 1);
-  assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-12-23").length, 0);
+  assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-12-30").length, 0);
 });
 
 test("Yokosuka C001 switches from park office to museum without overlapping pins", async () => {

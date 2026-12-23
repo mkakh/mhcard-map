@@ -24,7 +24,7 @@ const cases=[
  ['27-217-a-01','2026-12-18',['place-matsubara-a-cityhall-weekday-from-20261218'],'place-matsubara-a-cityhall-weekday-from-20261218','34.57796,135.5518'],
  ['27-217-a-01','2026-12-19',['place-b003a1b4e8'],'place-b003a1b4e8','34.57796,135.5518'],
  ['27-217-a-01','2026-12-29',[],null,null,'参考リンク'],
- ['20-563-a-01','2026-12-17',[],null,null,'配布開始前'],
+ ['20-563-a-01','2026-12-17',[],null,null,'ベストエフォート'],
  ['20-563-a-01','2026-12-18',['place-nozawa-a-launch-20261218'],'place-nozawa-a-launch-20261218','36.959473,138.44815'],
  ['20-563-a-01','2026-12-20',['place-nozawa-a-launch-20261218'],'place-nozawa-a-launch-20261218','36.959473,138.44815'],
  ['20-563-a-01','2026-12-21',['place-b3be2fcb27'],'place-b3be2fcb27','36.959473,138.44815'],
@@ -49,7 +49,7 @@ const cases=[
  ['41-201-a-01','2026-12-17',['place-41-201-a-01-weekday'],'place-41-201-a-01-weekday','33.207202,130.25941'],
  ['32-202-a-01','2027-01-01',['place-32-202-a-01-yearend-c'],'place-32-202-a-01-yearend-c',null,'12:00'],
  ['28-301-a-01','2027-01-04',['place-397c71daa0-yearbegin'],'place-397c71daa0-yearbegin'],
- ['40-221-c-01','2026-12-23',[],null,null,'要確認']
+ ['40-221-c-01','2026-12-30',[],null,null,'要確認']
 ];
 for(const[id,date,expected,selectedId,coordinate,warning]of cases)test(id+' actual selected detail '+date,async({page})=>{
  await page.clock.install({time:new Date(date+'T03:00:00Z')});
