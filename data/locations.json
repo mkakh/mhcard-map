@@ -2478,7 +2478,7 @@
     "issuedOn": "2022/08/06",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-稚内市-b001-018",
       "01-214-b01"
@@ -2492,7 +2492,10 @@
     "geocodeQuery": "北海道稚内市港1丁目6-28",
     "geocodeTitle": "カフェPotto（稚内市公式配布案内・副港市場運営者URL一致のSerper Places施設代表点・手動補正）",
     "geocodedAt": "2026-10-21",
-    "plusCode": "8RQ3CM5G+GJ"
+    "plusCode": "8RQ3CM5G+GJ",
+    "officialDesignNames": [
+      "RX-78-2 ガンダムと、白い道"
+    ]
   },
   {
     "id": "01-215-a-01",
@@ -4672,7 +4675,7 @@
     "issuedOn": "2018/08/11",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-登別市-032"
     ],
@@ -4738,6 +4741,9 @@
         "geocodedAt": "2026-12-05",
         "plusCode": "8RJ3C474+2M"
       }
+    ],
+    "officialDesignNames": [
+      "仲良く温泉に"
     ]
   },
   {
@@ -4851,7 +4857,7 @@
     "issuedOn": "2017/12/09",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-北広島市-a001-036"
     ],
@@ -4861,7 +4867,10 @@
     "geocodeQuery": "北海道北広島市中央6-209",
     "geocodeTitle": "エルフィンパーク市民サービスコーナー（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8RJ3XHH7+H7"
+    "plusCode": "8RJ3XHH7+H7",
+    "officialDesignNames": [
+      "きたひろまいピー"
+    ]
   },
   {
     "id": "01-234-b-01",
@@ -4883,7 +4892,7 @@
     "issuedOn": "2023/12/15",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-北広島市-b001-037"
     ],
@@ -4893,7 +4902,10 @@
     "geocodeQuery": "北海道北広島市Fビレッジ1番地THELODGE2階",
     "geocodeTitle": "HUB HOKKAIDO SELECT SHOP（Serper Places店舗同定・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8RJ3XHQ2+MH"
+    "plusCode": "8RJ3XHQ2+MH",
+    "officialDesignNames": [
+      "Fビレッジ"
+    ]
   },
   {
     "id": "01-235-a-01",
@@ -5572,7 +5584,7 @@
     "issuedOn": "2017/12/09",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-奈井江町-046",
       "01-424-a-01-jpg"
@@ -5582,7 +5594,10 @@
     "geocodeQuery": "北海道空知郡奈井江町字奈井江町74番地",
     "geocodeTitle": "奈井江町交流プラザみなクル（公式カード配布先・同名施設Places照合・手動補正）",
     "geocodedAt": "2026-09-28",
-    "plusCode": "8RM3CVGQ+3F"
+    "plusCode": "8RM3CVGQ+3F",
+    "officialDesignNames": [
+      "清流"
+    ]
   },
   {
     "id": "01-453-a-01",
@@ -6915,7 +6930,7 @@
     "issuedOn": "2024/04/26",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "01-天塩町-c001-055"
     ],
@@ -6925,7 +6940,10 @@
     "geocodeQuery": "北海道天塩郡天塩町字サラキシ5807-4",
     "geocodeTitle": "てしお温泉「夕映」（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8RP3VPGV+MM"
+    "plusCode": "8RP3VPGV+MM",
+    "officialDesignNames": [
+      "てしお仮面"
+    ]
   },
   {
     "id": "01-516-a-01",
@@ -11120,7 +11138,7 @@
     "issuedOn": "2023/12/15",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-55d75a72be",
@@ -11164,7 +11182,10 @@
     "geocodeQuery": "青森県三戸郡南部町大字沖田面字沖中51番地2",
     "geocodeTitle": "南部公民館（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-09-27",
-    "plusCode": "8RG3C77J+59"
+    "plusCode": "8RG3C77J+59",
+    "officialDesignNames": [
+      "えんぶり"
+    ]
   },
   {
     "id": "02-445-b-01",
@@ -11186,7 +11207,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "02-南部町-b001-009"
     ],
@@ -11196,7 +11217,10 @@
     "geocodeQuery": "青森県三戸郡南部町大字平字広場28番地1",
     "geocodeTitle": "南部町いちょうホール（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-09-28",
-    "plusCode": "8RG3C8CH+3X"
+    "plusCode": "8RG3C8CH+3X",
+    "officialDesignNames": [
+      "チェリーちゃん"
+    ]
   },
   {
     "id": "03-000-a-01",
@@ -12556,7 +12580,7 @@
     "issuedOn": "2025/07/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "04-名取市-c001-011"
     ],
@@ -12566,7 +12590,10 @@
     "geocodeQuery": "宮城県名取市下増田字南原無番地",
     "geocodeTitle": "牛タン陣中 仙台国際空港店2階（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-31",
-    "plusCode": "8RC24WQJ+52"
+    "plusCode": "8RC24WQJ+52",
+    "officialDesignNames": [
+      "鉄道むすめ 杜みなせマンホール第2弾"
+    ]
   },
   {
     "id": "04-209-a-01",
@@ -12842,7 +12869,7 @@
     "hours": "9:00～17:00（開庁日（平日））。定休日は東松島市震災復興伝承館 9:00～17:00",
     "closed": "土曜日・日曜日・祝日・年末年始",
     "condition": "在庫がなくなり次第今年度の配布を終了。鳴瀬庁舎閉庁日は伝承館（同館休館日を除く）。",
-    "stock": "在庫限り。在庫がなくなり次第今年度の配布終了、補充時期未定（市公式）",
+    "stock": "鳴瀬庁舎の在庫は残りわずか（東松島市公式、2026年12月25日更新）。在庫限りで今年度の配布終了、補充時期未定。伝承館の残数は未公表。",
     "status": "配布中",
     "sourceUrl": "https://www.city.higashimatsushima.miyagi.jp/kurashi/sumiyoimachini/lifeline-gesui/gesuido/manholecard.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/04-214-C-01.jpg",
@@ -12850,7 +12877,7 @@
     "issuedOn": "2023/12/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "04-東松島市-c001-017"
     ],
@@ -15114,7 +15141,7 @@
     "issuedOn": "2016/12/01",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-f10b956ddc",
@@ -15158,7 +15185,10 @@
     "geocodeQuery": "山形県天童市老野森1-3-25",
     "geocodeTitle": "天童市上下水道事業所（公式配布先・Places施設照合・手動補正）",
     "geocodedAt": "2026-10-23",
-    "plusCode": "8RC2997H+88"
+    "plusCode": "8RC2997H+88",
+    "officialDesignNames": [
+      "将棋駒ともみじ"
+    ]
   },
   {
     "id": "06-210-b-01",
@@ -15504,7 +15534,7 @@
     "issuedOn": "2016/12/01",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "07-福島市-a001-003"
     ],
@@ -15514,7 +15544,10 @@
     "geocodeQuery": "福島県福島市曽根田町1-18MAXふくしま4階",
     "geocodeTitle": "福島市アクティブシニアセンター・アオウゼ（市カード案内の施設固有地図・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8R92QF56+H3"
+    "plusCode": "8R92QF56+H3",
+    "officialDesignNames": [
+      "福島わらじまつり"
+    ]
   },
   {
     "id": "07-201-b-01",
@@ -15536,7 +15569,7 @@
     "issuedOn": "2020/12/17",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "07-福島市-b001-004"
     ],
@@ -15546,7 +15579,10 @@
     "geocodeQuery": "福島市栄町1-1",
     "geocodeTitle": "福島市観光案内所（古関裕而のまちB001・駅西口2階・市カード別地図と同名完全住所電話Places照合・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8R92QF35+JG"
+    "plusCode": "8R92QF35+JG",
+    "officialDesignNames": [
+      "古関裕而のまち"
+    ]
   },
   {
     "id": "07-202-a-01",
@@ -21698,7 +21734,7 @@
     "hours": "9:00～18:00\n不定休",
     "closed": "要確認",
     "condition": "公式情報を確認",
-    "stock": "在庫あり（佐野市公式、2026-12-07時点。リアルタイム在庫ではありません）",
+    "stock": "在庫あり（佐野市公式、2026年12月25日時点。リアルタイム在庫ではありません）",
     "status": "配布中",
     "sourceUrl": "https://www.city.sano.lg.jp/sp/suidokyoku/customer/01/4330.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/09-204-A-01.jpg",
@@ -21706,7 +21742,7 @@
     "issuedOn": "2018/12/14",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "09-佐野市-009"
     ],
@@ -21738,7 +21774,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-26",
     "facilityUrl": "https://www.cricket.or.jp/",
     "stockUrl": "https://www.city.sano.lg.jp/sp/cricket/28597.html",
     "conditionUrl": "https://www.city.sano.lg.jp/sp/cricket/28597.html",
@@ -21808,7 +21844,10 @@
         }
       }
     ],
-    "distributionStartsOn": "2026-07-31"
+    "distributionStartsOn": "2026-07-31",
+    "officialDesignNames": [
+      "セバスチャン・ミカエリス"
+    ]
   },
   {
     "id": "09-205-a-01",
@@ -23511,7 +23550,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-nasukarasuyama-weekday-machizukuri",
@@ -23555,7 +23594,10 @@
     "geocodeQuery": "栃木県那須烏山市中央1-1-1",
     "geocodeTitle": "那須烏山市役所 烏山庁舎1階 まちづくり課（カード別公式案内・施設代表点照合・手動補正）",
     "geocodedAt": "2026-10-22",
-    "plusCode": "8R82M542+QM"
+    "plusCode": "8R82M542+QM",
+    "officialDesignNames": [
+      "JR烏山線アキュム導入10周年記念デザイン"
+    ]
   },
   {
     "id": "09-215-b-01",
@@ -23609,7 +23651,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-09-30",
+    "updatedAt": "2026-12-26",
     "facilityUrl": "https://www.nasukarasuyama.com/",
     "stockUrl": "https://www.city.nasukarasuyama.lg.jp/kurashi/public-transport-road/jr-karasuyama-line/news/page005906.html",
     "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=09#mhcard_result",
@@ -23617,7 +23659,10 @@
     "geocodeTitle": "山あげ会館（市カード別案内・Serper Places同名施設代表点）",
     "geocodedAt": "2026-11-04",
     "plusCode": "8R82M533+GV",
-    "distributionStartsOn": "2026-07-31"
+    "distributionStartsOn": "2026-07-31",
+    "officialDesignNames": [
+      "旧烏山駅舎（大正12年開業時）デザイン"
+    ]
   },
   {
     "id": "09-216-a-01",
@@ -23671,7 +23716,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-07-31",
     "distributionPlaces": [
       {
@@ -23713,7 +23758,10 @@
     "geocodeQuery": "栃木県下野市薬師寺1636",
     "geocodeTitle": "下野薬師寺歴史館（公式配布館・同名運営者URL一致のSerper Places施設代表点・手動補正）",
     "geocodedAt": "2026-10-21",
-    "plusCode": "8Q8XCV2F+8M"
+    "plusCode": "8Q8XCV2F+8M",
+    "officialDesignNames": [
+      "青龍マンホール蓋"
+    ]
   },
   {
     "id": "09-301-a-01",
@@ -27139,7 +27187,7 @@
     "issuedOn": "2022/01/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-所沢市-c001-022",
       "11-208-c01"
@@ -27154,7 +27202,10 @@
     "geocodeQuery": "埼玉県所沢市元町21-18",
     "geocodeTitle": "埼玉県所沢市元町２１番１８号",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7XQFR8+H3"
+    "plusCode": "8Q7XQFR8+H3",
+    "officialDesignNames": [
+      "アムロとガンダム"
+    ]
   },
   {
     "id": "11-208-d-01",
@@ -27176,7 +27227,7 @@
     "issuedOn": "2022/01/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-所沢市-d001-023",
       "11-208-d01"
@@ -27191,7 +27242,10 @@
     "geocodeQuery": "埼玉県所沢市松郷143-3",
     "geocodeTitle": "所沢市観光情報・物産館YOT-TOKO（公式配布先・施設固有Places照合・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7XQGX4+24"
+    "plusCode": "8Q7XQGX4+24",
+    "officialDesignNames": [
+      "シャアとザク"
+    ]
   },
   {
     "id": "11-209-a-01",
@@ -28448,7 +28502,7 @@
     "issuedOn": "2018/12/14",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-草加市-b001-039"
     ],
@@ -28458,7 +28512,10 @@
     "geocodeQuery": "埼玉県草加市松江一丁目1番5号",
     "geocodeTitle": "草加市伝統産業展示室売店 ぱりっせ（市カード別・同名電話運営者URL一致Places施設代表点・手動補正）",
     "geocodedAt": "2026-10-23",
-    "plusCode": "8Q7XRRV4+J2"
+    "plusCode": "8Q7XRRV4+J2",
+    "officialDesignNames": [
+      "百代橋と松並木"
+    ]
   },
   {
     "id": "11-222-a-01",
@@ -28575,7 +28632,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "facilityUrl": "https://www.koshigaya-sightseeing.jp/information/uncategorized/%E3%82%AC%E3%83%BC%E3%83%A4%E3%81%A1%E3%82%83%E3%82%93%E3%81%AE%E8%94%B5%E5%B1%8B%E6%95%B7/",
     "stockUrl": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/douro/suidogesuido/manholecard.html",
     "conditionUrl": "https://www.city.koshigaya.saitama.jp/toiawase/sosiki2/kankyokezai/keizaisinkou/manholecard.html",
@@ -28611,6 +28668,9 @@
         "startsOn": "2026-07-31",
         "availabilityNote": " 休館日・配布対象外日のGoogle Mapは施設への参考リンクです。ピン非表示日に配布を保証しません。"
       }
+    ],
+    "officialDesignNames": [
+      "南越谷阿波踊り"
     ]
   },
   {
@@ -28730,7 +28790,7 @@
     "issuedOn": "2023/01/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-入間市-a001-045"
     ],
@@ -28782,6 +28842,9 @@
         },
         "availabilityNote": "年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。"
       }
+    ],
+    "officialDesignNames": [
+      "いるティーデザイン"
     ]
   },
   {
@@ -28804,7 +28867,7 @@
     "issuedOn": "2023/04/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-入間市-b001-046"
     ],
@@ -28814,7 +28877,10 @@
     "geocodeQuery": "埼玉県入間市二本木100",
     "geocodeTitle": "入間市博物館ALIT（市B001配布先・運営者公式URLと同名Places施設点照合・手動補正）",
     "geocodedAt": "2026-10-23",
-    "plusCode": "8Q7XR928+JH"
+    "plusCode": "8Q7XR928+JH",
+    "officialDesignNames": [
+      "茶娘デザイン"
+    ]
   },
   {
     "id": "11-228-a-01",
@@ -28931,7 +28997,7 @@
     "issuedOn": "2020/12/17",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-久喜市-a001-050"
     ],
@@ -28991,6 +29057,9 @@
         },
         "availabilityNote": "既存同施設の承認済み代表点を継承。入口実測ではありません。通常窓口の曜日を表示。年末年始の具体的な窓口対応・臨時変更は公式案内で確認（非表示を休配と推定しない）。"
       }
+    ],
+    "officialDesignNames": [
+      "らき☆すた"
     ]
   },
   {
@@ -29013,7 +29082,7 @@
     "issuedOn": "2022/01/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "11-久喜市-b001-051",
       "11-232-b01"
@@ -29840,6 +29909,9 @@
         },
         "availabilityNote": "12/18確認：久喜市栗橋行政センターの通常閉庁は2026-12-29～2027-01-03。カード別の年末配布可否は未公表のため、この今季区間は安全側でピンを暫定非表示（公式に休配確定ではありません）。次回監査で再確認し、カード別告知が出れば差替え。経路は施設への参考リンク。通常閉庁根拠：https://www.city.kuki.lg.jp/shisei/shisetsu/shisetsu_oshirase/1011679.html 通常曜日の表示計算は2027/12/28まで。翌季は公式再確認までピン非表示（配布終了ではなく未確認）。"
       }
+    ],
+    "officialDesignNames": [
+      "鉄道むすめ"
     ]
   },
   {
@@ -30307,7 +30379,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-23",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-2e3ec93a89",
@@ -30352,7 +30424,10 @@
     "geocodeTitle": "ふじみ野ステラ・イースト（ふじみ野市公式配布先・施設公式地図座標・手動補正）",
     "geocodedAt": "2026-07-14",
     "plusCode": "8Q7XVGHC+V4",
-    "distributionStartsOn": "2026-07-31"
+    "distributionStartsOn": "2026-07-31",
+    "officialDesignNames": [
+      "キラキラスターナイト"
+    ]
   },
   {
     "id": "11-246-a-01",
@@ -34268,7 +34343,7 @@
     "hours": "9:00～16:30（平日・土日祝日共通）",
     "closed": "2026/12/29～2027/1/3は配布なし",
     "condition": "平日は長生村役場産業課、土日・祝日は長生村交流センターで配布。1人1枚、予約・郵送不可",
-    "stock": "約1,940枚（2026年12月2日現在。2026-12-23閲覧、当日残数の保証なし）",
+    "stock": "約1,710枚（長生村公式、2026年12月25日現在）。当日の残数保証なし。",
     "status": "配布中",
     "sourceUrl": "https://www.vill.chosei.chiba.jp/0000002173.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/12-423-C-01.jpg",
@@ -34276,7 +34351,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-b6cf312d01",
@@ -41096,66 +41171,65 @@
     "cardName": "小田原市 A001",
     "prefecture": "神奈川県",
     "municipality": "小田原市",
-    "place": "小田原市上下水道局経営総務課",
-    "address": "神奈川県小田原市高田401",
-    "lat": 35.288765,
-    "lng": 139.191895,
-    "hours": "10：00～17：00\nただし、年末年始はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください\n※現在、配布を一時中止しています",
-    "status": "休止中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+    "place": "小田原宿なりわい交流館",
+    "address": "神奈川県小田原市本町3-6-23",
+    "lat": 35.24834,
+    "lng": 139.15996,
+    "hours": "10:00～17:00",
+    "closed": "12月29日～1月1日（臨時休館あり）",
+    "condition": "1人1枚、現地で手渡し、無料。郵送不可。",
+    "stock": "2027年1月5日（火）10:00から配布再開。それまでは配布休止。再開後の当日在庫は要確認。",
+    "status": "配布開始前",
+    "sourceUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/14-206-A-01.jpg",
     "series": "第07弾",
     "issuedOn": "2018/04/28",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
-      {
-        "id": "place-d5c0333503",
-        "name": "小田原市上下水道局経営総務課",
-        "address": "神奈川県小田原市高田401",
-        "days": "平日",
-        "hours": "10：00～17：00",
-        "closed": "年末年始はお休みです",
-        "url": "https://www.city.odawara.kanagawa.jp/field/water/sewer/topics/p24794.html",
-        "lat": 35.288765,
-        "lng": 139.191895,
-        "plusCode": "8Q7X75QR+GQ",
-        "coordinateAccuracy": "address",
-        "geocodeQuery": "神奈川県小田原市高田401",
-        "geocodeTitle": "神奈川県小田原市高田４０１番地",
-        "geocodedAt": "2026-07-01"
-      },
       {
         "id": "place-2d80f7f2ab",
         "name": "小田原宿なりわい交流館",
         "address": "神奈川県小田原市本町3-6-23",
-        "days": "土日祝",
-        "hours": "10：00～17：00",
-        "closed": "年末年始はお休みです",
-        "url": "https://www.city.odawara.kanagawa.jp/municipality/industry/urban/nariwai.html",
-        "lat": 35.24831,
-        "lng": 139.159927,
+        "days": "毎日",
+        "hours": "10:00～17:00",
+        "closed": "12月29日～1月1日（臨時休館あり）",
+        "url": "https://www.city.odawara.kanagawa.jp/field/industry/urban/nariwai.html",
+        "lat": 35.24834,
+        "lng": 139.15996,
         "plusCode": "8Q7X65X5+8X",
         "coordinateAccuracy": "address",
         "geocodeQuery": "神奈川県小田原市本町3-6-23",
-        "geocodeTitle": "神奈川県小田原市本町三丁目６番２３号",
-        "geocodedAt": "2026-07-01"
+        "geocodeTitle": "小田原宿なりわい交流館（市カード別・同名/公式施設URL照合のPlaces施設代表点・手動補正）",
+        "geocodedAt": "2026-10-26",
+        "startsOn": "2027-01-05",
+        "distributionMode": "regular",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01"
+          ]
+        }
       }
     ],
     "legacyIds": [
       "14-小田原市-a001-019"
     ],
-    "facilityUrl": "https://www.city.odawara.kanagawa.jp/field/water/sewer/topics/p24794.html",
-    "stockUrl": "https://www.city.odawara.kanagawa.jp/field/water/sewer/topics/p24794.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
-    "geocodeQuery": "神奈川県小田原市高田401",
-    "geocodeTitle": "神奈川県小田原市高田４０１番地",
-    "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7X75QR+GQ"
+    "facilityUrl": "https://www.city.odawara.kanagawa.jp/field/industry/urban/nariwai.html",
+    "stockUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499",
+    "conditionUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499",
+    "geocodeQuery": "神奈川県小田原市本町3-6-23",
+    "geocodeTitle": "小田原宿なりわい交流館（市カード別・同名/公式施設URL照合のPlaces施設代表点・手動補正）",
+    "geocodedAt": "2026-10-26",
+    "plusCode": "8Q7X65X5+8X",
+    "distributionStartsOn": "2027-01-05",
+    "officialDesignNames": [
+      "酒匂の渡し"
+    ]
   },
   {
     "id": "14-206-b-01",
@@ -41177,7 +41251,7 @@
     "issuedOn": "2021/08/17",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "14-小田原市-b001-020"
     ],
@@ -41187,7 +41261,10 @@
     "geocodeQuery": "神奈川県小田原市本町1-7-50",
     "geocodeTitle": "小田原市観光交流センター（市カード別・同名/公式施設URL照合のPlaces施設代表点・手動補正）",
     "geocodedAt": "2026-10-26",
-    "plusCode": "8Q7X65X5+W4"
+    "plusCode": "8Q7X65X5+W4",
+    "officialDesignNames": [
+      "ガンダムデザイン"
+    ]
   },
   {
     "id": "14-206-c-01",
@@ -41209,7 +41286,7 @@
     "issuedOn": "2022/01/15",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "14-小田原市-c001-021",
       "14-206-c01"
@@ -41220,7 +41297,10 @@
     "geocodeQuery": "神奈川県小田原市本町3-6-23",
     "geocodeTitle": "小田原宿なりわい交流館（市カード別・同名/公式施設URL照合のPlaces施設代表点・手動補正）",
     "geocodedAt": "2026-10-26",
-    "plusCode": "8Q7X65X5+8X"
+    "plusCode": "8Q7X65X5+8X",
+    "officialDesignNames": [
+      "小田原巡り"
+    ]
   },
   {
     "id": "14-206-d-01",
@@ -41262,28 +41342,29 @@
     "address": "神奈川県小田原市城内6番1号",
     "lat": 35.25056,
     "lng": 139.1546,
-    "hours": "9：00〜16：30\nただし、12月31日〜1月1日はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください\n※在庫切れのため、配布を休止しています",
-    "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+    "hours": "9:00～16:30",
+    "closed": "12月31日～1月1日",
+    "condition": "1人1枚、現地で手渡し、無料。郵送不可。",
+    "stock": "2027年1月8日（金）から配布再開。それまでは配布休止。再開後の当日在庫は要確認。",
+    "status": "配布開始前",
+    "sourceUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/14-206-E-01.jpg",
     "series": "第22弾",
     "issuedOn": "2024/04/26",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "14-小田原市-e001-023"
     ],
     "facilityUrl": "https://odawaracastle.com/",
-    "stockUrl": "https://www.city.odawara.kanagawa.jp/kanko/topics/p38849.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+    "stockUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396",
+    "conditionUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396",
     "geocodeQuery": "神奈川県小田原市城内6番1号",
     "geocodeTitle": "常盤木門SAMURAI館（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7X7523+6R"
+    "plusCode": "8Q7X7523+6R",
+    "distributionStartsOn": "2027-01-08"
   },
   {
     "id": "14-206-f-01",
@@ -41305,7 +41386,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-14",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "14-小田原市-f001-024"
     ],
@@ -41315,7 +41396,10 @@
     "geocodeQuery": "神奈川県小田原市板橋852番地",
     "geocodeTitle": "皆春荘（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7X64XV+WG"
+    "plusCode": "8Q7X64XV+WG",
+    "officialDesignNames": [
+      "皆春荘"
+    ]
   },
   {
     "id": "14-207-a-01",
@@ -41962,8 +42046,8 @@
     "address": "神奈川県綾瀬市早川550番地",
     "lat": 35.437313,
     "lng": 139.42651,
-    "hours": "平日9:00～16:00（土日祝・年末年始を除く）",
-    "closed": "土日祝日・年末年始（臨時配布は市の告知で日時・会場を確認）",
+    "hours": "平日9:00～16:00（土日祝・年末年始12/29～1/3を除く）",
+    "closed": "土日祝日・年末年始（12/29～1/3）。臨時配布は市告知で日時・会場を確認。",
     "condition": "1人1枚、窓口で手渡し。事前予約・郵送なし。臨時配布は市の告知を確認",
     "stock": "在庫に限りあり。最新情報は公式ページを確認",
     "status": "配布中",
@@ -41973,7 +42057,7 @@
     "issuedOn": "2024/07/26",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-10-29",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "14-綾瀬市-037"
     ],
@@ -41983,7 +42067,39 @@
     "geocodeQuery": "神奈川県綾瀬市早川550番地",
     "geocodeTitle": "綾瀬市役所 事務棟4階 下水道課（施設代表点・手動補正）",
     "geocodedAt": "2026-10-29",
-    "plusCode": "8Q7XCCPG+WJ"
+    "plusCode": "8Q7XCCPG+WJ",
+    "distributionPlaces": [
+      {
+        "lat": 35.437313,
+        "lng": 139.42651,
+        "plusCode": "8Q7XCCPG+WJ",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "神奈川県綾瀬市早川550番地",
+        "geocodeTitle": "綾瀬市役所 事務棟4階 下水道課（施設代表点・手動補正）",
+        "geocodedAt": "2026-10-29",
+        "id": "audit-20261226-14-218-a-01-regular",
+        "name": "綾瀬市役所 事務棟4階 下水道課",
+        "address": "神奈川県綾瀬市早川550番地",
+        "days": "平日",
+        "hours": "9:00～16:00",
+        "closed": "土日祝日・年末年始（12/29～1/3）。臨時配布は市告知で日時・会場を確認。",
+        "url": "https://www.city.ayase.kanagawa.jp/soshiki/gesuidoka/shimimmuke/24488.html",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ],
+    "officialDesignNames": [
+      "ばら"
+    ]
   },
   {
     "id": "14-218-b-01",
@@ -46384,8 +46500,8 @@
     "address": "新潟県佐渡市河原田本町394番地",
     "lat": 37.998104,
     "lng": 138.3224,
-    "hours": "8:30～17:00",
-    "closed": "年末年始",
+    "hours": "8:30～17:00（2026/12/29～2027/1/3休館）",
+    "closed": "2026/12/29～2027/1/3休館",
     "condition": "佐渡博物館の休館に伴い、2026年7月31日から佐渡中央会館で配布",
     "stock": "充分にございます（市公式、2026-12-02確認。残数保証なし）",
     "status": "配布中",
@@ -46395,7 +46511,7 @@
     "issuedOn": "2025/12/19",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "15-佐渡市-g001-041"
     ],
@@ -46405,7 +46521,36 @@
     "geocodeTitle": "佐渡中央会館（カード別市案内・同名同住所Places施設代表点・手動補正）",
     "geocodedAt": "2026-07-05",
     "plusCode": "8Q9WX8XC+6X",
-    "facilityUrl": "https://www.city.sado.niigata.jp/soshiki/2021/53417.html"
+    "facilityUrl": "https://www.city.sado.niigata.jp/soshiki/2021/53417.html",
+    "distributionPlaces": [
+      {
+        "lat": 37.998104,
+        "lng": 138.3224,
+        "plusCode": "8Q9WX8XC+6X",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "新潟県佐渡市河原田本町394番地",
+        "geocodeTitle": "佐渡中央会館（カード別市案内・同名同住所Places施設代表点・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-15-224-g-01-regular",
+        "name": "佐渡中央会館",
+        "address": "新潟県佐渡市河原田本町394番地",
+        "days": "毎日",
+        "hours": "8:30～17:00",
+        "closed": "2026/12/29～2027/1/3休館",
+        "url": "https://www.city.sado.niigata.jp/soshiki/2021/76740.html",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "15-224-h-01",
@@ -50712,15 +50857,15 @@
     "hours": "【平日】役場2階上下水道課8:30～17:15／【土日祝日】役場宿日直室9:00～17:00（12/29～1/3休み）",
     "closed": "12月29日～1月3日",
     "condition": "マンホールカードは、配布場所で一人につき一枚のみ無料で配布となります。予約や郵送、取り置きはできません。",
-    "stock": "町告知の配布開始予定日（2026年12月18日）は経過。告知の4,000枚は配布開始日時点の数量。開始実績・最新在庫は町へ要確認（2026年12月20日確認）。",
-    "status": "要確認",
+    "stock": "在庫2,800枚（富士川町、2026年12月25日時点）。残数保証なし。",
+    "status": "配布中",
     "sourceUrl": "https://www.town.fujikawa.yamanashi.jp/docs/2026111800016/",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/19-368-A-01.jpg",
     "series": "第30弾",
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://www.town.fujikawa.yamanashi.jp/docs/2026111800016/",
     "conditionUrl": "https://www.town.fujikawa.yamanashi.jp/docs/2026111800016/",
@@ -51453,7 +51598,7 @@
     "issuedOn": "2019/08/07",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-飯田市-a001-013"
     ],
@@ -51521,6 +51666,9 @@
         },
         "availabilityNote": " 12/17確認：年末年始の数値境界は当該施設案内・既存GKPの休業日も併用。カード本文での配布区分と施設休業日の証拠を区別し、今季の個別告知が出ればそちらを優先して再確認。"
       }
+    ],
+    "officialDesignNames": [
+      "りんごデザイン"
     ]
   },
   {
@@ -51543,7 +51691,7 @@
     "issuedOn": "2020/12/17",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-飯田市-b001-014"
     ],
@@ -51553,7 +51701,10 @@
     "geocodeQuery": "長野県飯田市南信濃和田1192",
     "geocodeTitle": "遠山郷土館和田城（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8Q7V8WCP+76"
+    "plusCode": "8Q7V8WCP+76",
+    "officialDesignNames": [
+      "南信濃デザイン"
+    ]
   },
   {
     "id": "20-206-a-01",
@@ -51952,7 +52103,7 @@
     "issuedOn": "2026/04/24",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-6c8d1d4e35",
@@ -51995,7 +52146,10 @@
     "geocodeQuery": "長野県中野市三好町一丁目3番19号",
     "geocodeTitle": "中野市役所本庁舎（GKPカード別窓口・市公式住所電話・同名Places施設代表点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q8WP9R9+MP"
+    "plusCode": "8Q8WP9R9+MP",
+    "officialDesignNames": [
+      "彼女、お借りします"
+    ]
   },
   {
     "id": "20-212-a-01",
@@ -52113,7 +52267,7 @@
     "issuedOn": "2019/12/14",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-佐久市-a001-027"
     ],
@@ -52123,7 +52277,10 @@
     "geocodeTitle": "プラザ佐久（施設代表点・Google由来Places／市と運営者の名称・電話・URL照合）",
     "geocodedAt": "2026-10-28",
     "plusCode": "8Q8W7FH7+6W",
-    "facilityUrl": "https://www.shinkou-saku.or.jp/plazasaku/"
+    "facilityUrl": "https://www.shinkou-saku.or.jp/plazasaku/",
+    "officialDesignNames": [
+      "ケンシロウ"
+    ]
   },
   {
     "id": "20-217-b-01",
@@ -52145,7 +52302,7 @@
     "issuedOn": "2021/08/17",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-佐久市-b001-028"
     ],
@@ -52155,7 +52312,10 @@
     "geocodeQuery": "長野県佐久市甲2177-1",
     "geocodeTitle": "道の駅 ほっとぱ～く浅科（公式配布先・Places施設点照合・手動補正）",
     "geocodedAt": "2026-10-28",
-    "plusCode": "8Q8W7C53+2M"
+    "plusCode": "8Q8W7C53+2M",
+    "officialDesignNames": [
+      "ジャギ"
+    ]
   },
   {
     "id": "20-217-c-01",
@@ -52177,7 +52337,7 @@
     "issuedOn": "2023/01/28",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-佐久市-c001-029"
     ],
@@ -52187,7 +52347,10 @@
     "geocodeQuery": "長野県佐久市伴野7-1",
     "geocodeTitle": "道の駅 ヘルシーテラス佐久南（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-09-27",
-    "plusCode": "8Q8W6CPR+G7"
+    "plusCode": "8Q8W6CPR+G7",
+    "officialDesignNames": [
+      "ラオウ"
+    ]
   },
   {
     "id": "20-217-d-01",
@@ -52209,7 +52372,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-佐久市-d001-030"
     ],
@@ -52219,7 +52382,10 @@
     "geocodeQuery": "長野県佐久市岩村田764-1",
     "geocodeTitle": "長野県佐久市岩村田７６４番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q8W7FFH+8F"
+    "plusCode": "8Q8W7FFH+8F",
+    "officialDesignNames": [
+      "トキ"
+    ]
   },
   {
     "id": "20-218-a-01",
@@ -52423,7 +52589,7 @@
     "address": "長野県北佐久郡軽井沢町大字軽井沢1178番地1186",
     "lat": 36.342827,
     "lng": 138.634674,
-    "hours": "①10：00〜16：00（平日・土日祝とも）\n②8：30〜17：15（開庁日のみ）",
+    "hours": "①10:00～16:00（平日・土日祝とも）／②9:00～16:30（開庁日のみ）",
     "closed": "要確認",
     "condition": "公式情報を確認",
     "stock": "さわやかハット事務所・町役場とも日本語版・英語版の在庫なし（町公式、2026-12-20確認）。",
@@ -52434,7 +52600,7 @@
     "issuedOn": "2025/07/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-軽井沢町-036"
     ],
@@ -52472,7 +52638,7 @@
         "name": "軽井沢町役場 上下水道課（8番窓口）",
         "address": "長野県北佐久郡軽井沢町大字長倉2381番地1",
         "days": "平日",
-        "hours": "8:30～17:15（開庁日のみ）",
+        "hours": "9:00～16:30（開庁日のみ）",
         "closed": "閉庁日",
         "url": "https://www.town.karuizawa.lg.jp/page/14115.html",
         "distributionMode": "regular",
@@ -52697,7 +52863,7 @@
     "issuedOn": "2022/01/15",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "20-高森町-a001-041",
       "20-403-a01"
@@ -52766,6 +52932,9 @@
         },
         "availabilityNote": " 12/17確認：年末年始の数値境界は当該施設案内・既存GKPの休業日も併用。カード本文での配布区分と施設休業日の証拠を区別し、今季の個別告知が出ればそちらを優先して再確認。"
       }
+    ],
+    "officialDesignNames": [
+      "市田柿"
     ]
   },
   {
@@ -52788,7 +52957,7 @@
     "issuedOn": "2024/04/26",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-51eec26402",
@@ -52832,7 +53001,10 @@
     "geocodeQuery": "長野県下伊那郡高森町下市田2183番地1",
     "geocodeTitle": "平日教育委員会（町B001カード別・Serper Places施設代表点・手動補正）",
     "geocodedAt": "2026-11-04",
-    "plusCode": "8Q7VHV2H+QH"
+    "plusCode": "8Q7VHV2H+QH",
+    "officialDesignNames": [
+      "柿丸くん"
+    ]
   },
   {
     "id": "20-423-a-01",
@@ -56110,7 +56282,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-26",
     "facilityUrl": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/bunka/7/39772.html",
     "stockUrl": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/bunka/7/39772.html",
     "conditionUrl": "https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/bunka/7/39772.html",
@@ -56159,6 +56331,9 @@
         "availabilityNote": "2026年8月31日からの通常配布先",
         "startsOn": "2026-08-31"
       }
+    ],
+    "officialDesignNames": [
+      "富江と恵那山"
     ]
   },
   {
@@ -56166,14 +56341,14 @@
     "cardName": "中津川市 C001",
     "prefecture": "岐阜県",
     "municipality": "中津川市",
-    "place": "道の駅きりら坂下1階ロビー 特設ブース",
+    "place": "道の駅きりら坂下1階「はなのこ蕎麦 衣月」",
     "address": "岐阜県中津川市坂下450-2",
     "lat": 35.57061,
     "lng": 137.53456,
-    "hours": "【2026/12/18～20】1階ロビー特設ブース9:00～16:00／【12/21以降】1階はなのこ蕎麦 衣月10:30～15:00（水曜日、12/29～1/3休み）",
+    "hours": "10:30～15:00（水曜日、12月29日～1月3日休み）",
     "closed": "通常配布は毎週水曜日、12月29日～1月3日",
-    "condition": "先着順無料1人1枚。来訪していない方の分・郵送不可。転売禁止。12/18～20の特設ブースでは手の甲へ蛍光スタンプ。問い合わせは市観光課へ",
-    "stock": "在庫あり（中津川市公式、2026年12月18日更新）。現在の残数は未公表。",
+    "condition": "衣月前のQRでアンケート回答後、送信完了画面を衣月レジに提示（WEB困難時は紙回答可）。無料・本人1人1枚、代理・郵送・転売不可。問い合わせは中津川市観光課（店舗への問い合わせはお控えください）。",
+    "stock": "在庫あり（中津川市公式、2026年12月24日更新）。なくなった場合は増刷納品まで休止の可能性。",
     "status": "配布中",
     "sourceUrl": "https://www.city.nakatsugawa.lg.jp/kanko/oshirase/41223.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/21-206-C-01.jpg",
@@ -56181,7 +56356,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://www.city.nakatsugawa.lg.jp/kanko/oshirase/41223.html",
     "conditionUrl": "https://www.city.nakatsugawa.lg.jp/kanko/oshirase/41223.html",
@@ -56226,10 +56401,13 @@
         "coordinateAccuracy": "address"
       }
     ],
-    "geocodeQuery": "岐阜県 道の駅きりら坂下1階ロビー 特設ブース 岐阜県中津川市坂下450-2",
-    "geocodeTitle": "道の駅きりら坂下1階ロビー 特設ブース（カード別公式・同名Places施設代表点・手動補正）",
+    "geocodeQuery": "岐阜県 道の駅きりら坂下1階「はなのこ蕎麦 衣月」 岐阜県中津川市坂下450-2",
+    "geocodeTitle": "道の駅きりら坂下1階「はなのこ蕎麦 衣月」（カード別公式・同名Places施設代表点・手動補正）",
     "geocodedAt": "2026-11-23",
-    "plusCode": "8Q7VHGCM+6R"
+    "plusCode": "8Q7VHGCM+6R",
+    "officialDesignNames": [
+      "双一と椛の湖"
+    ]
   },
   {
     "id": "21-210-a-01",
@@ -57281,7 +57459,7 @@
     "issuedOn": "2017/04/03",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "22-静岡市-a001-001",
       "22-100-a02"
@@ -57292,7 +57470,10 @@
     "geocodeQuery": "静岡県静岡市葵区七間町15-1",
     "geocodeTitle": "静岡市上下水道局庁舎（同名施設マーカー・七間町15-1・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6WX9CH+WW"
+    "plusCode": "8Q6WX9CH+WW",
+    "officialDesignNames": [
+      "タチアオイ"
+    ]
   },
   {
     "id": "22-100-b-01",
@@ -57661,7 +57842,7 @@
     "issuedOn": "2020/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "22-富士宮市-a001-010"
     ],
@@ -57727,6 +57908,9 @@
           ]
         }
       }
+    ],
+    "officialDesignNames": [
+      "逆さ富士"
     ]
   },
   {
@@ -57749,7 +57933,7 @@
     "issuedOn": "2020/12/17",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "22-富士宮市-b001-011"
     ],
@@ -57788,6 +57972,9 @@
         "coordinateAccuracy": "address",
         "plusCode": "8Q7W6JC7+JV"
       }
+    ],
+    "officialDesignNames": [
+      "さくやちゃん"
     ]
   },
   {
@@ -57810,7 +57997,7 @@
     "issuedOn": "2021/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "22-富士宮市-c001-012"
     ],
@@ -57853,6 +58040,9 @@
           ]
         }
       }
+    ],
+    "officialDesignNames": [
+      "にじます"
     ]
   },
   {
@@ -57875,7 +58065,7 @@
     "issuedOn": "2019/12/14",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-e02c9b0710",
@@ -57919,7 +58109,10 @@
     "geocodeQuery": "静岡県伊東市東松原町12-10",
     "geocodeTitle": "東海館（同名施設マーカー・伊東市東松原町12-10）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6XX3CW+PQ"
+    "plusCode": "8Q6XX3CW+PQ",
+    "officialDesignNames": [
+      "東海館と浴衣"
+    ]
   },
   {
     "id": "22-210-a-01",
@@ -62652,32 +62845,90 @@
     "cardName": "扶桑町",
     "prefecture": "愛知県",
     "municipality": "扶桑町",
-    "place": "扶桑町役場下水道課",
+    "place": "扶桑町役場（産業建設部 下水道課窓口／宿直室）",
     "address": "愛知県丹羽郡扶桑町大字高雄字天道330",
     "lat": 35.359142,
     "lng": 136.91309,
-    "hours": "【平日】8:45～17:00\n【休日】8:45～17:00",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "hours": "【平日】下水道課窓口 8:45～17:00\n【土日祝日・年末年始】宿直室 8:45～17:00",
+    "closed": "土日祝日・年末年始も宿直室で配布",
+    "condition": "来庁者1人1枚。郵送での受付・配布、予約不可。",
+    "stock": "在庫多数（扶桑町公式表示、2026-12-26確認）",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=23#mhcard_result",
+    "sourceUrl": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/23-362-A-01.jpg",
     "series": "第11弾",
     "issuedOn": "2019/12/14",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "23-扶桑町-054"
     ],
     "facilityUrl": "https://www.town.fuso.lg.jp/",
-    "stockUrl": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=23#mhcard_result",
+    "stockUrl": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html",
+    "conditionUrl": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html",
     "geocodeQuery": "愛知県丹羽郡扶桑町大字高雄字天道330",
     "geocodeTitle": "愛知県扶桑町大字高雄天道３３０番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7R9W57+M6"
+    "plusCode": "8Q7R9W57+M6",
+    "distributionPlaces": [
+      {
+        "lat": 35.359142,
+        "lng": 136.91309,
+        "plusCode": "8Q7R9W57+M6",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "愛知県丹羽郡扶桑町大字高雄字天道330",
+        "geocodeTitle": "愛知県扶桑町大字高雄天道３３０番地",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-fuso-weekday",
+        "name": "扶桑町役場 産業建設部 下水道課窓口",
+        "address": "愛知県丹羽郡扶桑町大字高雄字天道330",
+        "days": "平日",
+        "hours": "8:45～17:00",
+        "closed": "土日祝日・年末年始（12/29～1/3）は宿直室で配布",
+        "url": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html",
+        "distributionCalendar": {
+          "days": "平日",
+          "holidayMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        },
+        "availabilityNote": "町カード別本文が年末年始も宿直配布と明記。12/29～1/3の役場閉庁日は町公式施設案内1002712で照合。既存の同庁舎代表点を共用し、個別入口実測ではない。"
+      },
+      {
+        "lat": 35.359142,
+        "lng": 136.91309,
+        "plusCode": "8Q7R9W57+M6",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "愛知県丹羽郡扶桑町大字高雄字天道330",
+        "geocodeTitle": "愛知県扶桑町大字高雄天道３３０番地",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-fuso-holiday",
+        "name": "扶桑町役場 宿直室",
+        "address": "愛知県丹羽郡扶桑町大字高雄字天道330",
+        "days": "土日祝日",
+        "hours": "8:45～17:00",
+        "closed": "休配日は町公式案内を確認",
+        "url": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html",
+        "distributionCalendar": {
+          "days": "土日祝日",
+          "holidayMonthDays": [
+            "12-29",
+            "12-30",
+            "12-31",
+            "01-01",
+            "01-02",
+            "01-03"
+          ]
+        },
+        "availabilityNote": "町カード別本文が年末年始も宿直配布と明記。12/29～1/3の役場閉庁日は町公式施設案内1002712で照合。既存の同庁舎代表点を共用し、個別入口実測ではない。"
+      }
+    ]
   },
   {
     "id": "23-424-a-01",
@@ -64623,7 +64874,7 @@
     "issuedOn": "2018/04/28",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "24-伊勢市-a001-004"
     ],
@@ -64633,7 +64884,10 @@
     "geocodeQuery": "三重県伊勢市吹上1-1-4",
     "geocodeTitle": "伊勢市駅観光案内所（市カード別案内・観光協会施設点・Places照合、手動補正）",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q6RFPR5+FQ"
+    "plusCode": "8Q6RFPR5+FQ",
+    "officialDesignNames": [
+      "おかげ参り"
+    ]
   },
   {
     "id": "24-203-b-01",
@@ -64655,7 +64909,7 @@
     "issuedOn": "2020/04/25",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "24-伊勢市-b001-005"
     ],
@@ -64665,7 +64919,10 @@
     "geocodeQuery": "三重県伊勢市二見町茶屋111-1二見生涯学習センタ-内",
     "geocodeTitle": "二見浦観光案内所（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q6RGQ4G+FW"
+    "plusCode": "8Q6RGQ4G+FW",
+    "officialDesignNames": [
+      "夫婦岩"
+    ]
   },
   {
     "id": "24-204-a-01",
@@ -64687,7 +64944,7 @@
     "issuedOn": "2016/12/01",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-380e9cd952",
@@ -65513,7 +65770,10 @@
     "geocodeQuery": "三重県松阪市殿町1340番地1",
     "geocodeTitle": "松阪市上下水道部上下水道総務課総務係（同名・番地・電話・市URL一致のPlaces施設代表点・手動補正）",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q6RHGHH+49"
+    "plusCode": "8Q6RHGHH+49",
+    "officialDesignNames": [
+      "うし"
+    ]
   },
   {
     "id": "24-204-b-01",
@@ -65535,7 +65795,7 @@
     "issuedOn": "2019/12/14",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-6d310dc1a2",
@@ -65579,7 +65839,10 @@
     "geocodeQuery": "三重県松阪市魚町1658番地3",
     "geocodeTitle": "豪商のまち松阪 観光交流センター（市カード別配布案内の施設マーカー・運営者住所電話とPlaces照合、施設代表点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6RHGHH+8R"
+    "plusCode": "8Q6RHGHH+8R",
+    "officialDesignNames": [
+      "ちゃちゃもとマンホーくん"
+    ]
   },
   {
     "id": "24-204-c-01",
@@ -65601,7 +65864,7 @@
     "issuedOn": "2024/07/26",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "24-松阪市-c001-008"
     ],
@@ -65611,7 +65874,10 @@
     "geocodeQuery": "三重県松阪市山下町111",
     "geocodeTitle": "松阪市総合運動公園 管理事務所（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8Q6RGHVC+83"
+    "plusCode": "8Q6RGHVC+83",
+    "officialDesignNames": [
+      "モーラ"
+    ]
   },
   {
     "id": "24-204-d-01",
@@ -65633,7 +65899,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "24-松阪市-d001-009"
     ],
@@ -65643,7 +65909,10 @@
     "geocodeQuery": "三重県松阪市小野江町383",
     "geocodeTitle": "松浦武四郎記念館",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q6RJGV5+2J"
+    "plusCode": "8Q6RJGV5+2J",
+    "officialDesignNames": [
+      "たけちゃん"
+    ]
   },
   {
     "id": "24-204-e-01",
@@ -65697,7 +65966,7 @@
     "issuedOn": "2026/04/24",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "24-松阪市-f001-011"
     ],
@@ -65707,7 +65976,10 @@
     "geocodeQuery": "三重県松阪市京町507番地2",
     "geocodeTitle": "松阪駅観光情報センター",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q6RHGGM+QX"
+    "plusCode": "8Q6RHGGM+QX",
+    "officialDesignNames": [
+      "松阪市制20周年記念(一般の部)"
+    ]
   },
   {
     "id": "24-205-a-01",
@@ -66167,17 +66439,17 @@
     "lat": 35.010906,
     "lng": 135.91653,
     "hours": "9：00～16：30\nただし、土日、祝日、年末年始、お盆等公益財団法人淡海環境保全財団が必要と認めた日はお休みです",
-    "closed": "要確認",
+    "closed": "土曜・日曜・祝日、年末年始（2026/12/29～2027/1/3）、財団の臨時休館日",
     "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
+    "stock": "約1,673枚（淡海環境保全財団、2026年12月21日時点）。残数保証なし。",
     "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=25#mhcard_result",
+    "sourceUrl": "https://www.ohmi.or.jp/plaza/manhole/",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/25-000-A-01.jpg",
     "series": "第02弾",
     "issuedOn": "2016/08/01",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "25-滋賀県-流域下水道-001"
     ],
@@ -66186,7 +66458,36 @@
     "geocodeQuery": "滋賀県草津市矢橋町帰帆2108番地",
     "geocodeTitle": "淡海環境プラザ（公式配布先・地図検索照合・手動補正）",
     "geocodedAt": "2026-07-14",
-    "plusCode": "8Q7Q2W68+9J"
+    "plusCode": "8Q7Q2W68+9J",
+    "distributionPlaces": [
+      {
+        "lat": 35.010906,
+        "lng": 135.91653,
+        "plusCode": "8Q7Q2W68+9J",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "滋賀県草津市矢橋町帰帆2108番地",
+        "geocodeTitle": "淡海環境プラザ（公式配布先・地図検索照合・手動補正）",
+        "geocodedAt": "2026-07-14",
+        "id": "audit-20261226-25-000-a-01-regular",
+        "name": "淡海環境プラザ",
+        "address": "滋賀県草津市矢橋町帰帆2108番地",
+        "days": "平日",
+        "hours": "9：00～16：30",
+        "closed": "土曜・日曜・祝日、年末年始（2026/12/29～2027/1/3）、財団の臨時休館日",
+        "url": "https://www.ohmi.or.jp/plaza/manhole/",
+        "distributionCalendar": {
+          "days": "平日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "25-201-a-01",
@@ -67268,7 +67569,7 @@
     "issuedOn": "2025/07/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "25-東近江市-b001-018"
     ],
@@ -67278,7 +67579,10 @@
     "geocodeQuery": "滋賀県東近江市八日市本町1番6号シャリエ八日市駅前1階",
     "geocodeTitle": "八日市駅前観光交流施設（市B001・Serper Places施設代表点）",
     "geocodedAt": "2026-11-04",
-    "plusCode": "8Q7R457V+JV"
+    "plusCode": "8Q7R457V+JV",
+    "officialDesignNames": [
+      "夏祭"
+    ]
   },
   {
     "id": "25-213-c-01",
@@ -67300,7 +67604,7 @@
     "issuedOn": "2025/12/19",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "25-東近江市-c001-019"
     ],
@@ -67310,7 +67614,10 @@
     "geocodeQuery": "滋賀県東近江市市子川原町676番地",
     "geocodeTitle": "東近江市立蒲生図書館（市カード別・図書館公式地図・Places照合、施設代表点・手動補正）",
     "geocodedAt": "2026-10-30",
-    "plusCode": "8Q7R355J+QH"
+    "plusCode": "8Q7R355J+QH",
+    "officialDesignNames": [
+      "帰郷"
+    ]
   },
   {
     "id": "25-441-a-01",
@@ -67524,7 +67831,7 @@
     "issuedOn": "2018/08/11",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "26-舞鶴市-a001-006"
     ],
@@ -67534,7 +67841,10 @@
     "geocodeQuery": "京都府舞鶴市字北吸1039-2",
     "geocodeTitle": "赤れんが2号棟 舞鶴市政記念館（市カード別案内・運営者施設案内・同名公式URLのPlaces建物点照合・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7QF9FP+W5"
+    "plusCode": "8Q7QF9FP+W5",
+    "officialDesignNames": [
+      "五老ヶ岳からの眺め"
+    ]
   },
   {
     "id": "26-202-b-01",
@@ -67588,7 +67898,7 @@
     "issuedOn": "2020/12/17",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "26-舞鶴市-c001-008"
     ],
@@ -67598,7 +67908,10 @@
     "geocodeQuery": "京都府舞鶴市字浜2011",
     "geocodeTitle": "京都府舞鶴市浜２０１１番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q7QF9HR+VX"
+    "plusCode": "8Q7QF9HR+VX",
+    "officialDesignNames": [
+      "赤れんが倉庫"
+    ]
   },
   {
     "id": "26-203-a-01",
@@ -69311,28 +69624,28 @@
     "cardName": "高槻市 B001",
     "prefecture": "大阪府",
     "municipality": "高槻市",
-    "place": "安満遺跡公園ボーネルンドパークセンター",
+    "place": "安満遺跡公園事務室（安満遺跡公園ボーネルンドパークセンター内）",
     "address": "大阪府高槻市八丁畷町12番3号",
     "lat": 34.854683,
     "lng": 135.62885,
-    "hours": "9：00～17：00\nただし、年末年始（12/29～1/3）はお休みです",
-    "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "こちらからご確認ください",
-    "status": "配布中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=27#mhcard_result",
+    "hours": "9:00～17:00",
+    "closed": "12月29日～1月3日",
+    "condition": "1人1枚、窓口で手渡し、無料。事前予約・郵送不可。",
+    "stock": "現在、配布一時中止。今後の配布は未定。",
+    "status": "休止中",
+    "sourceUrl": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/27-207-B-01.jpg",
     "series": "第08弾",
     "issuedOn": "2018/08/11",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "27-高槻市-b001-020"
     ],
     "facilityUrl": "https://www.seibu-la.co.jp/park/ama-sitepark/facility/bornelund/",
-    "stockUrl": "https://www.city.takatsuki.osaka.jp/soshiki/60/4376.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=27#mhcard_result",
+    "stockUrl": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html",
+    "conditionUrl": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html",
     "geocodeQuery": "大阪府高槻市八丁畷町12番3号",
     "geocodeTitle": "安満遺跡公園ボーネルンドパークセンター（同名施設Places・手動補正）",
     "geocodedAt": "2026-10-31",
@@ -69390,7 +69703,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "geocodeQuery": "大阪府高槻市八丁畷町12番3号",
     "geocodeTitle": "安満遺跡公園ボーネルンドパークセンター（同名施設Places・手動補正）",
@@ -69398,7 +69711,10 @@
     "plusCode": "8Q6QVJ3H+VG",
     "stockUrl": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html",
     "conditionUrl": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html",
-    "facilityUrl": "https://www.seibu-la.co.jp/park/ama-sitepark/"
+    "facilityUrl": "https://www.seibu-la.co.jp/park/ama-sitepark/",
+    "officialDesignNames": [
+      "高槻やよい"
+    ]
   },
   {
     "id": "27-208-a-01",
@@ -70032,7 +70348,7 @@
     "issuedOn": "2017/04/03",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "27-大東市-035"
     ],
@@ -70076,6 +70392,9 @@
         "geocodeTitle": "大阪府大東市灰塚四丁目１番１号",
         "geocodedAt": "2026-07-05"
       }
+    ],
+    "officialDesignNames": [
+      "野崎まいり"
     ]
   },
   {
@@ -70098,7 +70417,7 @@
     "issuedOn": "2026/07/31",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-07-31",
     "facilityUrl": "https://www.city.daito.lg.jp/soshiki/39/",
     "stockUrl": "https://www.city.daito.lg.jp/soshiki/39/40329.html",
@@ -70140,6 +70459,9 @@
         "geocodeTitle": "大阪府大東市灰塚四丁目１番１号",
         "geocodedAt": "2026-07-05"
       }
+    ],
+    "officialDesignNames": [
+      "70周年記念"
     ]
   },
   {
@@ -73408,7 +73730,7 @@
     "issuedOn": "2018/04/28",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "28-兵庫県-流域下水道-001"
     ],
@@ -73418,7 +73740,10 @@
     "geocodeQuery": "大阪府豊中市原田西町1-1",
     "geocodeTitle": "大阪府豊中市原田西町１番",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6QQC9X+VH"
+    "plusCode": "8Q6QQC9X+VH",
+    "officialDesignNames": [
+      "のじぎく"
+    ]
   },
   {
     "id": "28-100-a-01",
@@ -74451,7 +74776,7 @@
     "issuedOn": "2024/04/26",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "28-三木市-c001-023"
     ],
@@ -74461,7 +74786,10 @@
     "geocodeQuery": "兵庫県三木市福井字三木山",
     "geocodeTitle": "ふれあいの館（あじさいフローラみき・市公式配布先・施設代表点・手動補正）",
     "geocodedAt": "2026-10-31",
-    "plusCode": "8Q6PQXMG+MQ"
+    "plusCode": "8Q6PQXMG+MQ",
+    "officialDesignNames": [
+      "オーイ！とんぼ"
+    ]
   },
   {
     "id": "28-216-a-01",
@@ -75379,7 +75707,7 @@
     "issuedOn": "2018/12/14",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "28-たつの市-a001-034"
     ],
@@ -75389,7 +75717,10 @@
     "geocodeQuery": "兵庫県たつの市龍野町中村301-2(JR姫新線本龍野駅内",
     "geocodeTitle": "兵庫県たつの市龍野町中村３０１番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6PVH64+G3"
+    "plusCode": "8Q6PVH64+G3",
+    "officialDesignNames": [
+      "赤とんぼくん・あかねちゃん"
+    ]
   },
   {
     "id": "28-229-b-01",
@@ -75411,7 +75742,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-a09e2a1821",
@@ -75455,7 +75786,10 @@
     "geocodeQuery": "兵庫県たつの市龍野町上霞城126",
     "geocodeTitle": "醤油の郷 大正ロマン館（市カード別案内・施設代表点照合・手動補正）",
     "geocodedAt": "2026-10-31",
-    "plusCode": "8Q6PVG9W+5G"
+    "plusCode": "8Q6PVG9W+5G",
+    "officialDesignNames": [
+      "まちやくん"
+    ]
   },
   {
     "id": "28-301-a-01",
@@ -76471,7 +76805,7 @@
     "issuedOn": "2026/04/24",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "29-橿原市-c001-006"
     ],
@@ -76480,7 +76814,10 @@
     "geocodeQuery": "奈良県橿原市内膳町1-6-8",
     "geocodeTitle": "橿原市観光交流センター「かしはらナビプラザ」（同名施設・内膳町1-6-8）",
     "geocodedAt": "2026-11-01",
-    "plusCode": "8Q6QGQ7V+46"
+    "plusCode": "8Q6QGQ7V+46",
+    "officialDesignNames": [
+      "リュウ"
+    ]
   },
   {
     "id": "29-209-a-01",
@@ -77255,8 +77592,8 @@
     "address": "島根県浜田市浅井町777-1（JR浜田駅）",
     "lat": 34.903252,
     "lng": 132.087799,
-    "hours": "通常9:00～17:45。12/29・1/2・1/3は9:00～18:00、12/30・31は9:00～17:00、1/1は12:00～17:00（年末年始はJR浜田駅1階特産品販売所）",
-    "closed": "年末年始12/29～1/3はJR浜田駅1階特産品販売所に切替",
+    "hours": "通常9:00～17:45。今季JR浜田駅1階特産品販売所：12/29は9:00～18:00、12/30・12/31・1/2は9:00～17:00、1/1は12:00～17:00、1/3は9:00～17:30。",
+    "closed": "2026/12/29～2027/1/3はJR浜田駅1階特産品販売所に切替",
     "condition": "公式情報を確認",
     "stock": "こちらからご確認ください",
     "status": "配布中",
@@ -77266,7 +77603,7 @@
     "issuedOn": "2018/08/11",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "32-浜田市-a001-003"
     ],
@@ -77295,13 +77632,13 @@
         "url": "https://www.city.hamada.shimane.jp/www/contents/1552525586705/index.html",
         "distributionCalendar": {
           "days": "毎日",
-          "closedMonthDays": [
-            "12-29",
-            "12-30",
-            "12-31",
-            "01-01",
-            "01-02",
-            "01-03"
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
           ]
         }
       },
@@ -77316,376 +77653,14 @@
         "id": "place-32-202-a-01-yearend-a",
         "name": "浜田市観光協会特産品販売所（JR浜田駅1階）",
         "address": "島根県浜田市浅井町777-1（JR浜田駅）",
-        "days": "年末年始（12-29、01-02、01-03）",
+        "days": "2026/12/29",
         "hours": "9:00～18:00",
         "closed": "",
         "url": "https://www.city.hamada.shimane.jp/www/contents/1552525586705/index.html",
         "distributionCalendar": {
           "days": "毎日",
-          "closedMonthDays": [
-            "01-01",
-            "01-04",
-            "01-05",
-            "01-06",
-            "01-07",
-            "01-08",
-            "01-09",
-            "01-10",
-            "01-11",
-            "01-12",
-            "01-13",
-            "01-14",
-            "01-15",
-            "01-16",
-            "01-17",
-            "01-18",
-            "01-19",
-            "01-20",
-            "01-21",
-            "01-22",
-            "01-23",
-            "01-24",
-            "01-25",
-            "01-26",
-            "01-27",
-            "01-28",
-            "01-29",
-            "01-30",
-            "01-31",
-            "02-01",
-            "02-02",
-            "02-03",
-            "02-04",
-            "02-05",
-            "02-06",
-            "02-07",
-            "02-08",
-            "02-09",
-            "02-10",
-            "02-11",
-            "02-12",
-            "02-13",
-            "02-14",
-            "02-15",
-            "02-16",
-            "02-17",
-            "02-18",
-            "02-19",
-            "02-20",
-            "02-21",
-            "02-22",
-            "02-23",
-            "02-24",
-            "02-25",
-            "02-26",
-            "02-27",
-            "02-28",
-            "02-29",
-            "03-01",
-            "03-02",
-            "03-03",
-            "03-04",
-            "03-05",
-            "03-06",
-            "03-07",
-            "03-08",
-            "03-09",
-            "03-10",
-            "03-11",
-            "03-12",
-            "03-13",
-            "03-14",
-            "03-15",
-            "03-16",
-            "03-17",
-            "03-18",
-            "03-19",
-            "03-20",
-            "03-21",
-            "03-22",
-            "03-23",
-            "03-24",
-            "03-25",
-            "03-26",
-            "03-27",
-            "03-28",
-            "03-29",
-            "03-30",
-            "03-31",
-            "04-01",
-            "04-02",
-            "04-03",
-            "04-04",
-            "04-05",
-            "04-06",
-            "04-07",
-            "04-08",
-            "04-09",
-            "04-10",
-            "04-11",
-            "04-12",
-            "04-13",
-            "04-14",
-            "04-15",
-            "04-16",
-            "04-17",
-            "04-18",
-            "04-19",
-            "04-20",
-            "04-21",
-            "04-22",
-            "04-23",
-            "04-24",
-            "04-25",
-            "04-26",
-            "04-27",
-            "04-28",
-            "04-29",
-            "04-30",
-            "05-01",
-            "05-02",
-            "05-03",
-            "05-04",
-            "05-05",
-            "05-06",
-            "05-07",
-            "05-08",
-            "05-09",
-            "05-10",
-            "05-11",
-            "05-12",
-            "05-13",
-            "05-14",
-            "05-15",
-            "05-16",
-            "05-17",
-            "05-18",
-            "05-19",
-            "05-20",
-            "05-21",
-            "05-22",
-            "05-23",
-            "05-24",
-            "05-25",
-            "05-26",
-            "05-27",
-            "05-28",
-            "05-29",
-            "05-30",
-            "05-31",
-            "06-01",
-            "06-02",
-            "06-03",
-            "06-04",
-            "06-05",
-            "06-06",
-            "06-07",
-            "06-08",
-            "06-09",
-            "06-10",
-            "06-11",
-            "06-12",
-            "06-13",
-            "06-14",
-            "06-15",
-            "06-16",
-            "06-17",
-            "06-18",
-            "06-19",
-            "06-20",
-            "06-21",
-            "06-22",
-            "06-23",
-            "06-24",
-            "06-25",
-            "06-26",
-            "06-27",
-            "06-28",
-            "06-29",
-            "06-30",
-            "07-01",
-            "07-02",
-            "07-03",
-            "07-04",
-            "07-05",
-            "07-06",
-            "07-07",
-            "07-08",
-            "07-09",
-            "07-10",
-            "07-11",
-            "07-12",
-            "07-13",
-            "07-14",
-            "07-15",
-            "07-16",
-            "07-17",
-            "07-18",
-            "07-19",
-            "07-20",
-            "07-21",
-            "07-22",
-            "07-23",
-            "07-24",
-            "07-25",
-            "07-26",
-            "07-27",
-            "07-28",
-            "07-29",
-            "07-30",
-            "07-31",
-            "08-01",
-            "08-02",
-            "08-03",
-            "08-04",
-            "08-05",
-            "08-06",
-            "08-07",
-            "08-08",
-            "08-09",
-            "08-10",
-            "08-11",
-            "08-12",
-            "08-13",
-            "08-14",
-            "08-15",
-            "08-16",
-            "08-17",
-            "08-18",
-            "08-19",
-            "08-20",
-            "08-21",
-            "08-22",
-            "08-23",
-            "08-24",
-            "08-25",
-            "08-26",
-            "08-27",
-            "08-28",
-            "08-29",
-            "08-30",
-            "08-31",
-            "09-01",
-            "09-02",
-            "09-03",
-            "09-04",
-            "09-05",
-            "09-06",
-            "09-07",
-            "09-08",
-            "09-09",
-            "09-10",
-            "09-11",
-            "09-12",
-            "09-13",
-            "09-14",
-            "09-15",
-            "09-16",
-            "09-17",
-            "09-18",
-            "09-19",
-            "09-20",
-            "09-21",
-            "09-22",
-            "09-23",
-            "09-24",
-            "09-25",
-            "09-26",
-            "09-27",
-            "09-28",
-            "09-29",
-            "09-30",
-            "10-01",
-            "10-02",
-            "10-03",
-            "10-04",
-            "10-05",
-            "10-06",
-            "10-07",
-            "10-08",
-            "10-09",
-            "10-10",
-            "10-11",
-            "10-12",
-            "10-13",
-            "10-14",
-            "10-15",
-            "10-16",
-            "10-17",
-            "10-18",
-            "10-19",
-            "10-20",
-            "10-21",
-            "10-22",
-            "10-23",
-            "10-24",
-            "10-25",
-            "10-26",
-            "10-27",
-            "10-28",
-            "10-29",
-            "10-30",
-            "10-31",
-            "11-01",
-            "11-02",
-            "11-03",
-            "11-04",
-            "11-05",
-            "11-06",
-            "11-07",
-            "11-08",
-            "11-09",
-            "11-10",
-            "11-11",
-            "11-12",
-            "11-13",
-            "11-14",
-            "11-15",
-            "11-16",
-            "11-17",
-            "11-18",
-            "11-19",
-            "11-20",
-            "11-21",
-            "11-22",
-            "11-23",
-            "11-24",
-            "11-25",
-            "11-26",
-            "11-27",
-            "11-28",
-            "11-29",
-            "11-30",
-            "12-01",
-            "12-02",
-            "12-03",
-            "12-04",
-            "12-05",
-            "12-06",
-            "12-07",
-            "12-08",
-            "12-09",
-            "12-10",
-            "12-11",
-            "12-12",
-            "12-13",
-            "12-14",
-            "12-15",
-            "12-16",
-            "12-17",
-            "12-18",
-            "12-19",
-            "12-20",
-            "12-21",
-            "12-22",
-            "12-23",
-            "12-24",
-            "12-25",
-            "12-26",
-            "12-27",
-            "12-28",
-            "12-30",
-            "12-31"
+          "onlyDates": [
+            "2026-12-29"
           ]
         }
       },
@@ -77700,377 +77675,16 @@
         "id": "place-32-202-a-01-yearend-b",
         "name": "浜田市観光協会特産品販売所（JR浜田駅1階）",
         "address": "島根県浜田市浅井町777-1（JR浜田駅）",
-        "days": "年末年始（12-30、12-31）",
+        "days": "2026/12/30、12/31、2027/1/2",
         "hours": "9:00～17:00",
         "closed": "",
         "url": "https://www.city.hamada.shimane.jp/www/contents/1552525586705/index.html",
         "distributionCalendar": {
           "days": "毎日",
-          "closedMonthDays": [
-            "01-01",
-            "01-02",
-            "01-03",
-            "01-04",
-            "01-05",
-            "01-06",
-            "01-07",
-            "01-08",
-            "01-09",
-            "01-10",
-            "01-11",
-            "01-12",
-            "01-13",
-            "01-14",
-            "01-15",
-            "01-16",
-            "01-17",
-            "01-18",
-            "01-19",
-            "01-20",
-            "01-21",
-            "01-22",
-            "01-23",
-            "01-24",
-            "01-25",
-            "01-26",
-            "01-27",
-            "01-28",
-            "01-29",
-            "01-30",
-            "01-31",
-            "02-01",
-            "02-02",
-            "02-03",
-            "02-04",
-            "02-05",
-            "02-06",
-            "02-07",
-            "02-08",
-            "02-09",
-            "02-10",
-            "02-11",
-            "02-12",
-            "02-13",
-            "02-14",
-            "02-15",
-            "02-16",
-            "02-17",
-            "02-18",
-            "02-19",
-            "02-20",
-            "02-21",
-            "02-22",
-            "02-23",
-            "02-24",
-            "02-25",
-            "02-26",
-            "02-27",
-            "02-28",
-            "02-29",
-            "03-01",
-            "03-02",
-            "03-03",
-            "03-04",
-            "03-05",
-            "03-06",
-            "03-07",
-            "03-08",
-            "03-09",
-            "03-10",
-            "03-11",
-            "03-12",
-            "03-13",
-            "03-14",
-            "03-15",
-            "03-16",
-            "03-17",
-            "03-18",
-            "03-19",
-            "03-20",
-            "03-21",
-            "03-22",
-            "03-23",
-            "03-24",
-            "03-25",
-            "03-26",
-            "03-27",
-            "03-28",
-            "03-29",
-            "03-30",
-            "03-31",
-            "04-01",
-            "04-02",
-            "04-03",
-            "04-04",
-            "04-05",
-            "04-06",
-            "04-07",
-            "04-08",
-            "04-09",
-            "04-10",
-            "04-11",
-            "04-12",
-            "04-13",
-            "04-14",
-            "04-15",
-            "04-16",
-            "04-17",
-            "04-18",
-            "04-19",
-            "04-20",
-            "04-21",
-            "04-22",
-            "04-23",
-            "04-24",
-            "04-25",
-            "04-26",
-            "04-27",
-            "04-28",
-            "04-29",
-            "04-30",
-            "05-01",
-            "05-02",
-            "05-03",
-            "05-04",
-            "05-05",
-            "05-06",
-            "05-07",
-            "05-08",
-            "05-09",
-            "05-10",
-            "05-11",
-            "05-12",
-            "05-13",
-            "05-14",
-            "05-15",
-            "05-16",
-            "05-17",
-            "05-18",
-            "05-19",
-            "05-20",
-            "05-21",
-            "05-22",
-            "05-23",
-            "05-24",
-            "05-25",
-            "05-26",
-            "05-27",
-            "05-28",
-            "05-29",
-            "05-30",
-            "05-31",
-            "06-01",
-            "06-02",
-            "06-03",
-            "06-04",
-            "06-05",
-            "06-06",
-            "06-07",
-            "06-08",
-            "06-09",
-            "06-10",
-            "06-11",
-            "06-12",
-            "06-13",
-            "06-14",
-            "06-15",
-            "06-16",
-            "06-17",
-            "06-18",
-            "06-19",
-            "06-20",
-            "06-21",
-            "06-22",
-            "06-23",
-            "06-24",
-            "06-25",
-            "06-26",
-            "06-27",
-            "06-28",
-            "06-29",
-            "06-30",
-            "07-01",
-            "07-02",
-            "07-03",
-            "07-04",
-            "07-05",
-            "07-06",
-            "07-07",
-            "07-08",
-            "07-09",
-            "07-10",
-            "07-11",
-            "07-12",
-            "07-13",
-            "07-14",
-            "07-15",
-            "07-16",
-            "07-17",
-            "07-18",
-            "07-19",
-            "07-20",
-            "07-21",
-            "07-22",
-            "07-23",
-            "07-24",
-            "07-25",
-            "07-26",
-            "07-27",
-            "07-28",
-            "07-29",
-            "07-30",
-            "07-31",
-            "08-01",
-            "08-02",
-            "08-03",
-            "08-04",
-            "08-05",
-            "08-06",
-            "08-07",
-            "08-08",
-            "08-09",
-            "08-10",
-            "08-11",
-            "08-12",
-            "08-13",
-            "08-14",
-            "08-15",
-            "08-16",
-            "08-17",
-            "08-18",
-            "08-19",
-            "08-20",
-            "08-21",
-            "08-22",
-            "08-23",
-            "08-24",
-            "08-25",
-            "08-26",
-            "08-27",
-            "08-28",
-            "08-29",
-            "08-30",
-            "08-31",
-            "09-01",
-            "09-02",
-            "09-03",
-            "09-04",
-            "09-05",
-            "09-06",
-            "09-07",
-            "09-08",
-            "09-09",
-            "09-10",
-            "09-11",
-            "09-12",
-            "09-13",
-            "09-14",
-            "09-15",
-            "09-16",
-            "09-17",
-            "09-18",
-            "09-19",
-            "09-20",
-            "09-21",
-            "09-22",
-            "09-23",
-            "09-24",
-            "09-25",
-            "09-26",
-            "09-27",
-            "09-28",
-            "09-29",
-            "09-30",
-            "10-01",
-            "10-02",
-            "10-03",
-            "10-04",
-            "10-05",
-            "10-06",
-            "10-07",
-            "10-08",
-            "10-09",
-            "10-10",
-            "10-11",
-            "10-12",
-            "10-13",
-            "10-14",
-            "10-15",
-            "10-16",
-            "10-17",
-            "10-18",
-            "10-19",
-            "10-20",
-            "10-21",
-            "10-22",
-            "10-23",
-            "10-24",
-            "10-25",
-            "10-26",
-            "10-27",
-            "10-28",
-            "10-29",
-            "10-30",
-            "10-31",
-            "11-01",
-            "11-02",
-            "11-03",
-            "11-04",
-            "11-05",
-            "11-06",
-            "11-07",
-            "11-08",
-            "11-09",
-            "11-10",
-            "11-11",
-            "11-12",
-            "11-13",
-            "11-14",
-            "11-15",
-            "11-16",
-            "11-17",
-            "11-18",
-            "11-19",
-            "11-20",
-            "11-21",
-            "11-22",
-            "11-23",
-            "11-24",
-            "11-25",
-            "11-26",
-            "11-27",
-            "11-28",
-            "11-29",
-            "11-30",
-            "12-01",
-            "12-02",
-            "12-03",
-            "12-04",
-            "12-05",
-            "12-06",
-            "12-07",
-            "12-08",
-            "12-09",
-            "12-10",
-            "12-11",
-            "12-12",
-            "12-13",
-            "12-14",
-            "12-15",
-            "12-16",
-            "12-17",
-            "12-18",
-            "12-19",
-            "12-20",
-            "12-21",
-            "12-22",
-            "12-23",
-            "12-24",
-            "12-25",
-            "12-26",
-            "12-27",
-            "12-28",
-            "12-29"
+          "onlyDates": [
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-02"
           ]
         }
       },
@@ -78085,378 +77699,36 @@
         "id": "place-32-202-a-01-yearend-c",
         "name": "浜田市観光協会特産品販売所（JR浜田駅1階）",
         "address": "島根県浜田市浅井町777-1（JR浜田駅）",
-        "days": "年末年始（01-01）",
+        "days": "2027/1/1",
         "hours": "12:00～17:00",
         "closed": "",
         "url": "https://www.city.hamada.shimane.jp/www/contents/1552525586705/index.html",
         "distributionCalendar": {
           "days": "毎日",
-          "closedMonthDays": [
-            "01-02",
-            "01-03",
-            "01-04",
-            "01-05",
-            "01-06",
-            "01-07",
-            "01-08",
-            "01-09",
-            "01-10",
-            "01-11",
-            "01-12",
-            "01-13",
-            "01-14",
-            "01-15",
-            "01-16",
-            "01-17",
-            "01-18",
-            "01-19",
-            "01-20",
-            "01-21",
-            "01-22",
-            "01-23",
-            "01-24",
-            "01-25",
-            "01-26",
-            "01-27",
-            "01-28",
-            "01-29",
-            "01-30",
-            "01-31",
-            "02-01",
-            "02-02",
-            "02-03",
-            "02-04",
-            "02-05",
-            "02-06",
-            "02-07",
-            "02-08",
-            "02-09",
-            "02-10",
-            "02-11",
-            "02-12",
-            "02-13",
-            "02-14",
-            "02-15",
-            "02-16",
-            "02-17",
-            "02-18",
-            "02-19",
-            "02-20",
-            "02-21",
-            "02-22",
-            "02-23",
-            "02-24",
-            "02-25",
-            "02-26",
-            "02-27",
-            "02-28",
-            "02-29",
-            "03-01",
-            "03-02",
-            "03-03",
-            "03-04",
-            "03-05",
-            "03-06",
-            "03-07",
-            "03-08",
-            "03-09",
-            "03-10",
-            "03-11",
-            "03-12",
-            "03-13",
-            "03-14",
-            "03-15",
-            "03-16",
-            "03-17",
-            "03-18",
-            "03-19",
-            "03-20",
-            "03-21",
-            "03-22",
-            "03-23",
-            "03-24",
-            "03-25",
-            "03-26",
-            "03-27",
-            "03-28",
-            "03-29",
-            "03-30",
-            "03-31",
-            "04-01",
-            "04-02",
-            "04-03",
-            "04-04",
-            "04-05",
-            "04-06",
-            "04-07",
-            "04-08",
-            "04-09",
-            "04-10",
-            "04-11",
-            "04-12",
-            "04-13",
-            "04-14",
-            "04-15",
-            "04-16",
-            "04-17",
-            "04-18",
-            "04-19",
-            "04-20",
-            "04-21",
-            "04-22",
-            "04-23",
-            "04-24",
-            "04-25",
-            "04-26",
-            "04-27",
-            "04-28",
-            "04-29",
-            "04-30",
-            "05-01",
-            "05-02",
-            "05-03",
-            "05-04",
-            "05-05",
-            "05-06",
-            "05-07",
-            "05-08",
-            "05-09",
-            "05-10",
-            "05-11",
-            "05-12",
-            "05-13",
-            "05-14",
-            "05-15",
-            "05-16",
-            "05-17",
-            "05-18",
-            "05-19",
-            "05-20",
-            "05-21",
-            "05-22",
-            "05-23",
-            "05-24",
-            "05-25",
-            "05-26",
-            "05-27",
-            "05-28",
-            "05-29",
-            "05-30",
-            "05-31",
-            "06-01",
-            "06-02",
-            "06-03",
-            "06-04",
-            "06-05",
-            "06-06",
-            "06-07",
-            "06-08",
-            "06-09",
-            "06-10",
-            "06-11",
-            "06-12",
-            "06-13",
-            "06-14",
-            "06-15",
-            "06-16",
-            "06-17",
-            "06-18",
-            "06-19",
-            "06-20",
-            "06-21",
-            "06-22",
-            "06-23",
-            "06-24",
-            "06-25",
-            "06-26",
-            "06-27",
-            "06-28",
-            "06-29",
-            "06-30",
-            "07-01",
-            "07-02",
-            "07-03",
-            "07-04",
-            "07-05",
-            "07-06",
-            "07-07",
-            "07-08",
-            "07-09",
-            "07-10",
-            "07-11",
-            "07-12",
-            "07-13",
-            "07-14",
-            "07-15",
-            "07-16",
-            "07-17",
-            "07-18",
-            "07-19",
-            "07-20",
-            "07-21",
-            "07-22",
-            "07-23",
-            "07-24",
-            "07-25",
-            "07-26",
-            "07-27",
-            "07-28",
-            "07-29",
-            "07-30",
-            "07-31",
-            "08-01",
-            "08-02",
-            "08-03",
-            "08-04",
-            "08-05",
-            "08-06",
-            "08-07",
-            "08-08",
-            "08-09",
-            "08-10",
-            "08-11",
-            "08-12",
-            "08-13",
-            "08-14",
-            "08-15",
-            "08-16",
-            "08-17",
-            "08-18",
-            "08-19",
-            "08-20",
-            "08-21",
-            "08-22",
-            "08-23",
-            "08-24",
-            "08-25",
-            "08-26",
-            "08-27",
-            "08-28",
-            "08-29",
-            "08-30",
-            "08-31",
-            "09-01",
-            "09-02",
-            "09-03",
-            "09-04",
-            "09-05",
-            "09-06",
-            "09-07",
-            "09-08",
-            "09-09",
-            "09-10",
-            "09-11",
-            "09-12",
-            "09-13",
-            "09-14",
-            "09-15",
-            "09-16",
-            "09-17",
-            "09-18",
-            "09-19",
-            "09-20",
-            "09-21",
-            "09-22",
-            "09-23",
-            "09-24",
-            "09-25",
-            "09-26",
-            "09-27",
-            "09-28",
-            "09-29",
-            "09-30",
-            "10-01",
-            "10-02",
-            "10-03",
-            "10-04",
-            "10-05",
-            "10-06",
-            "10-07",
-            "10-08",
-            "10-09",
-            "10-10",
-            "10-11",
-            "10-12",
-            "10-13",
-            "10-14",
-            "10-15",
-            "10-16",
-            "10-17",
-            "10-18",
-            "10-19",
-            "10-20",
-            "10-21",
-            "10-22",
-            "10-23",
-            "10-24",
-            "10-25",
-            "10-26",
-            "10-27",
-            "10-28",
-            "10-29",
-            "10-30",
-            "10-31",
-            "11-01",
-            "11-02",
-            "11-03",
-            "11-04",
-            "11-05",
-            "11-06",
-            "11-07",
-            "11-08",
-            "11-09",
-            "11-10",
-            "11-11",
-            "11-12",
-            "11-13",
-            "11-14",
-            "11-15",
-            "11-16",
-            "11-17",
-            "11-18",
-            "11-19",
-            "11-20",
-            "11-21",
-            "11-22",
-            "11-23",
-            "11-24",
-            "11-25",
-            "11-26",
-            "11-27",
-            "11-28",
-            "11-29",
-            "11-30",
-            "12-01",
-            "12-02",
-            "12-03",
-            "12-04",
-            "12-05",
-            "12-06",
-            "12-07",
-            "12-08",
-            "12-09",
-            "12-10",
-            "12-11",
-            "12-12",
-            "12-13",
-            "12-14",
-            "12-15",
-            "12-16",
-            "12-17",
-            "12-18",
-            "12-19",
-            "12-20",
-            "12-21",
-            "12-22",
-            "12-23",
-            "12-24",
-            "12-25",
-            "12-26",
-            "12-27",
-            "12-28",
-            "12-29",
-            "12-30",
-            "12-31"
+          "onlyDates": [
+            "2027-01-01"
+          ]
+        }
+      },
+      {
+        "lat": 34.903252,
+        "lng": 132.087799,
+        "plusCode": "8Q6JW33Q+84",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "島根県浜田市浅井町777-35",
+        "geocodeTitle": "島根県浜田市浅井町７７７番地",
+        "geocodedAt": "2026-07-05",
+        "id": "place-32-202-a-01-yearend-jan03",
+        "name": "浜田市観光協会特産品販売所（JR浜田駅1階）",
+        "address": "島根県浜田市浅井町777-1（JR浜田駅）",
+        "days": "2027/1/3",
+        "hours": "9:00～17:30",
+        "closed": "",
+        "url": "https://www.city.hamada.shimane.jp/www/contents/1552525586705/index.html",
+        "distributionCalendar": {
+          "days": "毎日",
+          "onlyDates": [
+            "2027-01-03"
           ]
         }
       }
@@ -79087,21 +78359,21 @@
     "lng": 134.00493,
     "hours": "【4～9月】9:00～18:00\n【1/2、1/3】10:00～16:00\n【10～翌年3月】9:00～17:00\nただし、12/29～1/1はお休みです",
     "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "0868-22-3310までお問い合わせください\n※現在、配布を一時中止しています",
-    "status": "休止中",
+    "condition": "津山観光センターに来訪前確認（0868-22-3310）。旧休止の解消・現物在庫は未確認。",
+    "stock": "配布状況要確認。GKPの現行一覧では休止注記なし（2026-12-26確認）。市の在庫有は2026-06-16時点で、その後の再開・当日在庫は未確認。",
+    "status": "要確認",
     "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/33-203-A-01.jpg",
     "series": "第11弾",
     "issuedOn": "2019/12/14",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "33-津山市-007"
     ],
     "facilityUrl": "http://www.tsuyamakan.jp/",
-    "stockUrl": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
+    "stockUrl": "https://www.city.tsuyama.lg.jp/article?articleId=65b398f8f6ce953f748cccae",
     "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
     "geocodeQuery": "津山市山下97-1",
     "geocodeTitle": "岡山県津山市山下９７番地",
@@ -79213,8 +78485,8 @@
     "address": "岡山県新見市西方472-10",
     "lat": 34.987667,
     "lng": 133.45676,
-    "hours": "【新見市観光協会】9:00～17:00（水曜日、祝日の場合は翌平日、年末年始を除く）\n【JR新見駅】水曜日9:00～17:00（年末年始の水曜日を含む）。観光協会の休業日すべてにJRで配布する案内ではありません。",
-    "closed": "観光協会は水曜日（祝日の場合は翌平日）・年末年始休。JRは水曜日のみ。祝日の水曜日については市案内の①定休日の場合という条件と曜日指定が重なるため来訪前確認。",
+    "hours": "【新見市観光協会】通常9:00～17:00。2026/12/29と2027/1/3は施設が10:00～15:00の短縮営業（カード受取は要確認）、2026/12/30～2027/1/2は休業。1/4から通常営業。【JR新見駅】水曜日のみ9:00～17:00（年末年始の水曜日を含む）。",
+    "closed": "観光協会は水曜日（祝日の場合は翌平日）・今季2026/12/30～2027/1/2休業。JRは水曜日のみ。祝日の水曜日は来訪前要確認。",
     "condition": "公式情報を確認",
     "stock": "在庫あり（新見市公式、2026-12-14確認）",
     "status": "配布中",
@@ -79224,7 +78496,7 @@
     "issuedOn": "2021/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-a89bcb9a94",
@@ -79252,13 +78524,19 @@
             "2027-11-03"
           ],
           "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
             "2027-05-06",
             "2027-08-12",
             "2027-11-04"
           ]
         },
         "endsOn": "2027-12-31",
-        "availabilityNote": "市カード別案内に基づく水曜祝日の翌平日振替。年末年始の具体休業日は未公表のため来訪前に観光協会へ確認。2028年以降の祝日暦は再確認。"
+        "availabilityNote": "観光案内所は2026/12/29・2027/1/3に10:00～15:00で短縮営業するが、町のカード案内は年末年始を除くためカード配布は要確認。2026/12/30～2027/1/2休業。"
       },
       {
         "id": "place-13eac33410",
@@ -79675,7 +78953,7 @@
     "issuedOn": "2023/01/28",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "33-里庄町-018"
     ],
@@ -79684,7 +78962,10 @@
     "geocodeQuery": "岡山県浅口郡里庄町大字里見2392番地",
     "geocodeTitle": "つばきの丘運動公園 管理棟（町カード別案内・町施設案内・同名住所Places施設代表点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q6MGH97+99"
+    "plusCode": "8Q6MGH97+99",
+    "officialDesignNames": [
+      "里ちゃん"
+    ]
   },
   {
     "id": "33-461-a-01",
@@ -81441,7 +80722,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "34-熊野町-023"
     ],
@@ -81451,7 +80732,10 @@
     "geocodeQuery": "広島県安芸郡熊野町出来庭十丁目6番24号",
     "geocodeTitle": "熊野町観光案内所「筆の駅」（町カード別地図・運営者URL一致のGoogle Places施設代表点・手動補正）",
     "geocodedAt": "2026-11-01",
-    "plusCode": "8Q6J8HM8+48"
+    "plusCode": "8Q6J8HM8+48",
+    "officialDesignNames": [
+      "ご当地お好み焼きマンホール"
+    ]
   },
   {
     "id": "34-309-a-01",
@@ -88475,7 +87759,7 @@
     "lng": 130.53154,
     "hours": "9:00～17:00（2026/10/1～12/29の臨時配布先）",
     "closed": "年中無休（臨時配布期間中）",
-    "condition": "臨時配布は2026年12月29日まで。通常配布先は太宰府館。12月30日以降の開館・年末年始の配布は市公式案内で要確認。",
+    "condition": "臨時配布は2026年12月29日まで。通常配布先は太宰府館。12月30日以降の開館・年末年始の配布は市公式案内で要確認。 太宰府館は市公式12/24告知で12/30 10時に施設再開予定。ただしカード単独の再開・年末年始取扱いは未確定のため、12/30以降の配布ピンは確認まで表示しません（2026-12-26確認）。",
     "stock": "十分な在庫があります（市公式2026-12-21更新、2026-12-23確認）",
     "status": "配布中",
     "sourceUrl": "https://www.city.dazaifu.lg.jp/soshiki/22/22649.html",
@@ -88484,7 +87768,7 @@
     "issuedOn": "2023/04/28",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "40-太宰府市-c001-020"
     ],
@@ -90172,22 +89456,22 @@
     "lng": 129.898122,
     "hours": "9：00～17：00\nただし、12月29日～1月3日、天変地異その他事由による休館日はお休みです",
     "closed": "要確認",
-    "condition": "公式情報を確認",
-    "stock": "有田観光協会公式「RX-78-2 ガンダム」在庫終了（2026-11-11確認）。増刷検討中",
-    "status": "休止中",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=41#mhcard_result",
+    "condition": "来訪者1人1枚。在席していない方の分は不可。なくなり次第終了。",
+    "stock": "有田観光協会公式：2026年12月25日、有田館1階で在庫追加により配布再開。なくなり次第終了。",
+    "status": "配布中",
+    "sourceUrl": "https://www.arita.jp/news/pickup/6054.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/41-401-A-01.jpg",
     "series": "第22弾",
     "issuedOn": "2024/04/26",
-    "sourceType": "gkp_prefecture_page",
+    "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-11-11",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "41-有田町-008"
     ],
     "facilityUrl": "https://www.arita.jp/",
     "stockUrl": "https://www.arita.jp/news/pickup/6054.html",
-    "conditionUrl": "https://www.gk-p.jp/mhcard/?pref=41#mhcard_result",
+    "conditionUrl": "https://www.arita.jp/news/pickup/6054.html",
     "geocodeQuery": "佐賀県西松浦郡有田町幸平1-1-1",
     "geocodeTitle": "有田館（有田観光協会・運営者施設マーカー照合・手動補正）",
     "geocodedAt": "2026-11-02",
@@ -93313,9 +92597,9 @@
     "address": "熊本県熊本市中央区水前寺6-2-45",
     "lat": 32.78795,
     "lng": 130.73932,
-    "hours": "平日8:30～17:15。土日祝・夜間は1階時間外業務窓口（時間帯の詳細は局に確認）",
-    "closed": "要確認",
-    "condition": "土日祝・夜間は同じ上下水道局の1階時間外業務窓口で配布。 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。",
+    "hours": "平日8:30～17:15。土日祝・夜間・年末年始は1階時間外業務窓口（時間帯の詳細は局に確認）",
+    "closed": "2026～27年の年末年始の配布休止日なし（1階時間外業務窓口）",
+    "condition": "土日祝・夜間は1階時間外業務窓口。2026～27年の年末年始も同窓口で配布し、配布休止日なし。時間帯は局（096-381-4330）に確認。",
     "stock": "在庫○（熊本市上下水道局配布場所一覧、2026-12-14確認）",
     "status": "配布中",
     "sourceUrl": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
@@ -93324,7 +92608,7 @@
     "issuedOn": "2017/08/01",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-a001-001"
     ],
@@ -93342,7 +92626,7 @@
         "address": "熊本県熊本市中央区水前寺6-2-45",
         "days": "平日",
         "hours": "8:30～17:15",
-        "closed": "年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。",
+        "closed": "土日祝・年末年始は1階時間外業務窓口へ",
         "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.78795,
         "lng": 130.73932,
@@ -93354,15 +92638,15 @@
         "distributionCalendar": {
           "days": "平日"
         },
-        "availabilityNote": "年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。"
+        "availabilityNote": "平日通常窓口。年末年始は局の案内に従い1階時間外業務窓口へ。"
       },
       {
         "id": "audit-20261214-43-100-a-01-1",
         "name": "熊本市上下水道局1階 時間外業務窓口",
         "address": "熊本県熊本市中央区水前寺6-2-45",
-        "days": "土日祝日",
-        "hours": "土日祝・夜間の時間帯は局へ要確認",
-        "closed": "年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。",
+        "days": "土日祝・夜間、2026～27年の年末年始",
+        "hours": "時間帯の詳細は局（096-381-4330）へ要確認",
+        "closed": "2026～27年の年末年始の配布休止日なし",
         "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.78795,
         "lng": 130.73932,
@@ -93374,7 +92658,7 @@
         "distributionCalendar": {
           "days": "土日祝日"
         },
-        "availabilityNote": "年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。"
+        "availabilityNote": "年末年始も配布休止日なし（2026年12月25日局公式）。年末年始枠の厳密な切替日・時間外の具体時刻は局へ確認。"
       }
     ]
   },
@@ -93387,8 +92671,8 @@
     "address": "熊本県熊本市北区八景水谷1丁目11-1",
     "lat": 32.846066,
     "lng": 130.722015,
-    "hours": "9:00～17:00\nただし、月曜日（祝日の場合は翌日）はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～17:00\nただし、月曜日（祝日の場合は翌日）はお休みです。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "在庫○（熊本市上下水道局の公開配布一覧、2026-12-17確認。残数保証なし）",
     "status": "配布中",
@@ -93398,7 +92682,7 @@
     "issuedOn": "2019/08/07",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-b001-002"
     ],
@@ -93408,7 +92692,38 @@
     "geocodeQuery": "熊本県熊本市北区八景水谷1丁目11-1",
     "geocodeTitle": "熊本県熊本市北区八景水谷一丁目１１番１号",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GRPWC+CR"
+    "plusCode": "8Q4GRPWC+CR",
+    "distributionPlaces": [
+      {
+        "lat": 32.846066,
+        "lng": 130.722015,
+        "plusCode": "8Q4GRPWC+CR",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市北区八景水谷1丁目11-1",
+        "geocodeTitle": "熊本県熊本市北区八景水谷一丁目１１番１号",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-b-01-regular",
+        "name": "熊本市水の科学館",
+        "address": "熊本県熊本市北区八景水谷1丁目11-1",
+        "days": "開館日",
+        "hours": "9:00～17:00",
+        "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-c-01",
@@ -93419,8 +92734,8 @@
     "address": "熊本県熊本市東区平山町2972番地",
     "lat": 32.83923,
     "lng": 130.80229,
-    "hours": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認",
-    "closed": "火曜日（市カード別配布一覧。施設の臨時休止情報も確認）",
+    "hours": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "火曜日（市カード別配布一覧。施設の臨時休止情報も確認）。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "在庫あり（熊本市上下水道局の配布一覧、2026-10-15確認）",
     "status": "配布中",
@@ -93430,7 +92745,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-c001-003"
     ],
@@ -93440,7 +92755,36 @@
     "geocodeQuery": "熊本県熊本市東区平山町2972番地",
     "geocodeTitle": "パークドーム熊本（市C001/G001配布表・運営者アクセス・同名住所電話公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GRRQ2+MW"
+    "plusCode": "8Q4GRRQ2+MW",
+    "distributionPlaces": [
+      {
+        "lat": 32.83923,
+        "lng": 130.80229,
+        "plusCode": "8Q4GRRQ2+MW",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市東区平山町2972番地",
+        "geocodeTitle": "パークドーム熊本（市C001/G001配布表・運営者アクセス・同名住所電話公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-c-01-regular",
+        "name": "パークドーム熊本 受付兼事務所",
+        "address": "熊本県熊本市東区平山町2972番地",
+        "days": "開館日",
+        "hours": "8:45～20:00",
+        "closed": "火曜日（市カード別配布一覧。施設の臨時休止情報も確認）。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-d-01",
@@ -93451,8 +92795,8 @@
     "address": "熊本県熊本市西区上熊本1丁目9番28号",
     "lat": 32.81434,
     "lng": 130.70152,
-    "hours": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです",
-    "closed": "要確認",
+    "hours": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "在庫あり（熊本市上下水道局の配布場所一覧で第24弾ヴォルターズ下水道版「○」。臨時休館・当日在庫は来訪前に要確認）",
     "status": "配布中",
@@ -93462,7 +92806,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-d001-004"
     ],
@@ -93472,7 +92816,36 @@
     "geocodeQuery": "熊本県熊本市西区上熊本1丁目9番28号",
     "geocodeTitle": "熊本県立総合体育館（市D001/H001配布表・運営者住所電話・同名完全住所電話公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GRP72+PJ"
+    "plusCode": "8Q4GRP72+PJ",
+    "distributionPlaces": [
+      {
+        "lat": 32.81434,
+        "lng": 130.70152,
+        "plusCode": "8Q4GRP72+PJ",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市西区上熊本1丁目9番28号",
+        "geocodeTitle": "熊本県立総合体育館（市D001/H001配布表・運営者住所電話・同名完全住所電話公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-d-01-regular",
+        "name": "熊本県立総合体育館 事務所",
+        "address": "熊本県熊本市西区上熊本1丁目9番28号",
+        "days": "開館日",
+        "hours": "8:45～20:00",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-e-01",
@@ -93483,8 +92856,8 @@
     "address": "熊本県熊本市中央区出水2-7-1",
     "lat": 32.785133,
     "lng": 130.73651,
-    "hours": "9：00～21：00\nただし、毎週月曜日（祝日の場合は翌平日）と年末年始（12/29～1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～21:00（月曜日休館、祝日の場合は翌平日）。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "配布中。施設の最新情報は各施設公式ページを確認（熊本市上下水道局、2026-08-23確認）",
     "status": "配布中",
@@ -93494,7 +92867,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-e001-005"
     ],
@@ -93504,7 +92877,38 @@
     "geocodeQuery": "熊本県熊本市中央区出水2-7-1",
     "geocodeTitle": "ナースパワーアリーナ（市カード別案内・運営者住所電話・同名公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-11-03",
-    "plusCode": "8Q4GQPPP+3J"
+    "plusCode": "8Q4GQPPP+3J",
+    "distributionPlaces": [
+      {
+        "lat": 32.785133,
+        "lng": 130.73651,
+        "plusCode": "8Q4GQPPP+3J",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市中央区出水2-7-1",
+        "geocodeTitle": "ナースパワーアリーナ（市カード別案内・運営者住所電話・同名公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-11-03",
+        "id": "audit-20261226-43-100-e-01-regular",
+        "name": "ナースパワーアリーナ（熊本市総合体育館・青年会館）受付",
+        "address": "熊本県熊本市中央区出水2-7-1",
+        "days": "開館日",
+        "hours": "9：00～21：00",
+        "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-f-01",
@@ -93515,8 +92919,8 @@
     "address": "熊本県熊本市東区石原2丁目9-1",
     "lat": 32.843204,
     "lng": 130.78902,
-    "hours": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00\nただし、年末年始（12/29〜1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "熊本市上下水道局の配布一覧で在庫○（2026-12-14確認）。土日はリブワーク藤崎台球場でも配布。来訪前に臨時休館・在庫を要確認",
     "status": "配布中",
@@ -93526,7 +92930,7 @@
     "issuedOn": "2024/12/20",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-e1eed7430c",
@@ -93534,8 +92938,8 @@
         "address": "熊本県熊本市東区石原2丁目9-1",
         "days": "平日・土日",
         "hours": "9:00～21:00",
-        "closed": "毎週火曜日(祝日の場合を除く)はお休みです",
-        "url": "https://www.kspa.or.jp/sougou/",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.843204,
         "lng": 130.78902,
         "plusCode": "8Q4GRQVQ+7J",
@@ -93958,8 +93362,8 @@
         "address": "熊本市中央区宮内4番1号",
         "days": "土日のみ",
         "hours": "9:00～17:00",
-        "closed": "年末年始（12/29〜1/3）はお休みです",
-        "url": "https://www.kspa.or.jp/huzisaki/",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.80675,
         "lng": 130.69807,
         "coordinateAccuracy": "address",
@@ -94361,6 +93765,14 @@
             "2027-12-29",
             "2027-12-30",
             "2027-12-31"
+          ],
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
           ]
         },
         "availabilityNote": "曜日・休館実日付は2027年まで照合。以降・臨時休館は施設公式で再確認。"
@@ -94386,8 +93798,8 @@
     "address": "熊本県熊本市東区平山町2972番地",
     "lat": 32.83923,
     "lng": 130.80229,
-    "hours": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認",
-    "closed": "火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。",
+    "hours": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "在庫あり（市上下水道局の配布表に○、2026-12-20閲覧）。当日在庫は要確認。",
     "status": "配布中",
@@ -94397,7 +93809,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-g001-007"
     ],
@@ -94407,7 +93819,36 @@
     "geocodeQuery": "熊本県熊本市東区平山町2972番地",
     "geocodeTitle": "パークドーム熊本（市C001/G001配布表・運営者アクセス・同名住所電話公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GRRQ2+MW"
+    "plusCode": "8Q4GRRQ2+MW",
+    "distributionPlaces": [
+      {
+        "lat": 32.83923,
+        "lng": 130.80229,
+        "plusCode": "8Q4GRRQ2+MW",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市東区平山町2972番地",
+        "geocodeTitle": "パークドーム熊本（市C001/G001配布表・運営者アクセス・同名住所電話公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-g-01-regular",
+        "name": "パークドーム熊本 受付兼事務所",
+        "address": "熊本県熊本市東区平山町2972番地",
+        "days": "開館日",
+        "hours": "8:45～20:00",
+        "closed": "火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-h-01",
@@ -94418,8 +93859,8 @@
     "address": "熊本県熊本市西区上熊本1丁目9番28号",
     "lat": 32.81434,
     "lng": 130.70152,
-    "hours": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです",
-    "closed": "要確認",
+    "hours": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "在庫○（熊本市上下水道局の公開配布一覧、2026-12-17確認。残数保証なし）",
     "status": "配布中",
@@ -94429,7 +93870,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-h001-008"
     ],
@@ -94439,7 +93880,36 @@
     "geocodeQuery": "熊本県熊本市西区上熊本1丁目9番28号",
     "geocodeTitle": "熊本県立総合体育館（市D001/H001配布表・運営者住所電話・同名完全住所電話公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GRP72+PJ"
+    "plusCode": "8Q4GRP72+PJ",
+    "distributionPlaces": [
+      {
+        "lat": 32.81434,
+        "lng": 130.70152,
+        "plusCode": "8Q4GRP72+PJ",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市西区上熊本1丁目9番28号",
+        "geocodeTitle": "熊本県立総合体育館（市D001/H001配布表・運営者住所電話・同名完全住所電話公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-h-01-regular",
+        "name": "熊本県立総合体育館 事務所",
+        "address": "熊本県熊本市西区上熊本1丁目9番28号",
+        "days": "開館日",
+        "hours": "8:45～20:00",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-i-01",
@@ -94450,8 +93920,8 @@
     "address": "熊本県熊本市中央区出水2-7-1",
     "lat": 32.785133,
     "lng": 130.73651,
-    "hours": "9：00～21：00\nただし、毎週月曜日（祝日の場合は翌平日）と年末年始（12/29～1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～21:00（月曜日休館、祝日の場合は翌平日）。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "配布中。施設の最新情報は各施設公式ページを確認（熊本市上下水道局、2026-08-23確認）",
     "status": "配布中",
@@ -94461,7 +93931,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-23",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-i001-009"
     ],
@@ -94471,7 +93941,38 @@
     "geocodeQuery": "熊本県熊本市中央区出水2-7-1",
     "geocodeTitle": "ナースパワーアリーナ（市カード別案内・運営者住所電話・同名公式URL Places施設点・手動補正）",
     "geocodedAt": "2026-11-03",
-    "plusCode": "8Q4GQPPP+3J"
+    "plusCode": "8Q4GQPPP+3J",
+    "distributionPlaces": [
+      {
+        "lat": 32.785133,
+        "lng": 130.73651,
+        "plusCode": "8Q4GQPPP+3J",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市中央区出水2-7-1",
+        "geocodeTitle": "ナースパワーアリーナ（市カード別案内・運営者住所電話・同名公式URL Places施設点・手動補正）",
+        "geocodedAt": "2026-11-03",
+        "id": "audit-20261226-43-100-i-01-regular",
+        "name": "ナースパワーアリーナ（熊本市総合体育館・青年会館）受付",
+        "address": "熊本県熊本市中央区出水2-7-1",
+        "days": "開館日",
+        "hours": "9：00～21：00",
+        "closed": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03",
+            "2027-01-04"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-j-01",
@@ -94482,8 +93983,8 @@
     "address": "熊本県熊本市東区石原2丁目9-1",
     "lat": 32.843204,
     "lng": 130.78902,
-    "hours": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00\nただし、年末年始（12/29〜1/3）はお休みです",
-    "closed": "要確認",
+    "hours": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "熊本市上下水道局の2026-11-09更新配布一覧では両配布先に在庫○。土日はリブワーク藤崎台球場でも配布案内あり（来訪前に臨時休館・在庫を要確認）",
     "status": "配布中",
@@ -94493,39 +93994,70 @@
     "issuedOn": "2025/04/25",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-11-10",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-e1eed7430c",
         "name": "【平日・土日】熊本県民総合運動公園 受付兼事務所",
         "address": "熊本県熊本市東区石原2丁目9-1",
-        "days": "",
+        "days": "火曜休館（祝日除く）",
         "hours": "9:00～21:00",
-        "closed": "毎週火曜日(祝日の場合を除く)はお休みです",
-        "url": "https://www.kspa.or.jp/sougou/",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.843204,
         "lng": 130.78902,
         "plusCode": "8Q4GRQVQ+7J",
         "coordinateAccuracy": "address",
         "geocodeQuery": "熊本県熊本市東区石原2丁目9-1",
         "geocodeTitle": "熊本県民総合運動公園 受付（市配布一覧・事業団アクセス・同名Places照合・手動補正）",
-        "geocodedAt": "2026-11-03"
+        "geocodedAt": "2026-11-03",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "excludedWeekdays": [
+            2
+          ],
+          "additionalDates": [
+            "2027-02-23",
+            "2027-05-04",
+            "2027-11-23"
+          ]
+        },
+        "endsOn": "2027-12-31"
       },
       {
         "id": "place-29b9c82d92",
         "name": "【土日】リブワーク藤崎台球場",
         "address": "熊本県熊本市中央区宮内4番1号",
-        "days": "",
+        "days": "土日",
         "hours": "9:00～17:00",
-        "closed": "年末年始（12/29〜1/3）はお休みです",
-        "url": "https://www.kspa.or.jp/huzisaki/",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
         "lat": 32.80675,
         "lng": 130.69807,
         "coordinateAccuracy": "address",
         "geocodeQuery": "熊本県熊本市中央区宮内4番1号",
         "geocodeTitle": "リブワーク藤崎台球場（市F001/J001配布一覧・同名同住所同電話運営URLのSerper Places施設代表点・手動補正）",
         "geocodedAt": "2026-11-10",
-        "plusCode": "8Q4GRM4X+M6"
+        "plusCode": "8Q4GRM4X+M6",
+        "distributionCalendar": {
+          "days": "土日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
       }
     ],
     "legacyIds": [
@@ -94548,8 +94080,8 @@
     "address": "熊本県熊本市中央区花畑町7-7",
     "lat": 32.799454,
     "lng": 130.70485,
-    "hours": "9:00～18:00\nただし、年末年始(12/31～1/4)はお休みです",
-    "closed": "要確認",
+    "hours": "9:00～18:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "公式情報を確認",
     "stock": "配布中。施設の最新情報は各施設公式ページを確認（熊本市上下水道局、2026-08-23確認）",
     "status": "配布中",
@@ -94559,7 +94091,7 @@
     "issuedOn": "2025/12/19",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-k001-011"
     ],
@@ -94569,7 +94101,36 @@
     "geocodeQuery": "熊本県熊本市中央区花畑町7-7",
     "geocodeTitle": "花畑広場サービス棟（公式配布先・運営者施設図・Places同名施設代表点・手動補正）",
     "geocodedAt": "2026-11-03",
-    "plusCode": "8Q4GQPX3+QW"
+    "plusCode": "8Q4GQPX3+QW",
+    "distributionPlaces": [
+      {
+        "lat": 32.799454,
+        "lng": 130.70485,
+        "plusCode": "8Q4GQPX3+QW",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市中央区花畑町7-7",
+        "geocodeTitle": "花畑広場サービス棟（公式配布先・運営者施設図・Places同名施設代表点・手動補正）",
+        "geocodedAt": "2026-11-03",
+        "id": "audit-20261226-43-100-k-01-regular",
+        "name": "花畑広場サービス棟",
+        "address": "熊本県熊本市中央区花畑町7-7",
+        "days": "開館日",
+        "hours": "9:00～18:00",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-100-l-01",
@@ -94580,8 +94141,8 @@
     "address": "熊本県熊本市中央区水前寺5丁目23－3",
     "lat": 32.793591,
     "lng": 130.73941,
-    "hours": "8:30～18:00",
-    "closed": "要確認",
+    "hours": "8:30～18:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。",
+    "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
     "condition": "施設の最新情報は公式ページを確認",
     "stock": "在庫あり（熊本市上下水道局、2026-08-26確認）",
     "status": "配布中",
@@ -94591,7 +94152,7 @@
     "issuedOn": "2026/04/24",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-08-26",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-熊本市-l001-012"
     ],
@@ -94601,7 +94162,36 @@
     "geocodeQuery": "熊本県熊本市中央区水前寺5丁目23-3",
     "geocodeTitle": "熊本県熊本市中央区水前寺五丁目２３番",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GQPVQ+CQ"
+    "plusCode": "8Q4GQPVQ+CQ",
+    "distributionPlaces": [
+      {
+        "lat": 32.793591,
+        "lng": 130.73941,
+        "plusCode": "8Q4GQPVQ+CQ",
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "熊本県熊本市中央区水前寺5丁目23-3",
+        "geocodeTitle": "熊本県熊本市中央区水前寺五丁目２３番",
+        "geocodedAt": "2026-07-05",
+        "id": "audit-20261226-43-100-l-01-regular",
+        "name": "水前寺競技場 事務所",
+        "address": "熊本県熊本市中央区水前寺5丁目23－3",
+        "days": "開館日",
+        "hours": "8:30～18:00",
+        "closed": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）",
+        "url": "https://www.kumamoto-waterworks.jp/waterworks_article/42607/",
+        "distributionCalendar": {
+          "days": "毎日",
+          "closedDates": [
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "43-202-a-01",
@@ -94997,7 +94587,7 @@
     "issuedOn": "2025/04/25",
     "sourceType": "gkp_prefecture_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-07-05",
+    "updatedAt": "2026-12-26",
     "legacyIds": [
       "43-益城町-020"
     ],
@@ -95007,7 +94597,10 @@
     "geocodeQuery": "熊本県上益城郡益城町大字宮園702",
     "geocodeTitle": "熊本県益城町宮園７０２番地",
     "geocodedAt": "2026-07-05",
-    "plusCode": "8Q4GQRR8+MJ"
+    "plusCode": "8Q4GQRR8+MJ",
+    "officialDesignNames": [
+      "くまモン×益城町"
+    ]
   },
   {
     "id": "43-443-b-01",
@@ -97327,7 +96920,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://www.city.sano.lg.jp/sp/cricket/29524.html",
     "conditionUrl": "https://www.city.sano.lg.jp/sp/cricket/29524.html",
@@ -97698,7 +97291,10 @@
     "geocodeQuery": "栃木県 道の駅どまんなかたぬま インフォメーションカウンター 栃木県佐野市吉水町366-2",
     "geocodeTitle": "道の駅どまんなかたぬま インフォメーションカウンター（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
     "geocodedAt": "2026-11-26",
-    "plusCode": "8Q8X8HVC+GR"
+    "plusCode": "8Q8X8HVC+GR",
+    "officialDesignNames": [
+      "シエル・ファントムハイヴ"
+    ]
   },
   {
     "id": "15-202-h-01",
@@ -98444,7 +98040,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://www.city.kami.lg.jp/soshiki/40/designmanholecard.html",
     "conditionUrl": "https://www.city.kami.lg.jp/soshiki/40/designmanholecard.html",
@@ -98492,7 +98088,10 @@
     "geocodeQuery": "高知県 協同組合土佐刃物流通センター 高知県香美市土佐山田町上改田109",
     "geocodeTitle": "協同組合土佐刃物流通センター（カード別公式・同名施設のSerper Places施設代表点・手動補正。窓口入口の実測点ではない）",
     "geocodedAt": "2026-11-26",
-    "plusCode": "8Q5MJM99+PV"
+    "plusCode": "8Q5MJM99+PV",
+    "officialDesignNames": [
+      "土佐打刃物タンちゃん"
+    ]
   },
   {
     "id": "20-485-a-01",
@@ -99562,14 +99161,14 @@
     "cardName": "袋井市 A001",
     "prefecture": "静岡県",
     "municipality": "袋井市",
-    "place": "袋井市役所東分庁舎（コスモス館）1階大会議室",
-    "address": "静岡県袋井市新屋2-4-1",
-    "lat": 34.75079,
-    "lng": 137.92572,
-    "hours": "12月18日のみ：コスモス館9:00～16:00。12月21日以降の平日：市役所3階下水道課9:00～16:00。12月19日以降の土日祝日：観光案内所9:00～17:00",
+    "place": "袋井市役所3階 下水道課",
+    "address": "静岡県袋井市新屋1-1-1",
+    "lat": 34.750156,
+    "lng": 137.92441,
+    "hours": "【平日】袋井市役所3階下水道課9:00～16:00／【土日祝日】袋井市観光案内所9:00～17:00。12/29～1/3配布なし。",
     "closed": "12月29日～1月3日は全窓口で配布なし",
     "condition": "アンケート回答に協力した来訪者1人1枚。予約・郵送・取り置き不可。配布時間外・休館日は配布なし",
-    "stock": "在庫あり（袋井市公式、2026年12月18日17時時点）。現在の残数は未公表。",
+    "stock": "約600枚（袋井市公式2026年12月26日17時時点）。2027年1月末までに再入荷予定。残数保証なし。",
     "status": "配布中",
     "sourceUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/22-216-A-01.jpg",
@@ -99577,7 +99176,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "distributionPlaces": [
       {
@@ -99668,10 +99267,10 @@
     ],
     "stockUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
     "conditionUrl": "https://www.city.fukuroi.shizuoka.jp/kurashi_tetsuzuki/jogesuido/gesuido/gesuido/15103.html",
-    "geocodeQuery": "袋井市役所東分庁舎 コスモス館 静岡県袋井市新屋2-4-1",
-    "geocodeTitle": "袋井市役所 東分庁舎 コスモス館（カード別市公式案内・施設代表点照合・手動補正）",
+    "geocodeQuery": "袋井市役所 静岡県袋井市新屋1-1-1",
+    "geocodeTitle": "袋井市役所（カード別市公式案内・施設代表点照合・手動補正）",
     "geocodedAt": "2026-12-02",
-    "plusCode": "8Q6VQW2G+87"
+    "plusCode": "8Q6VQW2F+3Q"
   },
   {
     "id": "26-465-a-01",
@@ -99775,7 +99374,7 @@
     "hours": "【4～10月】9:00～18:00／【11～3月】9:00～17:00。12/31は15:00終了",
     "closed": "1月1日",
     "condition": "無料1人1枚。郵送/予約/取り置き不可、代理受取不可、同一人物複数枚不可。なくなり次第終了。 配布開始は2026年12月18日予定。施設代表点であり配布カウンター入口の実測点ではありません（2026-12-05確認）",
-    "stock": "道の駅のカード専用案内に「在庫あり」（2026年12月20日確認）。掲載更新のタイミングにより配布終了の場合あり。",
+    "stock": "道の駅公式：約1,100枚（2026年12月25日更新）。来訪時の在庫は保証されません。",
     "status": "配布中",
     "sourceUrl": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&detail_mode=guide&page_id=23aa70e8121081524369492d30b404bc",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/28-586-A-01.jpg",
@@ -99783,7 +99382,7 @@
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
     "coordinateAccuracy": "address",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "stockUrl": "https://hamasakanosato.com/manholecard.html",
     "conditionUrl": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&detail_mode=guide&page_id=23aa70e8121081524369492d30b404bc",
@@ -100039,7 +99638,7 @@
     "series": "第30弾",
     "issuedOn": "2026/12/18",
     "sourceType": "official_public_body_page",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2026-12-18",
     "conditionUrl": "https://www.vill.onna.okinawa.jp/1795598875/",
     "stockUrl": "https://www.vill.onna.okinawa.jp/1795598875/",
@@ -100315,6 +99914,9 @@
         "geocodeTitle": "恩納村文化情報センター（2階サービスカウンター）（カード別公式・Serper Places施設代表点・手動補正）",
         "geocodedAt": "2026-12-08"
       }
+    ],
+    "officialDesignNames": [
+      "うんな中学校デザイン"
     ]
   },
   {
@@ -100389,14 +99991,14 @@
     "address": "東京都港区高輪二丁目21番2号 THE LINKPILLAR1 SOUTH1階",
     "hours": "11:00～18:00",
     "closed": "1月1日",
-    "condition": "1人1枚無料。代理受取・事前予約・郵送不可。開始12/26午前11時、開始前整列不可。",
+    "condition": "来訪者1人1枚無料。代理・予約・郵送不可。開始前の待機・整列不可。11:00～13:00は混雑見込み、状況により開場前整理券あり。",
     "distributionStartsOn": "2026-12-26",
-    "status": "配布開始前",
-    "stock": "配布開始前（残数保証なし）",
+    "status": "配布中",
+    "stock": "2026/12/26配布終了時点で在庫あり。12/27以降も在庫限り継続（港区公式）。",
     "sourceType": "official_public_body_page",
     "sourceUrl": "https://www.city.minato.tokyo.jp/citypromotion/manhole.html",
     "imageUrl": "https://www.city.minato.tokyo.jp/images/144847/20261120172928.jpg",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-13-100-s101-1",
@@ -101250,7 +100852,7 @@
     "distributionStartsOn": "2026-12-18",
     "status": "配布中",
     "stock": "益城町のカード公式は咲翔ましきを含む「３種類ともに在庫あり」（2026年12月20日閲覧）。来訪時要確認。",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "distributionPlaces": [
       {
         "id": "place-43-443-c-01-1",
@@ -101281,7 +100883,10 @@
     "conditionUrl": "https://www.town.mashiki.lg.jp/kiji0037336/index.html",
     "plusCode": "8Q4GQRP2+7G",
     "series": "第30弾",
-    "issuedOn": "2026/12/18"
+    "issuedOn": "2026/12/18",
+    "officialDesignNames": [
+      "咲翔ましき"
+    ]
   },
   {
     "id": "24-205-c-01",
@@ -101623,16 +101228,16 @@
     "place": "三の丸売店",
     "address": "神奈川県小田原市南町1-1-40（小田原スポーツ会館隣）",
     "hours": "10:00～16:00",
-    "closed": "水曜日（GKPの配布案内）、12/29～1/1",
-    "condition": "三の丸売店で配布予定。本丸売店ではありません。営業・配布状況は来訪前に要確認。 【GKP先行情報】当該版の配布先・開始予定はGKP個別掲載・公式発表に基づく。自治体の版別実施状況・当日の在庫は来訪前に要確認（2026-12-14照合）。",
-    "stock": "2027年1月8日配布開始予定（GKPのG001個別告知）。開始前・在庫未確認。",
+    "closed": "毎週水曜日、12/29～1/1",
+    "condition": "三の丸売店（本丸売店ではありません）で配布。来訪者1人1枚（無料）、郵送不可。",
+    "stock": "2027年1月8日10:00配布開始予定（小田原市公式）。開始前・在庫未確認。",
     "status": "配布開始前",
-    "sourceUrl": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+    "sourceUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html",
     "imageUrl": "https://www.gk-p.jp/wp-content/uploads/mhc/14-206-G-01.jpg",
     "series": "第30弾",
     "issuedOn": "2026/12/18",
-    "sourceType": "gkp_prefecture_page",
-    "updatedAt": "2026-12-14",
+    "sourceType": "official_public_body_page",
+    "updatedAt": "2026-12-26",
     "distributionStartsOn": "2027-01-08",
     "stockUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html",
     "conditionUrl": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html",
@@ -101651,8 +101256,8 @@
         "address": "神奈川県小田原市南町1-1-40（小田原スポーツ会館隣）",
         "days": "通常",
         "hours": "10:00～16:00",
-        "closed": "水曜日（GKPの配布案内）、12/29～1/1",
-        "url": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+        "closed": "毎週水曜日、12/29～1/1",
+        "url": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html",
         "lat": 35.248665,
         "lng": 139.1552,
         "plusCode": "8Q7X65X4+F3",
@@ -102494,7 +102099,112 @@
         "plusCode": "8Q5GVMV7+GH"
       }
     ],
-    "updatedAt": "2026-12-23",
-    "plusCode": "8Q5GVMV4+CH"
+    "updatedAt": "2026-12-26",
+    "plusCode": "8Q5GVMV4+CH",
+    "officialDesignNames": [
+      "T-4"
+    ]
+  },
+  {
+    "id": "11-214-a-01",
+    "cardName": "春日部市 A001",
+    "prefecture": "埼玉県",
+    "municipality": "春日部市",
+    "place": "春日部市役所本庁舎2階 まちのリビング",
+    "address": "埼玉県春日部市中央七丁目2番地1",
+    "hours": "【1/17】10:30～11:30（先行配布イベント）、12:00～15:00（抽選配布）\n【1/18～1/29の平日、1/24・1/30】9:30～13:00／13:00～16:00（抽選配布）\n【2/1以降】一般配布予定。場所・時間は市公式案内を確認",
+    "closed": "1/23・1/31は配布なし。1月中は当選者のみ",
+    "condition": "1/17～1/30は事前抽選の当選者のみ。申込期間は2026/12/25～2027/1/6。1人1枚（無料）、アンケートあり。代理受取・事前予約・郵送不可。2/1以降は一般配布予定（場所・時間未発表）",
+    "stock": "2027年1月17日配布開始。初版制作5万枚、先行配布イベント100枚・抽選配布14,100枚予定（実在庫は未確認）",
+    "status": "配布開始前",
+    "sourceType": "official_public_body_page",
+    "sourceUrl": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+    "conditionUrl": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+    "stockUrl": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+    "facilityUrl": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/9/23957.html",
+    "imageUrl": "https://www.city.kasukabe.lg.jp/material/images/group/58/20261111aMHC.jpg",
+    "series": "第30弾",
+    "distributionStartsOn": "2027-01-17",
+    "updatedAt": "2026-12-26",
+    "distributionPlaces": [
+      {
+        "id": "kasukabe-a001-first",
+        "name": "春日部市役所本庁舎2階 まちのリビング",
+        "address": "埼玉県春日部市中央七丁目2番地1",
+        "days": "1/17（日）",
+        "hours": "10:30～11:30（先行配布イベント・受付10:30／開始11:00）、12:00～15:00（抽選配布・受付12:00）",
+        "closed": "対象日・指定時間帯以外は配布なし",
+        "url": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+        "startsOn": "2027-01-17",
+        "endsOn": "2027-01-17",
+        "distributionCalendar": {
+          "days": "毎日",
+          "onlyDates": [
+            "2027-01-17"
+          ]
+        },
+        "lat": 35.974097,
+        "lng": 139.75505,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "埼玉県春日部市中央七丁目2番地1 春日部市役所本庁舎",
+        "geocodeTitle": "春日部市役所本庁舎（市公式カード別案内・市フロア案内・同番地Serper Places施設代表点）",
+        "geocodedAt": "2026-12-26",
+        "plusCode": "8Q7XXQF4+J2"
+      },
+      {
+        "id": "kasukabe-a001-weekdays",
+        "name": "春日部市役所第二庁舎1階 上下水道部（経営総務課）",
+        "address": "埼玉県春日部市中央七丁目2番地1",
+        "days": "平日",
+        "hours": "9:30～13:00／13:00～16:00",
+        "closed": "対象日・指定時間帯以外は配布なし",
+        "url": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+        "startsOn": "2027-01-18",
+        "endsOn": "2027-01-29",
+        "distributionCalendar": {
+          "days": "平日"
+        },
+        "lat": 35.973953,
+        "lng": 139.75555,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "埼玉県春日部市中央七丁目2番地1 春日部市役所第二庁舎",
+        "geocodeTitle": "春日部市役所第二庁舎（市公式カード別案内・市フロア案内・同番地Serper Places施設代表点）",
+        "geocodedAt": "2026-12-26",
+        "plusCode": "8Q7XXQF4+H6"
+      },
+      {
+        "id": "kasukabe-a001-weekend",
+        "name": "春日部市役所本庁舎2階 ホワイエ",
+        "address": "埼玉県春日部市中央七丁目2番地1",
+        "days": "1/24（日）・1/30（土）",
+        "hours": "9:30～13:00／13:00～16:00",
+        "closed": "対象日・指定時間帯以外は配布なし",
+        "url": "https://www.city.kasukabe.lg.jp/kurashi/jogesuido/gesuido/50/10/39145.html",
+        "startsOn": "2027-01-24",
+        "endsOn": "2027-01-30",
+        "distributionCalendar": {
+          "days": "毎日",
+          "onlyDates": [
+            "2027-01-24",
+            "2027-01-30"
+          ]
+        },
+        "lat": 35.974097,
+        "lng": 139.75505,
+        "coordinateAccuracy": "address",
+        "geocodeQuery": "埼玉県春日部市中央七丁目2番地1 春日部市役所本庁舎",
+        "geocodeTitle": "春日部市役所本庁舎（市公式カード別案内・市フロア案内・同番地Serper Places施設代表点）",
+        "geocodedAt": "2026-12-26",
+        "plusCode": "8Q7XXQF4+J2"
+      }
+    ],
+    "lat": 35.974097,
+    "lng": 139.75505,
+    "coordinateAccuracy": "address",
+    "geocodeQuery": "埼玉県春日部市中央七丁目2番地1 春日部市役所本庁舎",
+    "geocodeTitle": "春日部市役所本庁舎（市公式カード別案内・市フロア案内・同番地Serper Places施設代表点）",
+    "geocodedAt": "2026-12-26",
+    "issuedOn": "2026/12/18",
+    "plusCode": "8Q7XXQF4+J2"
   }
 ]

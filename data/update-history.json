@@ -1,7 +1,1340 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T14:25:28.851Z",
+  "generatedAt": "2026-12-26T14:17:15.815Z",
   "updates": [
+    {
+      "id": "2026-12-26-4dfdec293ab5",
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26T14:17:15.815Z",
+      "source": "2026-12-26 公式照合：抽選配布・再開予定・年末年始窓口と公式デザイン名",
+      "totalChanges": 35,
+      "omittedChanges": 0,
+      "changes": [
+        {
+          "locationId": "04-214-c-01",
+          "cardName": "東松島市 C001",
+          "prefecture": "宮城県",
+          "municipality": "東松島市",
+          "changeType": "changed",
+          "headline": "在庫を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫限り。在庫がなくなり次第今年度の配布終了、補充時期未定（市公式）",
+              "after": "鳴瀬庁舎の在庫は残りわずか（東松島市公式、2026年12月25日更新）。在庫限りで今年度の配布終了、補充時期未定。伝承館の残数は未公表。"
+            }
+          ]
+        },
+        {
+          "locationId": "09-204-a-01",
+          "cardName": "佐野市 A001",
+          "prefecture": "栃木県",
+          "municipality": "佐野市",
+          "changeType": "changed",
+          "headline": "在庫を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり（佐野市公式、2026-12-07時点。リアルタイム在庫ではありません）",
+              "after": "在庫あり（佐野市公式、2026年12月25日時点。リアルタイム在庫ではありません）"
+            }
+          ]
+        },
+        {
+          "locationId": "11-214-a-01",
+          "cardName": "春日部市 A001",
+          "prefecture": "埼玉県",
+          "municipality": "春日部市",
+          "changeType": "added",
+          "headline": "カードを追加",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "location",
+              "label": "カード",
+              "kind": "added",
+              "before": null,
+              "after": "春日部市 A001 / 埼玉県 / 春日部市 / 春日部市役所本庁舎2階 まちのリビング / 埼玉県春日部市中央七丁目2番地1"
+            }
+          ]
+        },
+        {
+          "locationId": "12-423-c-01",
+          "cardName": "長生村 C001",
+          "prefecture": "千葉県",
+          "municipality": "長生村",
+          "changeType": "changed",
+          "headline": "在庫を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "約1,940枚（2026年12月2日現在。2026-12-23閲覧、当日残数の保証なし）",
+              "after": "約1,710枚（長生村公式、2026年12月25日現在）。当日の残数保証なし。"
+            }
+          ]
+        },
+        {
+          "locationId": "13-100-s101",
+          "cardName": "東京都（港区）セーラー10戦士（レインボー）",
+          "prefecture": "東京都",
+          "municipality": "東京23区",
+          "changeType": "changed",
+          "headline": "配布開始",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "status",
+              "before": "配布開始前",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "配布開始前（残数保証なし）",
+              "after": "2026/12/26配布終了時点で在庫あり。12/27以降も在庫限り継続（港区公式）。"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "1人1枚無料。代理受取・事前予約・郵送不可。開始12/26午前11時、開始前整列不可。",
+              "after": "来訪者1人1枚無料。代理・予約・郵送不可。開始前の待機・整列不可。11:00～13:00は混雑見込み、状況により開場前整理券あり。"
+            }
+          ]
+        },
+        {
+          "locationId": "14-206-a-01",
+          "cardName": "小田原市 A001",
+          "prefecture": "神奈川県",
+          "municipality": "小田原市",
+          "changeType": "changed",
+          "headline": "配布状態を配布開始前へ変更",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "status",
+              "before": "休止中",
+              "after": "配布開始前"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください\n※現在、配布を一時中止しています",
+              "after": "2027年1月5日（火）10:00から配布再開。それまでは配布休止。再開後の当日在庫は要確認。"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "小田原市上下水道局経営総務課",
+              "after": "小田原宿なりわい交流館"
+            },
+            {
+              "field": "address",
+              "label": "住所",
+              "kind": "location",
+              "before": "神奈川県小田原市高田401",
+              "after": "神奈川県小田原市本町3-6-23"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "小田原市上下水道局経営総務課 / 神奈川県小田原市高田401 / 平日 10：00～17：00 / 年末年始はお休みです / 35.288765, 139.191895 / Plus Code 8Q7X75QR+GQ\n小田原宿なりわい交流館 / 神奈川県小田原市本町3-6-23 / 土日祝 10：00～17：00 / 年末年始はお休みです / 35.24831, 139.159927 / Plus Code 8Q7X65X5+8X",
+              "after": "小田原宿なりわい交流館 / 神奈川県小田原市本町3-6-23 / 有効期間 2027-01-05から / 通常配布 / 毎日 10:00～17:00 / 12月29日～1月1日（臨時休館あり） / 35.24834, 139.15996 / Plus Code 8Q7X65X5+8X"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "10：00～17：00\nただし、年末年始はお休みです",
+              "after": "10:00～17:00"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "12月29日～1月1日（臨時休館あり）"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "1人1枚、現地で手渡し、無料。郵送不可。"
+            },
+            {
+              "field": "lat",
+              "label": "緯度",
+              "kind": "coordinates",
+              "before": "35.288765",
+              "after": "35.24834"
+            },
+            {
+              "field": "lng",
+              "label": "経度",
+              "kind": "coordinates",
+              "before": "139.191895",
+              "after": "139.15996"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499"
+            },
+            {
+              "field": "distributionStartsOn",
+              "label": "配布開始日",
+              "kind": "general",
+              "before": null,
+              "after": "2027-01-05"
+            },
+            {
+              "field": "facilityUrl",
+              "label": "施設情報",
+              "kind": "link",
+              "before": "https://www.city.odawara.kanagawa.jp/field/water/sewer/topics/p24794.html",
+              "after": "https://www.city.odawara.kanagawa.jp/field/industry/urban/nariwai.html"
+            },
+            {
+              "field": "plusCode",
+              "label": "Plus Code",
+              "kind": "coordinates",
+              "before": "8Q7X75QR+GQ",
+              "after": "8Q7X65X5+8X"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.city.odawara.kanagawa.jp/field/water/sewer/topics/p24794.html",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-713499"
+            }
+          ]
+        },
+        {
+          "locationId": "14-206-e-01",
+          "cardName": "小田原市 E001",
+          "prefecture": "神奈川県",
+          "municipality": "小田原市",
+          "changeType": "changed",
+          "headline": "配布状態を配布開始前へ変更",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "status",
+              "before": "配布中",
+              "after": "配布開始前"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください\n※在庫切れのため、配布を休止しています",
+              "after": "2027年1月8日（金）から配布再開。それまでは配布休止。再開後の当日在庫は要確認。"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9：00〜16：30\nただし、12月31日〜1月1日はお休みです",
+              "after": "9:00～16:30"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "12月31日～1月1日"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "1人1枚、現地で手渡し、無料。郵送不可。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396"
+            },
+            {
+              "field": "distributionStartsOn",
+              "label": "配布開始日",
+              "kind": "general",
+              "before": null,
+              "after": "2027-01-08"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.city.odawara.kanagawa.jp/kanko/topics/p38849.html",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html#unit-765396"
+            }
+          ]
+        },
+        {
+          "locationId": "14-206-g-01",
+          "cardName": "小田原市 G001",
+          "prefecture": "神奈川県",
+          "municipality": "小田原市",
+          "changeType": "changed",
+          "headline": "在庫・配布場所一覧・休配日などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "2027年1月8日配布開始予定（GKPのG001個別告知）。開始前・在庫未確認。",
+              "after": "2027年1月8日10:00配布開始予定（小田原市公式）。開始前・在庫未確認。"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "三の丸売店 / 神奈川県小田原市南町1-1-40（小田原スポーツ会館隣） / 有効期間 2027-01-08から / 通常 10:00～16:00 / 水曜日（GKPの配布案内）、12/29～1/1 / 35.248665, 139.1552 / Plus Code 8Q7X65X4+F3",
+              "after": "三の丸売店 / 神奈川県小田原市南町1-1-40（小田原スポーツ会館隣） / 有効期間 2027-01-08から / 通常 10:00～16:00 / 毎週水曜日、12/29～1/1 / 35.248665, 139.1552 / Plus Code 8Q7X65X4+F3"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "水曜日（GKPの配布案内）、12/29～1/1",
+              "after": "毎週水曜日、12/29～1/1"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "三の丸売店で配布予定。本丸売店ではありません。営業・配布状況は来訪前に要確認。 【GKP先行情報】当該版の配布先・開始予定はGKP個別掲載・公式発表に基づく。自治体の版別実施状況・当日の在庫は来訪前に要確認（2026-12-14照合）。",
+              "after": "三の丸売店（本丸売店ではありません）で配布。来訪者1人1枚（無料）、郵送不可。"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
+              "after": "https://www.city.odawara.kanagawa.jp/field/c-planning/sewer/topics/p24794.html"
+            }
+          ]
+        },
+        {
+          "locationId": "14-218-a-01",
+          "cardName": "綾瀬市",
+          "prefecture": "神奈川県",
+          "municipality": "綾瀬市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "綾瀬市役所 事務棟4階 下水道課 / 神奈川県綾瀬市早川550番地 / 平日 9:00～16:00 / 土日祝日・年末年始（12/29～1/3）。臨時配布は市告知で日時・会場を確認。 / 35.437313, 139.42651 / Plus Code 8Q7XCCPG+WJ"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "平日9:00～16:00（土日祝・年末年始を除く）",
+              "after": "平日9:00～16:00（土日祝・年末年始12/29～1/3を除く）"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "土日祝日・年末年始（臨時配布は市の告知で日時・会場を確認）",
+              "after": "土日祝日・年末年始（12/29～1/3）。臨時配布は市告知で日時・会場を確認。"
+            }
+          ]
+        },
+        {
+          "locationId": "15-224-g-01",
+          "cardName": "佐渡市 G001",
+          "prefecture": "新潟県",
+          "municipality": "佐渡市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "佐渡中央会館 / 新潟県佐渡市河原田本町394番地 / 毎日 8:30～17:00 / 2026/12/29～2027/1/3休館 / 37.998104, 138.3224 / Plus Code 8Q9WX8XC+6X"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:30～17:00",
+              "after": "8:30～17:00（2026/12/29～2027/1/3休館）"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "年末年始",
+              "after": "2026/12/29～2027/1/3休館"
+            }
+          ]
+        },
+        {
+          "locationId": "19-368-a-01",
+          "cardName": "富士川町 A001",
+          "prefecture": "山梨県",
+          "municipality": "富士川町",
+          "changeType": "changed",
+          "headline": "配布状態を配布中へ変更",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "status",
+              "before": "要確認",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "町告知の配布開始予定日（2026年12月18日）は経過。告知の4,000枚は配布開始日時点の数量。開始実績・最新在庫は町へ要確認（2026年12月20日確認）。",
+              "after": "在庫2,800枚（富士川町、2026年12月25日時点）。残数保証なし。"
+            }
+          ]
+        },
+        {
+          "locationId": "20-321-a-01",
+          "cardName": "軽井沢町",
+          "prefecture": "長野県",
+          "municipality": "軽井沢町",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "軽井沢町都市施設さわやかハット事務所 2階 / 長野県北佐久郡軽井沢町大字軽井沢1178番地1186 / 通常配布 / 北口西側の階段を利用。エレベーターは停まらない。日本語版・英語版とも在庫なし（町公式、2026-11-29確認） / 平日・土日祝日 10:00～16:00 / 公式案内を確認 / 36.342827, 138.634674 / Plus Code 8Q8W8JVM+4V\n軽井沢町役場 上下水道課（8番窓口） / 長野県北佐久郡軽井沢町大字長倉2381番地1 / 通常配布 / 日本語版・英語版とも在庫なし（町公式、2026-11-29確認）。配布再開を意味しない / 平日 8:30～17:15（開庁日のみ） / 閉庁日 / 36.34853, 138.5971 / Plus Code 8Q8W8HXW+CR",
+              "after": "軽井沢町都市施設さわやかハット事務所 2階 / 長野県北佐久郡軽井沢町大字軽井沢1178番地1186 / 通常配布 / 北口西側の階段を利用。エレベーターは停まらない。日本語版・英語版とも在庫なし（町公式、2026-11-29確認） / 平日・土日祝日 10:00～16:00 / 公式案内を確認 / 36.342827, 138.634674 / Plus Code 8Q8W8JVM+4V\n軽井沢町役場 上下水道課（8番窓口） / 長野県北佐久郡軽井沢町大字長倉2381番地1 / 通常配布 / 日本語版・英語版とも在庫なし（町公式、2026-11-29確認）。配布再開を意味しない / 平日 9:00～16:30（開庁日のみ） / 閉庁日 / 36.34853, 138.5971 / Plus Code 8Q8W8HXW+CR"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "①10：00〜16：00（平日・土日祝とも）\n②8：30〜17：15（開庁日のみ）",
+              "after": "①10:00～16:00（平日・土日祝とも）／②9:00～16:30（開庁日のみ）"
+            }
+          ]
+        },
+        {
+          "locationId": "21-206-c-01",
+          "cardName": "中津川市 C001",
+          "prefecture": "岐阜県",
+          "municipality": "中津川市",
+          "changeType": "changed",
+          "headline": "在庫・配布場所・配布時間などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり（中津川市公式、2026年12月18日更新）。現在の残数は未公表。",
+              "after": "在庫あり（中津川市公式、2026年12月24日更新）。なくなった場合は増刷納品まで休止の可能性。"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "道の駅きりら坂下1階ロビー 特設ブース",
+              "after": "道の駅きりら坂下1階「はなのこ蕎麦 衣月」"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【2026/12/18～20】1階ロビー特設ブース9:00～16:00／【12/21以降】1階はなのこ蕎麦 衣月10:30～15:00（水曜日、12/29～1/3休み）",
+              "after": "10:30～15:00（水曜日、12月29日～1月3日休み）"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "先着順無料1人1枚。来訪していない方の分・郵送不可。転売禁止。12/18～20の特設ブースでは手の甲へ蛍光スタンプ。問い合わせは市観光課へ",
+              "after": "衣月前のQRでアンケート回答後、送信完了画面を衣月レジに提示（WEB困難時は紙回答可）。無料・本人1人1枚、代理・郵送・転売不可。問い合わせは中津川市観光課（店舗への問い合わせはお控えください）。"
+            }
+          ]
+        },
+        {
+          "locationId": "22-216-a-01",
+          "cardName": "袋井市 A001",
+          "prefecture": "静岡県",
+          "municipality": "袋井市",
+          "changeType": "changed",
+          "headline": "在庫・配布場所・住所などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "在庫あり（袋井市公式、2026年12月18日17時時点）。現在の残数は未公表。",
+              "after": "約600枚（袋井市公式2026年12月26日17時時点）。2027年1月末までに再入荷予定。残数保証なし。"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "袋井市役所東分庁舎（コスモス館）1階大会議室",
+              "after": "袋井市役所3階 下水道課"
+            },
+            {
+              "field": "address",
+              "label": "住所",
+              "kind": "location",
+              "before": "静岡県袋井市新屋2-4-1",
+              "after": "静岡県袋井市新屋1-1-1"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "12月18日のみ：コスモス館9:00～16:00。12月21日以降の平日：市役所3階下水道課9:00～16:00。12月19日以降の土日祝日：観光案内所9:00～17:00",
+              "after": "【平日】袋井市役所3階下水道課9:00～16:00／【土日祝日】袋井市観光案内所9:00～17:00。12/29～1/3配布なし。"
+            },
+            {
+              "field": "lat",
+              "label": "緯度",
+              "kind": "coordinates",
+              "before": "34.75079",
+              "after": "34.750156"
+            },
+            {
+              "field": "lng",
+              "label": "経度",
+              "kind": "coordinates",
+              "before": "137.92572",
+              "after": "137.92441"
+            },
+            {
+              "field": "plusCode",
+              "label": "Plus Code",
+              "kind": "coordinates",
+              "before": "8Q6VQW2G+87",
+              "after": "8Q6VQW2F+3Q"
+            }
+          ]
+        },
+        {
+          "locationId": "23-362-a-01",
+          "cardName": "扶桑町",
+          "prefecture": "愛知県",
+          "municipality": "扶桑町",
+          "changeType": "changed",
+          "headline": "在庫・配布場所・配布場所一覧などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "在庫多数（扶桑町公式表示、2026-12-26確認）"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "扶桑町役場下水道課",
+              "after": "扶桑町役場（産業建設部 下水道課窓口／宿直室）"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "扶桑町役場 産業建設部 下水道課窓口 / 愛知県丹羽郡扶桑町大字高雄字天道330 / 町カード別本文が年末年始も宿直配布と明記。12/29～1/3の役場閉庁日は町公式施設案内1002712で照合。既存の同庁舎代表点を共用し、個別入口実測ではない。 / 平日 8:45～17:00 / 土日祝日・年末年始（12/29～1/3）は宿直室で配布 / 35.359142, 136.91309 / Plus Code 8Q7R9W57+M6\n扶桑町役場 宿直室 / 愛知県丹羽郡扶桑町大字高雄字天道330 / 町カード別本文が年末年始も宿直配布と明記。12/29～1/3の役場閉庁日は町公式施設案内1002712で照合。既存の同庁舎代表点を共用し、個別入口実測ではない。 / 土日祝日 8:45～17:00 / 休配日は町公式案内を確認 / 35.359142, 136.91309 / Plus Code 8Q7R9W57+M6"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【平日】8:45～17:00\n【休日】8:45～17:00",
+              "after": "【平日】下水道課窓口 8:45～17:00\n【土日祝日・年末年始】宿直室 8:45～17:00"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "土日祝日・年末年始も宿直室で配布"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "来庁者1人1枚。郵送での受付・配布、予約不可。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=23#mhcard_result",
+              "after": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=23#mhcard_result",
+              "after": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836",
+              "after": "https://www.town.fuso.lg.jp/kurashi/1001731/1001754/1001836.html"
+            }
+          ]
+        },
+        {
+          "locationId": "25-000-a-01",
+          "cardName": "滋賀県 （流域下水道）",
+          "prefecture": "滋賀県",
+          "municipality": "滋賀県",
+          "changeType": "changed",
+          "headline": "在庫・配布場所一覧・休配日などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "約1,673枚（淡海環境保全財団、2026年12月21日時点）。残数保証なし。"
+            },
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "淡海環境プラザ / 滋賀県草津市矢橋町帰帆2108番地 / 平日 9：00～16：30 / 土曜・日曜・祝日、年末年始（2026/12/29～2027/1/3）、財団の臨時休館日 / 35.010906, 135.91653 / Plus Code 8Q7Q2W68+9J"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "土曜・日曜・祝日、年末年始（2026/12/29～2027/1/3）、財団の臨時休館日"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=25#mhcard_result",
+              "after": "https://www.ohmi.or.jp/plaza/manhole/"
+            }
+          ]
+        },
+        {
+          "locationId": "27-207-b-01",
+          "cardName": "高槻市 B001",
+          "prefecture": "大阪府",
+          "municipality": "高槻市",
+          "changeType": "changed",
+          "headline": "配布休止",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "suspended",
+              "before": "配布中",
+              "after": "休止中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "こちらからご確認ください",
+              "after": "現在、配布一時中止。今後の配布は未定。"
+            },
+            {
+              "field": "place",
+              "label": "配布場所",
+              "kind": "location",
+              "before": "安満遺跡公園ボーネルンドパークセンター",
+              "after": "安満遺跡公園事務室（安満遺跡公園ボーネルンドパークセンター内）"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9：00～17：00\nただし、年末年始（12/29～1/3）はお休みです",
+              "after": "9:00～17:00"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "12月29日～1月3日"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "1人1枚、窓口で手渡し、無料。事前予約・郵送不可。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=27#mhcard_result",
+              "after": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=27#mhcard_result",
+              "after": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.city.takatsuki.osaka.jp/soshiki/60/4376.html",
+              "after": "https://www.city.takatsuki.osaka.jp/soshiki/55/4015.html"
+            }
+          ]
+        },
+        {
+          "locationId": "28-586-a-01",
+          "cardName": "新温泉町 A001",
+          "prefecture": "兵庫県",
+          "municipality": "新温泉町",
+          "changeType": "changed",
+          "headline": "在庫を更新",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "道の駅のカード専用案内に「在庫あり」（2026年12月20日確認）。掲載更新のタイミングにより配布終了の場合あり。",
+              "after": "道の駅公式：約1,100枚（2026年12月25日更新）。来訪時の在庫は保証されません。"
+            }
+          ]
+        },
+        {
+          "locationId": "32-202-a-01",
+          "cardName": "浜田市 A001",
+          "prefecture": "島根県",
+          "municipality": "浜田市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "浜田市観光協会（JR浜田駅2階） / 島根県浜田市浅井町777-1（JR浜田駅） / 年末年始以外 9:00～17:45 / 12月29日～1月3日は1階特産品販売所 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 年末年始（12-29、01-02、01-03） 9:00～18:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 年末年始（12-30、12-31） 9:00～17:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 年末年始（01-01） 12:00～17:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84",
+              "after": "浜田市観光協会（JR浜田駅2階） / 島根県浜田市浅井町777-1（JR浜田駅） / 年末年始以外 9:00～17:45 / 12月29日～1月3日は1階特産品販売所 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 2026/12/29 9:00～18:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 2026/12/30、12/31、2027/1/2 9:00～17:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 2027/1/1 12:00～17:00 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84\n浜田市観光協会特産品販売所（JR浜田駅1階） / 島根県浜田市浅井町777-1（JR浜田駅） / 2027/1/3 9:00～17:30 / 34.903252, 132.087799 / Plus Code 8Q6JW33Q+84"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "通常9:00～17:45。12/29・1/2・1/3は9:00～18:00、12/30・31は9:00～17:00、1/1は12:00～17:00（年末年始はJR浜田駅1階特産品販売所）",
+              "after": "通常9:00～17:45。今季JR浜田駅1階特産品販売所：12/29は9:00～18:00、12/30・12/31・1/2は9:00～17:00、1/1は12:00～17:00、1/3は9:00～17:30。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "年末年始12/29～1/3はJR浜田駅1階特産品販売所に切替",
+              "after": "2026/12/29～2027/1/3はJR浜田駅1階特産品販売所に切替"
+            }
+          ]
+        },
+        {
+          "locationId": "33-203-a-01",
+          "cardName": "津山市",
+          "prefecture": "岡山県",
+          "municipality": "津山市",
+          "changeType": "changed",
+          "headline": "配布状態を要確認へ変更",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "status",
+              "before": "休止中",
+              "after": "要確認"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "0868-22-3310までお問い合わせください\n※現在、配布を一時中止しています",
+              "after": "配布状況要確認。GKPの現行一覧では休止注記なし（2026-12-26確認）。市の在庫有は2026-06-16時点で、その後の再開・当日在庫は未確認。"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "津山観光センターに来訪前確認（0868-22-3310）。旧休止の解消・現物在庫は未確認。"
+            },
+            {
+              "field": "stockUrl",
+              "label": "在庫情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=33#mhcard_result",
+              "after": "https://www.city.tsuyama.lg.jp/article?articleId=65b398f8f6ce953f748cccae"
+            }
+          ]
+        },
+        {
+          "locationId": "33-210-a-01",
+          "cardName": "新見市",
+          "prefecture": "岡山県",
+          "municipality": "新見市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "一般社団法人 新見市観光協会 / 岡山県新見市西方472-10 / 有効期間 2027-12-31まで / 市カード別案内に基づく水曜祝日の翌平日振替。年末年始の具体休業日は未公表のため来訪前に観光協会へ確認。2028年以降の祝日暦は再確認。 / 水曜日（祝日の場合は翌平日）・年末年始を除く 9：00～17：00 / 定休日（水曜日（祝日の場合には翌平日））及び年末年始はお休みです / 34.987667, 133.45676 / Plus Code 8Q6MXFQ4+3P\nＪＲ新見駅 / 岡山県新見市西方471 / 有効期間 2027-12-31まで / 市公式はJRを水曜日と明記する一方、①定休日の場合とも記載。祝日の水曜日は①営業のため安全側でJRピンを非表示。祝日振替の翌平日や年末年始の非水曜日へJR配布を拡張しません。2028年以降は再確認。 / 水曜日のみ（年末年始を含む）。観光協会の全休業日の代替ではない 9:00～17:00 / 水曜日以外 / 34.98743, 133.45677 / Plus Code 8Q6MXFP4+XP",
+              "after": "一般社団法人 新見市観光協会 / 岡山県新見市西方472-10 / 有効期間 2027-12-31まで / 観光案内所は2026/12/29・2027/1/3に10:00～15:00で短縮営業するが、町のカード案内は年末年始を除くためカード配布は要確認。2026/12/30～2027/1/2休業。 / 水曜日（祝日の場合は翌平日）・年末年始を除く 9：00～17：00 / 定休日（水曜日（祝日の場合には翌平日））及び年末年始はお休みです / 34.987667, 133.45676 / Plus Code 8Q6MXFQ4+3P\nＪＲ新見駅 / 岡山県新見市西方471 / 有効期間 2027-12-31まで / 市公式はJRを水曜日と明記する一方、①定休日の場合とも記載。祝日の水曜日は①営業のため安全側でJRピンを非表示。祝日振替の翌平日や年末年始の非水曜日へJR配布を拡張しません。2028年以降は再確認。 / 水曜日のみ（年末年始を含む）。観光協会の全休業日の代替ではない 9:00～17:00 / 水曜日以外 / 34.98743, 133.45677 / Plus Code 8Q6MXFP4+XP"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "【新見市観光協会】9:00～17:00（水曜日、祝日の場合は翌平日、年末年始を除く）\n【JR新見駅】水曜日9:00～17:00（年末年始の水曜日を含む）。観光協会の休業日すべてにJRで配布する案内ではありません。",
+              "after": "【新見市観光協会】通常9:00～17:00。2026/12/29と2027/1/3は施設が10:00～15:00の短縮営業（カード受取は要確認）、2026/12/30～2027/1/2は休業。1/4から通常営業。【JR新見駅】水曜日のみ9:00～17:00（年末年始の水曜日を含む）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "観光協会は水曜日（祝日の場合は翌平日）・年末年始休。JRは水曜日のみ。祝日の水曜日については市案内の①定休日の場合という条件と曜日指定が重なるため来訪前確認。",
+              "after": "観光協会は水曜日（祝日の場合は翌平日）・今季2026/12/30～2027/1/2休業。JRは水曜日のみ。祝日の水曜日は来訪前要確認。"
+            }
+          ]
+        },
+        {
+          "locationId": "40-221-c-01",
+          "cardName": "太宰府市 C001",
+          "prefecture": "福岡県",
+          "municipality": "太宰府市",
+          "changeType": "changed",
+          "headline": "配布条件を更新",
+          "importance": "normal",
+          "fields": [
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "臨時配布は2026年12月29日まで。通常配布先は太宰府館。12月30日以降の開館・年末年始の配布は市公式案内で要確認。",
+              "after": "臨時配布は2026年12月29日まで。通常配布先は太宰府館。12月30日以降の開館・年末年始の配布は市公式案内で要確認。 太宰府館は市公式12/24告知で12/30 10時に施設再開予定。ただしカード単独の再開・年末年始取扱いは未確定のため、12/30以降の配布ピンは確認まで表示しません（2026-12-26確認）。"
+            }
+          ]
+        },
+        {
+          "locationId": "41-401-a-01",
+          "cardName": "有田町",
+          "prefecture": "佐賀県",
+          "municipality": "有田町",
+          "changeType": "changed",
+          "headline": "配布再開",
+          "importance": "critical",
+          "fields": [
+            {
+              "field": "status",
+              "label": "配布状態",
+              "kind": "resumed",
+              "before": "休止中",
+              "after": "配布中"
+            },
+            {
+              "field": "stock",
+              "label": "在庫",
+              "kind": "stock",
+              "before": "有田観光協会公式「RX-78-2 ガンダム」在庫終了（2026-11-11確認）。増刷検討中",
+              "after": "有田観光協会公式：2026年12月25日、有田館1階で在庫追加により配布再開。なくなり次第終了。"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "公式情報を確認",
+              "after": "来訪者1人1枚。在席していない方の分は不可。なくなり次第終了。"
+            },
+            {
+              "field": "conditionUrl",
+              "label": "配布条件情報",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=41#mhcard_result",
+              "after": "https://www.arita.jp/news/pickup/6054.html"
+            },
+            {
+              "field": "sourceUrl",
+              "label": "情報元",
+              "kind": "link",
+              "before": "https://www.gk-p.jp/mhcard/?pref=41#mhcard_result",
+              "after": "https://www.arita.jp/news/pickup/6054.html"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-a-01",
+          "cardName": "熊本市 A001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日などを更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "熊本市上下水道局 経営企画課 / 熊本県熊本市中央区水前寺6-2-45 / 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。 / 平日 8:30～17:15 / 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。 / 32.78795, 130.73932 / Plus Code 8Q4GQPQQ+5P\n熊本市上下水道局1階 時間外業務窓口 / 熊本県熊本市中央区水前寺6-2-45 / 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。 / 土日祝日 土日祝・夜間の時間帯は局へ要確認 / 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。 / 32.78795, 130.73932 / Plus Code 8Q4GQPQQ+5P",
+              "after": "熊本市上下水道局 経営企画課 / 熊本県熊本市中央区水前寺6-2-45 / 平日通常窓口。年末年始は局の案内に従い1階時間外業務窓口へ。 / 平日 8:30～17:15 / 土日祝・年末年始は1階時間外業務窓口へ / 32.78795, 130.73932 / Plus Code 8Q4GQPQQ+5P\n熊本市上下水道局1階 時間外業務窓口 / 熊本県熊本市中央区水前寺6-2-45 / 年末年始も配布休止日なし（2026年12月25日局公式）。年末年始枠の厳密な切替日・時間外の具体時刻は局へ確認。 / 土日祝・夜間、2026～27年の年末年始 時間帯の詳細は局（096-381-4330）へ要確認 / 2026～27年の年末年始の配布休止日なし / 32.78795, 130.73932 / Plus Code 8Q4GQPQQ+5P"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "平日8:30～17:15。土日祝・夜間は1階時間外業務窓口（時間帯の詳細は局に確認）",
+              "after": "平日8:30～17:15。土日祝・夜間・年末年始は1階時間外業務窓口（時間帯の詳細は局に確認）"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026～27年の年末年始の配布休止日なし（1階時間外業務窓口）"
+            },
+            {
+              "field": "condition",
+              "label": "配布条件",
+              "kind": "general",
+              "before": "土日祝・夜間は同じ上下水道局の1階時間外業務窓口で配布。 年末年始のカード対応窓口・時間は未確認。平日の通常課で受け取れるとは断定せず、訪問前に自治体へ要照会。",
+              "after": "土日祝・夜間は1階時間外業務窓口。2026～27年の年末年始も同窓口で配布し、配布休止日なし。時間帯は局（096-381-4330）に確認。"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-b-01",
+          "cardName": "熊本市 B001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "熊本市水の科学館 / 熊本県熊本市北区八景水谷1丁目11-1 / 開館日 9:00～17:00 / 2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.846066, 130.722015 / Plus Code 8Q4GRPWC+CR"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9:00～17:00\nただし、月曜日（祝日の場合は翌日）はお休みです",
+              "after": "9:00～17:00\nただし、月曜日（祝日の場合は翌日）はお休みです。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-c-01",
+          "cardName": "熊本市 C001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "パークドーム熊本 受付兼事務所 / 熊本県熊本市東区平山町2972番地 / 開館日 8:45～20:00 / 火曜日（市カード別配布一覧。施設の臨時休止情報も確認）。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.83923, 130.80229 / Plus Code 8Q4GRRQ2+MW"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認",
+              "after": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "火曜日（市カード別配布一覧。施設の臨時休止情報も確認）",
+              "after": "火曜日（市カード別配布一覧。施設の臨時休止情報も確認）。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-d-01",
+          "cardName": "熊本市 D001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "熊本県立総合体育館 事務所 / 熊本県熊本市西区上熊本1丁目9番28号 / 開館日 8:45～20:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.81434, 130.70152 / Plus Code 8Q4GRP72+PJ"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです",
+              "after": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-e-01",
+          "cardName": "熊本市 E001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "ナースパワーアリーナ（熊本市総合体育館・青年会館）受付 / 熊本県熊本市中央区出水2-7-1 / 開館日 9：00～21：00 / 2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.785133, 130.73651 / Plus Code 8Q4GQPPP+3J"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9：00～21：00\nただし、毎週月曜日（祝日の場合は翌平日）と年末年始（12/29～1/3）はお休みです",
+              "after": "9:00～21:00（月曜日休館、祝日の場合は翌平日）。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-f-01",
+          "cardName": "熊本市 F001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "【平日・土日】 熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 曜日・休館実日付は2027年まで照合。以降・臨時休館は施設公式で再確認。 / 平日・土日 9:00～21:00 / 毎週火曜日(祝日の場合を除く)はお休みです / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】 リブワーク藤崎台球場 / 熊本市中央区宮内4番1号 / 曜日・休館実日付は2027年まで照合。以降・臨時休館は施設公式で再確認。 / 土日のみ 9:00～17:00 / 年末年始（12/29〜1/3）はお休みです / 32.80675, 130.69807 / Plus Code 8Q4GRM4X+M6",
+              "after": "【平日・土日】 熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 曜日・休館実日付は2027年まで照合。以降・臨時休館は施設公式で再確認。 / 平日・土日 9:00～21:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】 リブワーク藤崎台球場 / 熊本市中央区宮内4番1号 / 曜日・休館実日付は2027年まで照合。以降・臨時休館は施設公式で再確認。 / 土日のみ 9:00～17:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.80675, 130.69807 / Plus Code 8Q4GRM4X+M6"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00\nただし、年末年始（12/29〜1/3）はお休みです",
+              "after": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-g-01",
+          "cardName": "熊本市 G001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "パークドーム熊本 受付兼事務所 / 熊本県熊本市東区平山町2972番地 / 開館日 8:45～20:00 / 火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.83923, 130.80229 / Plus Code 8Q4GRRQ2+MW"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認",
+              "after": "8:45～20:00（熊本市上下水道局のカード別配布一覧）。火曜日休館。施設一部休止・再開に伴うカード窓口の臨時変更は来訪前に要確認。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。",
+              "after": "火曜日（市カード別配布一覧）。施設は祝日火曜を定休から除外するがカード取扱い・年末年始・臨時利用制限時は施設へ要確認。。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-h-01",
+          "cardName": "熊本市 H001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "熊本県立総合体育館 事務所 / 熊本県熊本市西区上熊本1丁目9番28号 / 開館日 8:45～20:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.81434, 130.70152 / Plus Code 8Q4GRP72+PJ"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです",
+              "after": "8:45～20:00\nただし、毎週火曜日（祝日の場合を除く）はお休みです。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-i-01",
+          "cardName": "熊本市 I001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "ナースパワーアリーナ（熊本市総合体育館・青年会館）受付 / 熊本県熊本市中央区出水2-7-1 / 開館日 9：00～21：00 / 2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.785133, 130.73651 / Plus Code 8Q4GQPPP+3J"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9：00～21：00\nただし、毎週月曜日（祝日の場合は翌平日）と年末年始（12/29～1/3）はお休みです",
+              "after": "9:00～21:00（月曜日休館、祝日の場合は翌平日）。2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-28～2027-01-04は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-j-01",
+          "cardName": "熊本市 J001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": "【平日・土日】熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 9:00～21:00 / 毎週火曜日(祝日の場合を除く)はお休みです / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】リブワーク藤崎台球場 / 熊本県熊本市中央区宮内4番1号 / 9:00～17:00 / 年末年始（12/29〜1/3）はお休みです / 32.80675, 130.69807 / Plus Code 8Q4GRM4X+M6",
+              "after": "【平日・土日】熊本県民総合運動公園 受付兼事務所 / 熊本県熊本市東区石原2丁目9-1 / 有効期間 2027-12-31まで / 火曜休館（祝日除く） 9:00～21:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.843204, 130.78902 / Plus Code 8Q4GRQVQ+7J\n【土日】リブワーク藤崎台球場 / 熊本県熊本市中央区宮内4番1号 / 土日 9:00～17:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.80675, 130.69807 / Plus Code 8Q4GRM4X+M6"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00\nただし、年末年始（12/29〜1/3）はお休みです",
+              "after": "①9:00～21:00\nただし、毎週火曜日(祝日の場合を除く)はお休みです\n②9:00～17:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-k-01",
+          "cardName": "熊本市 K001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "花畑広場サービス棟 / 熊本県熊本市中央区花畑町7-7 / 開館日 9:00～18:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.799454, 130.70485 / Plus Code 8Q4GQPX3+QW"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "9:00～18:00\nただし、年末年始(12/31～1/4)はお休みです",
+              "after": "9:00～18:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        },
+        {
+          "locationId": "43-100-l-01",
+          "cardName": "熊本市 L001",
+          "prefecture": "熊本県",
+          "municipality": "熊本市",
+          "changeType": "changed",
+          "headline": "配布場所一覧・配布時間・休配日を更新",
+          "importance": "high",
+          "fields": [
+            {
+              "field": "distributionPlaces",
+              "label": "配布場所一覧",
+              "kind": "location",
+              "before": null,
+              "after": "水前寺競技場 事務所 / 熊本県熊本市中央区水前寺5丁目23－3 / 開館日 8:30～18:00 / 2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知） / 32.793591, 130.73941 / Plus Code 8Q4GQPVQ+CQ"
+            },
+            {
+              "field": "hours",
+              "label": "配布時間",
+              "kind": "hours",
+              "before": "8:30～18:00",
+              "after": "8:30～18:00。2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）。"
+            },
+            {
+              "field": "closed",
+              "label": "休配日",
+              "kind": "hours",
+              "before": "要確認",
+              "after": "2026-12-29～2027-01-03は年末年始の配布休止（熊本市上下水道局、2026-12-25告知）"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23-ebc53f094825",
       "date": "2026-12-23",
@@ -17489,207 +18822,6 @@
               "kind": "link",
               "before": "https://www.gk-p.jp/mhcard/?pref=28#mhcard_result",
               "after": "https://www.city.himeji.lg.jp/kurashi/0000000319.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-7967346720b6",
-      "date": "2026-11-26",
-      "generatedAt": "2026-11-26T14:02:23.982Z",
-      "source": "府中A再開・西東京A休止・栃木県A昼休み・大和A配布時間を公式確認",
-      "totalChanges": 4,
-      "omittedChanges": 0,
-      "changes": [
-        {
-          "locationId": "09-000-a-01",
-          "cardName": "栃木県 （流域下水道・A001）",
-          "prefecture": "栃木県",
-          "municipality": "栃木県",
-          "changeType": "changed",
-          "headline": "在庫・配布場所一覧・配布時間などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "こちらからご確認ください",
-              "after": "十分に在庫あり（栃木県公式、2026-11-26確認。リアルタイム在庫の保証ではありません）"
-            },
-            {
-              "field": "distributionPlaces",
-              "label": "配布場所一覧",
-              "kind": "location",
-              "before": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 土日祝日 11:00～16:00 / 年末年始はお休みです / 36.439167, 139.90823 / Plus Code 8Q8XCWQ5+M7",
-              "after": "栃木県下水道管理事務所 / 栃木県河内郡上三川町多功1159 / 平日 9:00～12:00、13:00～16:00 / 36.414955, 139.86446 / Plus Code 8Q8XCV77+XQ\n上三川町観光協会 / 栃木県河内郡上三川町しらさぎ1-3-5（むかしなつかし館内） / 臨時休館の場合あり。訪問前に施設へ確認 / 土日祝日 11:00～12:00、13:00～16:00 / 年末年始はお休みです / 36.439167, 139.90823 / Plus Code 8Q8XCWQ5+M7"
-            },
-            {
-              "field": "hours",
-              "label": "配布時間",
-              "kind": "hours",
-              "before": "【平日】9:00～16:00\n【休日】11:00～16:00\nただし、年末年始はお休みです",
-              "after": "【平日】9:00～12:00、13:00～16:00\n【休祝日】11:00～12:00、13:00～16:00"
-            },
-            {
-              "field": "condition",
-              "label": "配布条件",
-              "kind": "general",
-              "before": "公式情報を確認",
-              "after": "来所者1人1枚、先着順。予約・郵送不可。アンケートに協力"
-            },
-            {
-              "field": "cardName",
-              "label": "カード名",
-              "kind": "general",
-              "before": "栃木県 （流域下水道）",
-              "after": "栃木県 （流域下水道・A001）"
-            },
-            {
-              "field": "conditionUrl",
-              "label": "配布条件情報",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=09#mhcard_result",
-              "after": "https://www.pref.tochigi.lg.jp/h60/koumu/manhole/card02.html"
-            },
-            {
-              "field": "sourceUrl",
-              "label": "情報元",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=09#mhcard_result",
-              "after": "https://www.pref.tochigi.lg.jp/h60/koumu/manhole/card02.html"
-            }
-          ]
-        },
-        {
-          "locationId": "13-206-a-01",
-          "cardName": "府中市 A001",
-          "prefecture": "東京都",
-          "municipality": "府中市",
-          "changeType": "changed",
-          "headline": "配布再開",
-          "importance": "critical",
-          "fields": [
-            {
-              "field": "status",
-              "label": "配布状態",
-              "kind": "resumed",
-              "before": "休止中",
-              "after": "配布中"
-            },
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "在庫なし。配布中止中（府中市公式、2026-10-15確認）。11月上旬再開予定・確定日は公式を確認",
-              "after": "2026年10月27日から配布再開。在庫あり（府中市公式、2026-11-26確認。リアルタイム在庫の保証ではありません）"
-            },
-            {
-              "field": "closed",
-              "label": "休配日",
-              "kind": "hours",
-              "before": "要確認",
-              "after": "国民の祝日、12月29日～1月3日、臨時休館日"
-            },
-            {
-              "field": "condition",
-              "label": "配布条件",
-              "kind": "general",
-              "before": "公式情報を確認",
-              "after": "1人1枚、予約・郵送不可。在庫がなくなり次第終了"
-            },
-            {
-              "field": "conditionUrl",
-              "label": "配布条件情報",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=13#mhcard_result",
-              "after": "https://www.city.fuchu.tokyo.jp/kanko/manga_anime/manhole.html"
-            }
-          ]
-        },
-        {
-          "locationId": "13-229-a-01",
-          "cardName": "西東京市 A001",
-          "prefecture": "東京都",
-          "municipality": "西東京市",
-          "changeType": "changed",
-          "headline": "配布休止",
-          "importance": "critical",
-          "fields": [
-            {
-              "field": "status",
-              "label": "配布状態",
-              "kind": "suspended",
-              "before": "配布中",
-              "after": "休止中"
-            },
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "残りわずか（公式、2026-08-10確認）",
-              "after": "予定配布枚数に達したため配布終了。再開時は市ホームページ等で周知（市公式、2026-11-26確認）"
-            },
-            {
-              "field": "hours",
-              "label": "配布時間",
-              "kind": "hours",
-              "before": "【平日】10:00～20:00\n【土曜】10:00～19:00\n【日曜・祝日】10:00～18:00\n【2026/8/10～8/15】10:00～18:00",
-              "after": "【平日】10:00～20:00\n【土曜】10:00～19:00\n【日曜・祝日】10:00～18:00"
-            }
-          ]
-        },
-        {
-          "locationId": "14-213-a-01",
-          "cardName": "大和市",
-          "prefecture": "神奈川県",
-          "municipality": "大和市",
-          "changeType": "changed",
-          "headline": "在庫・配布時間・休配日などを更新",
-          "importance": "high",
-          "fields": [
-            {
-              "field": "stock",
-              "label": "在庫",
-              "kind": "stock",
-              "before": "こちらからご確認ください",
-              "after": "在庫あり（大和市公式、2026-11-26確認。リアルタイム在庫の保証ではありません）"
-            },
-            {
-              "field": "hours",
-              "label": "配布時間",
-              "kind": "hours",
-              "before": "10:00～16:00(昼休み12:00～13:00)\nただし、月曜日、祝日、年末年始(12/29～1/3)はお休みです",
-              "after": "9:00～17:00"
-            },
-            {
-              "field": "closed",
-              "label": "休配日",
-              "kind": "hours",
-              "before": "要確認",
-              "after": "月曜日、祝日、12月28日～1月4日"
-            },
-            {
-              "field": "condition",
-              "label": "配布条件",
-              "kind": "general",
-              "before": "公式情報を確認",
-              "after": "1人1枚、予約・郵送不可。配布時アンケートに協力。在庫がなくなり次第休止"
-            },
-            {
-              "field": "conditionUrl",
-              "label": "配布条件情報",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
-              "after": "https://www.city.yamato.lg.jp/gyosei/soshik/17/keiei/gesuidouimeziappuzigyou/7111.html"
-            },
-            {
-              "field": "sourceUrl",
-              "label": "情報元",
-              "kind": "link",
-              "before": "https://www.gk-p.jp/mhcard/?pref=14#mhcard_result",
-              "after": "https://www.city.yamato.lg.jp/gyosei/soshik/17/keiei/gesuidouimeziappuzigyou/7111.html"
             }
           ]
         }
