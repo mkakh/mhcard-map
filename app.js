@@ -809,7 +809,11 @@ function renderDetail() {
   }
   if (location.distributionPlaces?.length && location.distributionPlaces.every((place) => Boolean(place.endsOn))
     && globalThis.MhcardAppUtils.activeDistributionPlaces(allDistributionPlaces(location)).length === 0) {
-    elements.detailContent.innerHTML = `<div class="empty-state">${escapeHtml(location.cardName)}の掲載配布期間は終了しました。現在の配布先は<a href="${escapeHtml(safeExternalUrl(location.sourceUrl) || "#")}" target="_blank" rel="noopener noreferrer">自治体の公式案内</a>で確認してください。</div>`;
+    const today = globalThis.MhcardAppUtils.calendarDateInJapan();
+    const ended = location.distributionPlaces.every((place) => place.endsOn < today);
+    const upcoming = location.distributionPlaces.every((place) => place.startsOn && place.startsOn > today);
+    const message = ended ? "掲載配布期間は終了しました" : upcoming ? "掲載された配布開始前です" : "本日は掲載された配布日ではありません";
+    elements.detailContent.innerHTML = `<div class="empty-state">${renderStatusBadge(location)}${escapeHtml(location.cardName)}の${message}。配布先・次回日程は<a href="${escapeHtml(safeExternalUrl(location.sourceUrl) || "#")}" target="_blank" rel="noopener noreferrer">自治体の公式案内</a>で確認してください。</div>`;
     return;
   }
 
@@ -1136,6 +1140,8 @@ function renderSummary(filtered) {
 }
 
 function currentDistributionStatus(location) {
+  if (location.status === "配布開始前" && location.distributionStartsOn
+    && location.distributionStartsOn <= globalThis.MhcardAppUtils.calendarDateInJapan()) return "要確認";
   if (location.status !== "配布中" || !location.distributionPlaces?.length) return location.status;
   const places = location.distributionPlaces;
   if (places.every((place) => Boolean(place.endsOn))
