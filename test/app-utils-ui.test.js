@@ -19,7 +19,7 @@ test("uses the Japan calendar and date-aware place selector in the application",
     readFile("SPEC.md", "utf8")
   ]);
 
-  assert.equal((app.match(/MhcardAppUtils\.calendarDateInJapan\(\)/g) ?? []).length, 2);
+  assert.equal((app.match(/MhcardAppUtils\.calendarDateInJapan\(\)/g) ?? []).length, 3);
   assert.match(app, /MhcardAppUtils\.selectPrimaryDistributionPlace\(distributionPlaces\(location\)\)/);
   assert.doesNotMatch(app, /new Date\(\)\.toISOString\(\)\.slice\(0, 10\)/);
   assert.match(spec, /current Asia\/Tokyo date/);

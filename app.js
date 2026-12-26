@@ -809,7 +809,11 @@ function renderDetail() {
   }
   if (location.distributionPlaces?.length && location.distributionPlaces.every((place) => Boolean(place.endsOn))
     && globalThis.MhcardAppUtils.activeDistributionPlaces(allDistributionPlaces(location)).length === 0) {
-    elements.detailContent.innerHTML = `<div class="empty-state">${escapeHtml(location.cardName)}の掲載配布期間は終了しました。現在の配布先は<a href="${escapeHtml(safeExternalUrl(location.sourceUrl) || "#")}" target="_blank" rel="noopener noreferrer">自治体の公式案内</a>で確認してください。</div>`;
+    const today = globalThis.MhcardAppUtils.calendarDateInJapan();
+    const ended = location.distributionPlaces.every((place) => place.endsOn < today);
+    const upcoming = location.distributionPlaces.every((place) => place.startsOn && place.startsOn > today);
+    const message = ended ? "掲載配布期間は終了しました" : upcoming ? "掲載された配布開始前です" : "本日は掲載された配布日ではありません";
+    elements.detailContent.innerHTML = `<div class="empty-state">${renderStatusBadge(location)}${escapeHtml(location.cardName)}の${message}。配布先・次回日程は<a href="${escapeHtml(safeExternalUrl(location.sourceUrl) || "#")}" target="_blank" rel="noopener noreferrer">自治体の公式案内</a>で確認してください。</div>`;
     return;
   }
 
@@ -1136,11 +1140,7 @@ function renderSummary(filtered) {
 }
 
 function currentDistributionStatus(location) {
-  if (location.status !== "配布中" || !location.distributionPlaces?.length) return location.status;
-  const places = location.distributionPlaces;
-  if (places.every((place) => Boolean(place.endsOn))
-    && globalThis.MhcardAppUtils.activeDistributionPlaces(places).length === 0) return "要確認";
-  return location.status;
+  return globalThis.MhcardAppUtils.currentDistributionStatus(location);
 }
 
 function renderStatusBadge(location) {
@@ -1161,11 +1161,12 @@ function renderStatusBadge(location) {
 }
 
 function pinClass(location, place = primaryDistributionPlace(location)) {
+  const status = globalThis.MhcardAppUtils.currentDistributionStatus(location);
   const coordinateClass = placeCoordinateCategory(location, place);
   if (coordinateClass !== "address") return coordinateClass;
-  if (location.status === "休止中") return "paused";
-  if (location.status === "配布開始前") return "upcoming";
-  if (location.status === "要確認") return "review";
+  if (status === "休止中") return "paused";
+  if (status === "配布開始前") return "upcoming";
+  if (status === "要確認") return "review";
   if (collections[location.id]?.collected) return "collected";
   return "uncollected";
 }
@@ -1211,26 +1212,27 @@ function renderMapPositionRows(location, place = primaryDistributionPlace(locati
 }
 
 function mapPositionRows(location, place = primaryDistributionPlace(location)) {
+  const status = globalThis.MhcardAppUtils.currentDistributionStatus(location);
   if (place.coordinateAccuracy === "address") {
-    const position = location.status === "休止中"
+    const position = status === "休止中"
       ? "住所から推定（配布中止）"
-      : location.status === "配布開始前"
+      : status === "配布開始前"
         ? "住所から推定（配布開始前）"
-        : "住所から推定";
+        : status === "要確認" ? "住所から推定（配布状況要確認）" : "住所から推定";
     return [
       ["地図位置", position],
       ["検索結果住所", place.geocodeTitle || place.geocodeQuery || "住所検索結果あり"]
     ];
   }
 
-  if (location.status === "休止中" && !place.address) {
+  if (status === "休止中" && !place.address) {
     return [
       ["地図位置", "都道府県内の仮位置"],
       ["理由", "配布中止・住所不明"]
     ];
   }
 
-  if (location.status === "休止中" && place.address) {
+  if (status === "休止中" && place.address) {
     return [
       ["地図位置", "都道府県内の仮位置"],
       ["理由", `配布中止・住所検索失敗 (${place.geocodeError || "未検索"})`],
@@ -1549,7 +1551,7 @@ function toLocationFeatureCollection(items) {
             distributionStartsOn: location.distributionStartsOn || "",
             imageUrl: location.imageUrl || "",
             municipality: `${location.prefecture} ${location.municipality}`,
-            status: location.status,
+            status: globalThis.MhcardAppUtils.currentDistributionStatus(location),
             coordinateAccuracy: place.coordinateAccuracy || location.coordinateAccuracy || "prefecture_approx",
             collected: Boolean(collections[location.id]?.collected),
             selected: location.id === selectedId && place.id === selectedPlaceId,
@@ -1616,7 +1618,7 @@ function showLocationPopup(location) {
     place: place.name,
     days: place.days,
     hours: place.hours,
-    status: location.status,
+    status: globalThis.MhcardAppUtils.currentDistributionStatus(location),
     distributionStartsOn: location.distributionStartsOn,
     startsOn: place.startsOn,
     endsOn: place.endsOn,

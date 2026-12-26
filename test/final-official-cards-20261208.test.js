@@ -16,7 +16,7 @@ const launchCases = [
   ['43-443-c-01', '2026-12-18']
 ];
 for (const [id, launchDay] of launchCases) {
-  test(id + ' production map hides future outlets and styles an upcoming launch', () => {
+  test(id + ' production map hides future outlets and marks an unverified elapsed launch', () => {
     const card = cards.find(c => c.id === id);
     assert.ok(card);
     assert.equal(card.distributionStartsOn, launchDay);
@@ -26,10 +26,12 @@ for (const [id, launchDay] of launchCases) {
     // Today’s reviewed status may change; the venue window must still hold.
     assert.equal(before.toLocationFeatureCollection([card]).features.length, 0);
     assert.equal(before.toLocationFeatureCollection([upcoming]).features.length, 0);
+    assert.equal(before.pinClass(upcoming, upcoming.distributionPlaces[0]), 'upcoming');
     const features = runtime(launchDay).toLocationFeatureCollection([upcoming]).features;
     assert.ok(features.length);
     for (const feature of features) {
-      assert.equal(feature.properties.visualState, 'upcoming');
+      assert.equal(feature.properties.visualState, 'review');
+      assert.equal(feature.properties.status, '要確認');
       const place = card.distributionPlaces.find(p => p.id === feature.properties.placeId);
       assert.deepEqual(Array.from(feature.geometry.coordinates), [place.lng, place.lat]);
       assert.equal(feature.properties.hours, place.hours);
@@ -56,4 +58,4 @@ test('Susono B uses the city’s December 18 seasonal hours and year-end closure
   }
 });
 for(const [day,expected]of [['2026-12-18',2],['2026-12-19',1],['2026-12-29',0],['2027-01-03',0],['2027-01-04',1],['2027-01-05',1],['2027-01-06',2],['2027-01-11',1]])test('Itoshima separate production map calendars '+day,()=>{const c=cards.find(c=>c.id==='40-230-a-01');const fs=runtime(day).toLocationFeatureCollection([c]).features;assert.equal(fs.length,expected);for(const f of fs)assert.equal(f.properties.hours,c.distributionPlaces.find(p=>p.id===f.properties.placeId).hours);});
-test('reviewed dates and stock remain distinct',()=>{assert.equal(cards.find(c=>c.id==='13-100-s101').distributionStartsOn,'2026-12-26');assert.equal(cards.find(c=>c.id==='13-100-s101').issuedOn,'2026/12/18');assert.match(cards.find(c=>c.id==='09-204-a-01').stock,/2026-12-07/);assert.match(cards.find(c=>c.id==='01-631-a-01').closed,/翌水曜日/);});
+test('reviewed dates and stock remain distinct',()=>{assert.equal(cards.find(c=>c.id==='13-100-s101').distributionStartsOn,'2026-12-26');assert.equal(cards.find(c=>c.id==='13-100-s101').issuedOn,'2026/12/18');assert.match(cards.find(c=>c.id==='09-204-a-01').stock,/2026年12月25日/);assert.match(cards.find(c=>c.id==='01-631-a-01').closed,/翌水曜日/);});
