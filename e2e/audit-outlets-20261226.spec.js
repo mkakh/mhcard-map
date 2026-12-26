@@ -4,12 +4,12 @@ for(const[id,date,expected,coords]of cases)test(id+' reviewed outlet boundary '+
  await page.clock.install({time:new Date(date+'T03:00:00Z')});
  await page.route('**/*',async route=>new URL(route.request().url()).origin==='http://127.0.0.1:4173'?route.continue():route.abort());
  await page.goto('/');await expect.poll(async()=>Number(await page.locator('#totalCount').textContent())).toBeGreaterThan(1300);
- const actual=await page.evaluate(id=>{const c=locations.find(c=>c.id===id);selectListLocation(id);return{features:toLocationFeatureCollection([c]).features.map(f=>f.properties.placeId),selected:selectedDistributionPlace(c)};},id);
+ const actual=await page.evaluate(id=>{const c=locations.find(c=>c.id===id);selectListLocation(id);return{features:toLocationFeatureCollection([c]).features.map(f=>f.properties.placeId),selected:selectedDistributionPlace(c),featureStatuses:toLocationFeatureCollection([c]).features.map(f=>[f.properties.status,f.properties.visualState])};},id);
  expect(actual.features).toEqual(expected);
  await page.getByRole('button',{name:'詳細',exact:true}).click();
  // Inspect actual selected fallback even when zero pins; it is a reference, not distribution proof.
  await expect(page.locator('#detailContent')).toBeVisible();
- if(id==='11-214-a-01'){const copy=await page.locator('#detailContent').innerText();if(date==='2027-01-16')expect(copy).toContain('掲載された配布開始前');if(date==='2027-01-23')expect(copy).toContain('本日は掲載された配布日ではありません');if(date==='2027-02-01')expect(copy).toContain('掲載配布期間は終了');if(['2027-01-17','2027-01-30'].includes(date))await expect(page.locator('#detailContent .badge.review')).toContainText('要確認');}
+ if(id==='11-214-a-01'){const copy=await page.locator('#detailContent').innerText();if(date==='2027-01-16')expect(copy).toContain('掲載された配布開始前');if(date==='2027-01-23')expect(copy).toContain('本日は掲載された配布日ではありません');if(date==='2027-02-01')expect(copy).toContain('掲載配布期間は終了');if(['2027-01-17','2027-01-30'].includes(date)){await expect(page.locator('#detailContent .badge.review')).toContainText('要確認');expect(actual.featureStatuses).toEqual([['要確認','review']]);await expect(page.locator('#detailContent')).not.toContainText('住所から推定（配布開始前）');}}
  if(coords){expect(actual.selected).toBeTruthy();await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveAttribute('href','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(coords));}
  if(id==='40-221-c-01'&&date==='2026-12-30')await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveCount(0);
 });

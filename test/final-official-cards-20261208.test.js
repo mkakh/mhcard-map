@@ -16,7 +16,7 @@ const launchCases = [
   ['43-443-c-01', '2026-12-18']
 ];
 for (const [id, launchDay] of launchCases) {
-  test(id + ' production map hides future outlets and styles an upcoming launch', () => {
+  test(id + ' production map hides future outlets and marks an unverified elapsed launch', () => {
     const card = cards.find(c => c.id === id);
     assert.ok(card);
     assert.equal(card.distributionStartsOn, launchDay);
@@ -26,10 +26,12 @@ for (const [id, launchDay] of launchCases) {
     // Today’s reviewed status may change; the venue window must still hold.
     assert.equal(before.toLocationFeatureCollection([card]).features.length, 0);
     assert.equal(before.toLocationFeatureCollection([upcoming]).features.length, 0);
+    assert.equal(before.pinClass(upcoming, upcoming.distributionPlaces[0]), 'upcoming');
     const features = runtime(launchDay).toLocationFeatureCollection([upcoming]).features;
     assert.ok(features.length);
     for (const feature of features) {
-      assert.equal(feature.properties.visualState, 'upcoming');
+      assert.equal(feature.properties.visualState, 'review');
+      assert.equal(feature.properties.status, '要確認');
       const place = card.distributionPlaces.find(p => p.id === feature.properties.placeId);
       assert.deepEqual(Array.from(feature.geometry.coordinates), [place.lng, place.lat]);
       assert.equal(feature.properties.hours, place.hours);

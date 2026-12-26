@@ -112,6 +112,16 @@
     return expired?.place ?? places[0];
   }
 
+  function currentDistributionStatus(location, today = calendarDateInJapan()) {
+    if (location?.status === "配布開始前" && location.distributionStartsOn
+      && location.distributionStartsOn <= today) return "要確認";
+    if (location?.status !== "配布中" || !location.distributionPlaces?.length) return location?.status;
+    const places = location.distributionPlaces;
+    if (places.every((place) => Boolean(place.endsOn))
+      && activeDistributionPlaces(places, today).length === 0) return "要確認";
+    return location.status;
+  }
+
   function normalizedBound(value) {
     const text = String(value ?? "");
     return isIsoDate(text) ? text : "";
@@ -136,6 +146,7 @@
 
   globalThis.MhcardAppUtils = Object.freeze({
     calendarDateInJapan,
+    currentDistributionStatus,
     distributionCalendarErrors,
     activeDistributionPlaces,
     selectPrimaryDistributionPlace,
