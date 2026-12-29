@@ -49,7 +49,7 @@ const cases=[
  ['41-201-a-01','2026-12-17',['place-41-201-a-01-weekday'],'place-41-201-a-01-weekday','33.207202,130.25941'],
  ['32-202-a-01','2027-01-01',['place-32-202-a-01-yearend-c'],'place-32-202-a-01-yearend-c',null,'12:00'],
  ['28-301-a-01','2027-01-04',['place-397c71daa0-yearbegin'],'place-397c71daa0-yearbegin'],
- ['40-221-c-01','2026-12-30',[],null,null,'要確認']
+ ['40-221-c-01','2027-01-06',[],null,null,'要確認']
 ];
 for(const[id,date,expected,selectedId,coordinate,warning]of cases)test(id+' actual selected detail '+date,async({page})=>{
  await page.clock.install({time:new Date(date+'T03:00:00Z')});
@@ -62,7 +62,7 @@ for(const[id,date,expected,selectedId,coordinate,warning]of cases)test(id+' actu
  if(id==='22-221-b-01')expect(observed.features[0].state).toBe('stopped-known');
  await page.getByRole('button',{name:'詳細',exact:true}).click();
  if(id==='40-221-c-01'){
-  await expect(page.locator('#detailContent')).toContainText('掲載配布期間は終了しました');
+  await expect(page.locator('#detailContent')).toContainText('本日は掲載された配布日ではありません');
   await expect(page.locator('#detailContent').getByRole('link',{name:'自治体の公式案内',exact:true})).toHaveAttribute('href','https://www.city.dazaifu.lg.jp/soshiki/22/22649.html');
   await expect(page.locator('#detailContent').getByRole('link',{name:'Google Map',exact:true})).toHaveCount(0);
   return;

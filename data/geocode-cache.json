@@ -8523,6 +8523,16 @@
         "lng": 136.93811,
         "lat": 34.891724,
         "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
+      },
+      "distributionPlaces:23-205-a-01:handa-a001-weekday": {
+        "lng": 136.93811,
+        "lat": 34.891724,
+        "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
+      },
+      "distributionPlaces:23-205-a-01:handa-a001-holiday": {
+        "lng": 136.93811,
+        "lat": 34.891724,
+        "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
       }
     }
   },
@@ -8687,6 +8697,11 @@
     "title": "愛知県常滑市栄町三丁目８番地",
     "reviewedResults": {
       "location:23-216-b-01": {
+        "lng": 136.83947,
+        "lat": 34.89059,
+        "title": "とこなめ観光案内所（常滑市陶磁器会館・市施設案内地図で確認・手動補正）"
+      },
+      "distributionPlaces:23-216-b-01:tokoname-b001-tourist": {
         "lng": 136.83947,
         "lat": 34.89059,
         "title": "とこなめ観光案内所（常滑市陶磁器会館・市施設案内地図で確認・手動補正）"
@@ -8866,6 +8881,16 @@
     "title": "愛知県みよし市三好町小坂５０番地",
     "reviewedResults": {
       "location:23-236-a-01": {
+        "lng": 137.07484,
+        "lat": 35.08931,
+        "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
+      },
+      "distributionPlaces:23-236-a-01:miyoshi-a001-weekday": {
+        "lng": 137.07484,
+        "lat": 35.08931,
+        "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
+      },
+      "distributionPlaces:23-236-a-01:miyoshi-a001-night": {
         "lng": 137.07484,
         "lat": 35.08931,
         "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
@@ -9311,6 +9336,16 @@
     "title": "滋賀県彦根市本町一丁目７番３４号",
     "reviewedResults": {
       "distributionPlaces:25-202-b-01:audit-20261214-25-202-b-01-regular": {
+        "lng": 136.25122,
+        "lat": 35.2698,
+        "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
+      },
+      "distributionPlaces:25-202-b-01:hikone-b-nye": {
+        "lng": 136.25122,
+        "lat": 35.2698,
+        "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
+      },
+      "distributionPlaces:25-202-b-01:hikone-b-jan2-3": {
         "lng": 136.25122,
         "lat": 35.2698,
         "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
@@ -23998,6 +24033,16 @@
         "lng": 136.93811,
         "lat": 34.891724,
         "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
+      },
+      "distributionPlaces:23-205-a-01:handa-a001-weekday": {
+        "lng": 136.93811,
+        "lat": 34.891724,
+        "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
+      },
+      "distributionPlaces:23-205-a-01:handa-a001-holiday": {
+        "lng": 136.93811,
+        "lat": 34.891724,
+        "title": "半田市役所（市公式配布先・Places同名同住所庁舎代表点・手動補正）"
       }
     }
   },
@@ -24210,6 +24255,11 @@
     "title": "愛知県常滑市栄町三丁目８番地",
     "reviewedResults": {
       "location:23-216-b-01": {
+        "lng": 136.83947,
+        "lat": 34.89059,
+        "title": "とこなめ観光案内所（常滑市陶磁器会館・市施設案内地図で確認・手動補正）"
+      },
+      "distributionPlaces:23-216-b-01:tokoname-b001-tourist": {
         "lng": 136.83947,
         "lat": 34.89059,
         "title": "とこなめ観光案内所（常滑市陶磁器会館・市施設案内地図で確認・手動補正）"
@@ -24435,6 +24485,16 @@
     "title": "愛知県みよし市三好町小坂５０番地",
     "reviewedResults": {
       "location:23-236-a-01": {
+        "lng": 137.07484,
+        "lat": 35.08931,
+        "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
+      },
+      "distributionPlaces:23-236-a-01:miyoshi-a001-weekday": {
+        "lng": 137.07484,
+        "lat": 35.08931,
+        "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
+      },
+      "distributionPlaces:23-236-a-01:miyoshi-a001-night": {
         "lng": 137.07484,
         "lat": 35.08931,
         "title": "みよし市役所（市カード別案内・施設マーカー照合・手動補正）"
@@ -24948,6 +25008,16 @@
     "title": "滋賀県彦根市本町一丁目７番３４号",
     "reviewedResults": {
       "distributionPlaces:25-202-b-01:audit-20261214-25-202-b-01-regular": {
+        "lng": 136.25122,
+        "lat": 35.2698,
+        "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
+      },
+      "distributionPlaces:25-202-b-01:hikone-b-nye": {
+        "lng": 136.25122,
+        "lat": 35.2698,
+        "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
+      },
+      "distributionPlaces:25-202-b-01:hikone-b-jan2-3": {
         "lng": 136.25122,
         "lat": 35.2698,
         "title": "ひこにゃんミュジアム（既存施設代表点・手動補正）"
@@ -41086,6 +41156,52 @@
         "lng": 130.66388,
         "lat": 33.893864,
         "title": "芦屋町役場 都市整備課（町カード・同施設公式URL一致Serper Places代表点）・手動補正"
+      }
+    }
+  },
+  "埼玉県富士見市大字鶴馬1803番地の1 富士見市民文化会館キラリふじみ": {
+    "reviewedResults": {
+      "distributionPlaces:11-235-a-01:fujimi-kirari-holiday-20270105": {
+        "lng": 139.55006,
+        "lat": 35.857533,
+        "title": "富士見市民文化会館キラリ☆ふじみ（市カード別・運営者URL一致Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "富士見市大字鶴馬1803番地の1 富士見市民文化会館キラリふじみ": {
+    "reviewedResults": {
+      "distributionPlaces:11-235-a-01:fujimi-kirari-holiday-20270105": {
+        "lng": 139.55006,
+        "lat": 35.857533,
+        "title": "富士見市民文化会館キラリ☆ふじみ（市カード別・運営者URL一致Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "福岡県太宰府市宰府3-2-3 太宰府館": {
+    "reviewedResults": {
+      "distributionPlaces:40-221-c-01:place-dazaifu-c-dazaifukan-2026-new-year": {
+        "lng": 130.53246,
+        "lat": 33.519882,
+        "title": "太宰府館（市カード別・同名公式URL一致Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:40-221-c-01:place-dazaifu-c-dazaifukan-regular-2027": {
+        "lat": 33.519882,
+        "lng": 130.53246,
+        "title": "太宰府館（市カード別・同名公式URL一致Serper Places施設代表点・手動補正）"
+      }
+    }
+  },
+  "太宰府市宰府3-2-3 太宰府館": {
+    "reviewedResults": {
+      "distributionPlaces:40-221-c-01:place-dazaifu-c-dazaifukan-2026-new-year": {
+        "lng": 130.53246,
+        "lat": 33.519882,
+        "title": "太宰府館（市カード別・同名公式URL一致Serper Places施設代表点・手動補正）"
+      },
+      "distributionPlaces:40-221-c-01:place-dazaifu-c-dazaifukan-regular-2027": {
+        "lat": 33.519882,
+        "lng": 130.53246,
+        "title": "太宰府館（市カード別・同名公式URL一致Serper Places施設代表点・手動補正）"
       }
     }
   }
