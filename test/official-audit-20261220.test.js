@@ -49,7 +49,7 @@ const venues = {
   'audit-20261220-kato-tourism': [[134.93549, 34.924034], /8:30～9:00.*要確認/],
   'audit-20261220-kato-cityhall-wed': [[134.97337, 34.91862], '8:30～17:15'],
   'audit-20261220-chofu-weekday': [chofuCityHall, '9:00～17:00'],
-  'audit-20261220-tobetsu-winter': [tobetsuStation, '10:00～16:00'],
+  'audit-20261220-tobetsu-winter': [tobetsuStation, /窓口時間要確認.*10:00～16:00/],
   'audit-20261220-tobetsu-summer': [tobetsuStation, '9:00～17:00'],
   'place-nozawa-a-launch-20261218': [nozawaStation, '9:00～17:00'],
   'place-b3be2fcb27': [nozawaStation, '9:00～17:00'],
@@ -89,8 +89,8 @@ const cases = [
   ['Hekinan', '23-209-a-01', hekinanCityHall, {
     '2026-12-20': ['place-febc0cd49b', 'hekinan-a001-cityhall-duty', 'audit-20261220-hekinan-ohama'],
     '2026-12-21': ['place-481f5fbb07', 'hekinan-a001-cityhall-duty', 'audit-20261220-hekinan-ohama'],
-    '2026-12-29': ['hekinan-a001-cityhall-duty'], // Only the explicitly time-unconfirmed desk remains.
-    '2027-01-03': ['hekinan-a001-cityhall-duty'],
+    '2026-12-29': [], // Unconfirmed year-end duty distribution is not an active pin.
+    '2027-01-03': [],
     '2027-01-04': ['place-481f5fbb07', 'hekinan-a001-cityhall-duty', 'audit-20261220-hekinan-ohama'],
     '2027-01-05': ['place-481f5fbb07', 'place-febc0cd49b', 'hekinan-a001-cityhall-duty', 'audit-20261220-hekinan-ohama']
   }],
@@ -134,7 +134,7 @@ const cases = [
     '2026-09-30': [],
     '2026-10-01': ['place-dazaifu-c-temporary-tourist-desk'],
     '2026-12-22': ['place-dazaifu-c-temporary-tourist-desk'],
-    '2026-12-30': [] // Dec 21 official extension ends Dec 29; no verified successor.
+    '2027-01-06': [] // Dec 28 official New Year notice ends Jan 5; no inferred successor.
   }]
 ];
 

@@ -64,12 +64,12 @@ test("hides a temporary Dazaifu outlet after its final day", async () => {
   const locations = JSON.parse(await readFile("data/locations.json", "utf8"));
   const card = locations.find((item) => item.id === "40-221-c-01");
   assert.ok(card);
-  assert.equal(card.distributionPlaces.length, 1);
+  assert.equal(card.distributionPlaces.length, 3);
   assert.equal(card.distributionPlaces[0].name, "太宰府市観光案内所（西鉄太宰府駅構内）");
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-09-30").length, 0);
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-10-01").length, 1);
   assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-12-22").length, 1);
-  assert.equal(activeDistributionPlaces(card.distributionPlaces, "2026-12-30").length, 0);
+  assert.equal(activeDistributionPlaces(card.distributionPlaces.filter(place => place.id === "place-dazaifu-c-temporary-tourist-desk"), "2026-12-30").length, 0);
 });
 
 test("Yokosuka C001 switches from park office to museum without overlapping pins", async () => {
